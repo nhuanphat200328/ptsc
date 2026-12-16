@@ -1,0 +1,569 @@
+{
+  "version": "1.0.0",
+  "generated_for": "PTSC Phu My Port Joint Stock Company",
+  "counts": {
+    "total_images": 50,
+    "generated": 8,
+    "real": 26,
+    "svg": 16,
+    "documents": 6
+  },
+  "assets": [
+    {
+      "path": "/images/generated/hero-port-main.jpg",
+      "category": "hero",
+      "width": 1344,
+      "height": 756,
+      "source": "generated",
+      "size_bytes": 664134,
+      "alt_vi": "Toàn cảnh cầu cảng nước sâu PTSC Phú Mỹ với tàu hàng rời Panamax và hệ thống cẩu bờ Liebherr trên luồng Cái Mép – Thị Vải",
+      "alt_en": "PTSC Phu My deep-water concrete berth with Panamax bulk carrier and Liebherr shore cranes along Cai Mep – Thi Vai channel"
+    },
+    {
+      "path": "/images/generated/service-berth-ops.jpg",
+      "category": "service",
+      "width": 1344,
+      "height": 756,
+      "source": "generated",
+      "size_bytes": 759471,
+      "alt_vi": "Hoạt động khai thác cầu cảng tiếp nhận đồng thời tàu biển quốc tế và sà lan thủy nội địa tại Cảng PTSC Phú Mỹ",
+      "alt_en": "Simultaneous ocean bulk carrier and domestic river barge operations along PTSC Phu My deep-water quay"
+    },
+    {
+      "path": "/images/generated/service-bulk-agri.jpg",
+      "category": "service",
+      "width": 1344,
+      "height": 756,
+      "source": "generated",
+      "size_bytes": 698432,
+      "alt_vi": "Hệ thống gầu ngoạm, phễu xả và băng tải kín công suất lớn xếp dỡ nông sản rời vào kho kín hiện đại",
+      "alt_en": "High-capacity clamshell grab, discharge hopper, and enclosed conveyor feeding bulk agricultural cargo into covered warehouse"
+    },
+    {
+      "path": "/images/generated/service-steel-cargo.jpg",
+      "category": "service",
+      "width": 1344,
+      "height": 756,
+      "source": "generated",
+      "size_bytes": 774980,
+      "alt_vi": "Bãi lưu giữ sắt thép cuộn, thép tấm và ống thép công nghiệp quy hoạch khoa học trên nền bãi gia cố cảng PTSC Phú Mỹ",
+      "alt_en": "Organized steel coils, heavy plates, and industrial pipes staged on reinforced open port yard with mobile crane"
+    },
+    {
+      "path": "/images/generated/service-heavylift-wind.jpg",
+      "category": "service",
+      "width": 1344,
+      "height": 756,
+      "source": "generated",
+      "size_bytes": 842305,
+      "alt_vi": "Vận chuyển đốt tháp điện gió và module lọc hóa dầu siêu trường siêu trọng bằng xe SPMT lên tàu chuyên dụng",
+      "alt_en": "Offshore wind turbine tower section and petrochemical refinery module transported by SPMT toward heavy-lift vessel"
+    },
+    {
+      "path": "/images/generated/service-mechanical-yard.jpg",
+      "category": "service",
+      "width": 1344,
+      "height": 756,
+      "source": "generated",
+      "size_bytes": 852450,
+      "alt_vi": "Bãi chế tạo cơ khí kết cấu giàn khoan và điện gió ngoài khơi gia cố 30–80 tấn/m² tiếp giáp cầu cảng nước sâu",
+      "alt_en": "Heavy offshore jacket and topsides fabrication yard adjacent to deep-water quay wall with crawler crane and engineers"
+    },
+    {
+      "path": "/images/generated/infra-aerial-overview.jpg",
+      "category": "infrastructure",
+      "width": 1344,
+      "height": 756,
+      "source": "generated",
+      "size_bytes": 935323,
+      "alt_vi": "Góc nhìn trên cao tổng thể hạ tầng Cảng PTSC Phú Mỹ gồm 4 cầu cảng, hệ thống kho kín, bãi chứa hàng và tòa nhà văn phòng",
+      "alt_en": "Elevated aerial overview of deep-water port terminal featuring four berths, covered warehouses, open yards, and office building"
+    },
+    {
+      "path": "/images/generated/qhse-green-port.jpg",
+      "category": "qhse",
+      "width": 1344,
+      "height": 756,
+      "source": "generated",
+      "size_bytes": 648593,
+      "alt_vi": "Kỹ sư an toàn HSE Cảng PTSC Phú Mỹ kiểm tra vận hành chuẩn ISO 9001/14001/45001 và cảng xanh bằng thiết bị số Smart-TOS",
+      "alt_en": "Port HSE and operations engineers in full PPE inspecting clean ISO-certified terminal operations on digital tablet"
+    },
+    {
+      "path": "/images/brand/logo-ptsc-phumy.svg",
+      "category": "brand",
+      "width": 360,
+      "height": 64,
+      "source": "svg",
+      "size_bytes": 3472,
+      "alt_vi": "Logo chính thức Công ty Cổ phần Cảng Dịch vụ Dầu khí Tổng hợp Phú Mỹ (nền sáng)",
+      "alt_en": "Official corporate logo of PTSC Phu My Port Joint Stock Company (light theme)"
+    },
+    {
+      "path": "/images/brand/logo-ptsc-phumy-white.svg",
+      "category": "brand",
+      "width": 360,
+      "height": 64,
+      "source": "svg",
+      "size_bytes": 3248,
+      "alt_vi": "Logo chính thức Cảng PTSC Phú Mỹ phiên bản âm bản trắng cho nền xanh hải quân",
+      "alt_en": "Official PTSC Phu My Port corporate logo inverted white version for dark navy surfaces"
+    },
+    {
+      "path": "/images/brand/favicon.svg",
+      "category": "brand",
+      "width": 64,
+      "height": 64,
+      "source": "svg",
+      "size_bytes": 622,
+      "alt_vi": "Biểu tượng nhận diện thương hiệu Cảng PTSC Phú Mỹ",
+      "alt_en": "PTSC Phu My Port brand emblem mark"
+    },
+    {
+      "path": "/images/brand/cert-badges.svg",
+      "category": "certification",
+      "width": 760,
+      "height": 88,
+      "source": "svg",
+      "size_bytes": 3611,
+      "alt_vi": "Hệ thống chứng nhận quốc tế BSI UK ISO 9001:2015, ISO 14001:2015, ISO 45001:2018 và ISPS Code (nền sáng)",
+      "alt_en": "International certification badges: BSI UK ISO 9001:2015, ISO 14001:2015, ISO 45001:2018, and ISPS Code (light theme)"
+    },
+    {
+      "path": "/images/brand/cert-badges-dark.svg",
+      "category": "certification",
+      "width": 760,
+      "height": 88,
+      "source": "svg",
+      "size_bytes": 3463,
+      "alt_vi": "Hệ thống chứng nhận quốc tế ISO 9001:2015, ISO 14001:2015, ISO 45001:2018 và ISPS Code (nền tối)",
+      "alt_en": "International certification badges: ISO 9001:2015, ISO 14001:2015, ISO 45001:2018, and ISPS Code (dark theme)"
+    },
+    {
+      "path": "/images/brand/port-berth-schematic.svg",
+      "category": "infrastructure",
+      "width": 1120,
+      "height": 560,
+      "source": "svg",
+      "size_bytes": 12081,
+      "alt_vi": "Sơ đồ mặt bằng kỹ thuật Cảng PTSC Phú Mỹ gồm Cầu cảng số 1–4, kho kín B1–B2, bãi chứa hàng và luồng Vũng Tàu – Thị Vải",
+      "alt_en": "General arrangement schematic of PTSC Phu My Port showing Berths 1–4, warehouses B1–B2, open yards, mechanical yard, and Thi Vai channel"
+    },
+    {
+      "path": "/images/partners/pvfcco.svg",
+      "category": "partner",
+      "width": 220,
+      "height": 64,
+      "source": "svg",
+      "size_bytes": 893,
+      "alt_vi": "Tổng Công ty Phân bón và Hóa chất Dầu khí — Đạm Phú Mỹ (PVFCCo)",
+      "alt_en": "PetroVietnam Fertilizer and Chemicals Corporation (PVFCCo – Phu My Fertilizer)"
+    },
+    {
+      "path": "/images/partners/petrovietnam.svg",
+      "category": "partner",
+      "width": 220,
+      "height": 64,
+      "source": "svg",
+      "size_bytes": 794,
+      "alt_vi": "Tập đoàn Công nghiệp – Năng lượng Quốc gia Việt Nam (Petrovietnam)",
+      "alt_en": "Vietnam National Industry – Energy Group (Petrovietnam)"
+    },
+    {
+      "path": "/images/partners/ptsc.svg",
+      "category": "partner",
+      "width": 220,
+      "height": 64,
+      "source": "svg",
+      "size_bytes": 733,
+      "alt_vi": "Tổng Công ty Cổ phần Dịch vụ Kỹ thuật Dầu khí Việt Nam (PTSC)",
+      "alt_en": "PetroVietnam Technical Services Corporation (PTSC)"
+    },
+    {
+      "path": "/images/partners/posco-ec.svg",
+      "category": "partner",
+      "width": 220,
+      "height": 64,
+      "source": "svg",
+      "size_bytes": 878,
+      "alt_vi": "Tập đoàn POSCO E&C — Đối tác dự án siêu trường siêu trọng Nhà máy lọc dầu Dos Bocas",
+      "alt_en": "POSCO E&C — Engineering & Construction partner for Dos Bocas Refinery modules"
+    },
+    {
+      "path": "/images/partners/cs-wind.svg",
+      "category": "partner",
+      "width": 220,
+      "height": 64,
+      "source": "svg",
+      "size_bytes": 858,
+      "alt_vi": "CS Wind Việt Nam — Đối tác xuất khẩu tháp điện gió ngoài khơi",
+      "alt_en": "CS Wind Vietnam — Offshore wind turbine tower manufacturing partner"
+    },
+    {
+      "path": "/images/partners/hoa-sen.svg",
+      "category": "partner",
+      "width": 220,
+      "height": 64,
+      "source": "svg",
+      "size_bytes": 863,
+      "alt_vi": "Tập đoàn Hoa Sen (Tôn Hoa Sen) — Khách hàng sắt thép công nghiệp",
+      "alt_en": "Hoa Sen Group — Industrial steel cargo client"
+    },
+    {
+      "path": "/images/partners/csvc.svg",
+      "category": "partner",
+      "width": 220,
+      "height": 64,
+      "source": "svg",
+      "size_bytes": 870,
+      "alt_vi": "Công ty Cổ phần China Steel & Nippon Steel Việt Nam (CSVC)",
+      "alt_en": "China Steel and Nippon Steel Vietnam Joint Stock Company (CSVC)"
+    },
+    {
+      "path": "/images/partners/nippon-pile.svg",
+      "category": "partner",
+      "width": 220,
+      "height": 64,
+      "source": "svg",
+      "size_bytes": 819,
+      "alt_vi": "Nippon Pile Việt Nam — Đối tác cung ứng cọc ống thép",
+      "alt_en": "Nippon Pile Vietnam — Steel foundation piling partner"
+    },
+    {
+      "path": "/images/partners/thivai-port.svg",
+      "category": "partner",
+      "width": 220,
+      "height": 64,
+      "source": "svg",
+      "size_bytes": 848,
+      "alt_vi": "Công ty Cổ phần Cảng Tổng hợp Thị Vải (PTSC Phú Mỹ sở hữu 36% vốn điều lệ)",
+      "alt_en": "Thi Vai General Port Joint Stock Company (36% strategic equity held by PTSC Phu My)"
+    },
+    {
+      "path": "/images/partners/vinalogistics.svg",
+      "category": "partner",
+      "width": 220,
+      "height": 64,
+      "source": "svg",
+      "size_bytes": 681,
+      "alt_vi": "VinaLogistics — Đối tác vận tải biển và logistics nội địa",
+      "alt_en": "VinaLogistics — Maritime and inland logistics partner"
+    },
+    {
+      "path": "/images/real/logo-ptsc-phumy.png",
+      "category": "brand",
+      "width": 320,
+      "height": 119,
+      "source": "real",
+      "size_bytes": 42735,
+      "alt_vi": "Logo gốc chính thức Cảng PTSC Phú Mỹ (PNG nền trong suốt)",
+      "alt_en": "Original official PTSC Phu My Port logo (transparent PNG)"
+    },
+    {
+      "path": "/images/real/project-dos-bocas-jumbo-kinetic.jpg",
+      "category": "project",
+      "width": 1920,
+      "height": 1079,
+      "source": "real",
+      "size_bytes": 641053,
+      "alt_vi": "Tàu chuyên dụng MV JUMBO KINETIC xếp dỡ ~2.100 tấn module siêu trường dự án Nhà máy lọc dầu Dos Bocas (POSCO E&C) tại Cảng PTSC Phú Mỹ",
+      "alt_en": "Heavy-lift vessel MV JUMBO KINETIC loading Dos Bocas Refinery modules for POSCO E&C at PTSC Phu My Port"
+    },
+    {
+      "path": "/images/real/project-dos-bocas-spmt-module.jpg",
+      "category": "project",
+      "width": 1920,
+      "height": 1080,
+      "source": "real",
+      "size_bytes": 235641,
+      "alt_vi": "Vận chuyển module lọc hóa dầu siêu trường siêu trọng dự án Dos Bocas bằng hệ thống SPMT tại bãi Cảng PTSC Phú Mỹ",
+      "alt_en": "Dos Bocas petrochemical refinery module transported via SPMT across PTSC Phu My reinforced yard"
+    },
+    {
+      "path": "/images/real/project-doric-katana-corn.jpg",
+      "category": "project",
+      "width": 1920,
+      "height": 1079,
+      "source": "real",
+      "size_bytes": 447730,
+      "alt_vi": "Tàu Panamax MV DORIC KATANA vận chuyển 71.500 tấn ngô nhập khẩu cập Cầu cảng số 1 PTSC Phú Mỹ",
+      "alt_en": "Panamax bulk carrier MV DORIC KATANA discharging 71,500 MT imported corn at PTSC Phu My Berth 1"
+    },
+    {
+      "path": "/images/real/project-regine-wiebke-wind-vessels.jpg",
+      "category": "project",
+      "width": 1920,
+      "height": 1079,
+      "source": "real",
+      "size_bytes": 396975,
+      "alt_vi": "Hai tàu chuyên dụng MV REGINE và MV WIEBKE cùng làm hàng xuất khẩu tháp điện gió tại Cầu cảng số 1 PTSC Phú Mỹ",
+      "alt_en": "Heavy-lift vessels MV REGINE and MV WIEBKE simultaneously loading offshore wind towers at PTSC Phu My Port"
+    },
+    {
+      "path": "/images/real/project-cswind-towers-yard.jpg",
+      "category": "project",
+      "width": 1920,
+      "height": 1275,
+      "source": "real",
+      "size_bytes": 290746,
+      "alt_vi": "Các đốt tháp điện gió (~150 tấn/đốt) của CS Wind tập kết tại bãi gia cố Cảng PTSC Phú Mỹ chờ xuất khẩu",
+      "alt_en": "CS Wind offshore wind turbine tower sections staged on PTSC Phu My reinforced open yard for export"
+    },
+    {
+      "path": "/images/real/project-cswind-heavy-forklift.jpg",
+      "category": "project",
+      "width": 750,
+      "height": 600,
+      "source": "real",
+      "size_bytes": 296845,
+      "alt_vi": "Xe nâng chuyên dụng tải trọng lớn nâng hạ đốt tháp điện gió tại bãi thiết bị Cảng PTSC Phú Mỹ",
+      "alt_en": "Twin heavy-capacity forklifts handling a wind turbine tower section at PTSC Phu My yard"
+    },
+    {
+      "path": "/images/real/project-shipunloader-autk-1.jpg",
+      "category": "project",
+      "width": 1835,
+      "height": 1046,
+      "source": "real",
+      "size_bytes": 274845,
+      "alt_vi": "Tiếp nhận và vận chuyển thiết bị bốc dỡ tàu Shipunloader AUTK siêu trường trên hệ thống SPMT tại Cảng PTSC Phú Mỹ",
+      "alt_en": "Receiving and rolling oversized Shipunloader AUTK crane on SPMT trailers at PTSC Phu My quay"
+    },
+    {
+      "path": "/images/real/project-shipunloader-autk-2.jpg",
+      "category": "project",
+      "width": 1822,
+      "height": 1050,
+      "source": "real",
+      "size_bytes": 308111,
+      "alt_vi": "Đội ngũ kỹ sư giám sát tiếp nhận cụm thiết bị bốc dỡ tàu siêu trọng Shipunloader AUTK tại Cảng PTSC Phú Mỹ",
+      "alt_en": "Port engineers supervising oversized Shipunloader AUTK heavy-lift transfer at PTSC Phu My Port"
+    },
+    {
+      "path": "/images/real/project-urea-bulk-tipping.jpg",
+      "category": "project",
+      "width": 1430,
+      "height": 806,
+      "source": "real",
+      "size_bytes": 242889,
+      "alt_vi": "Xe ben đổ phân bón Đạm Phú Mỹ hàng rời vào máng thu gom tiêu chuẩn sạch phục vụ xuất khẩu",
+      "alt_en": "Dump truck discharging bulk Phu My Urea fertilizer into clean containment hopper tray for vessel loading"
+    },
+    {
+      "path": "/images/real/project-urea-clamshell-grab.jpg",
+      "category": "project",
+      "width": 1430,
+      "height": 806,
+      "source": "real",
+      "size_bytes": 220488,
+      "alt_vi": "Gầu ngoạm chuyên dụng xếp phân bón Đạm Phú Mỹ hàng rời xuống hầm tàu tại Cầu cảng số 1",
+      "alt_en": "Clamshell grab loading bulk Phu My Urea fertilizer directly into export vessel hold"
+    },
+    {
+      "path": "/images/real/ops-berth1-liebherr-cranes.jpg",
+      "category": "operations",
+      "width": 1920,
+      "height": 1080,
+      "source": "real",
+      "size_bytes": 541843,
+      "alt_vi": "Hệ thống cẩu bờ đa năng Liebherr mang thương hiệu PTSC PHU MY PORT cùng phễu xả và gầu ngoạm trên Cầu cảng số 1",
+      "alt_en": "PTSC Phu My Port branded Liebherr shore cranes with discharge hoppers and clamshell grabs on Berth 1"
+    },
+    {
+      "path": "/images/real/ops-berth1-bulk-carrier.jpg",
+      "category": "operations",
+      "width": 1920,
+      "height": 1020,
+      "source": "real",
+      "size_bytes": 334060,
+      "alt_vi": "Tàu hàng rời trọng tải lớn đang xếp dỡ dưới hai cẩu bờ Liebherr tại Cầu cảng số 1 PTSC Phú Mỹ",
+      "alt_en": "Deep-sea bulk carrier working under twin Liebherr shore cranes at PTSC Phu My Berth 1"
+    },
+    {
+      "path": "/images/real/ops-berth-barge-conveyor.jpg",
+      "category": "operations",
+      "width": 1920,
+      "height": 1080,
+      "source": "real",
+      "size_bytes": 439207,
+      "alt_vi": "Sà lan thủy nội địa tiếp nhận phân bón đóng bao qua hệ thống băng tải tại khu vực cầu bến nội địa PTSC Phú Mỹ",
+      "alt_en": "Inland waterway barge loading bagged fertilizer via ship-loader conveyor at PTSC Phu My barge berth"
+    },
+    {
+      "path": "/images/real/ops-warehouses-b1-b2.jpg",
+      "category": "infrastructure",
+      "width": 1920,
+      "height": 1080,
+      "source": "real",
+      "size_bytes": 347312,
+      "alt_vi": "Cụm nhà kho kín B1 và B2 (19.000 m², sức chứa 100.000 tấn) tại Cảng PTSC Phú Mỹ",
+      "alt_en": "Twin covered warehouses B1 and B2 (19,000 sqm, 100,000 MT capacity) at PTSC Phu My Port"
+    },
+    {
+      "path": "/images/real/ops-berths-dual-aerial.jpg",
+      "category": "operations",
+      "width": 1600,
+      "height": 800,
+      "source": "real",
+      "size_bytes": 274504,
+      "alt_vi": "Ảnh flycam thực tế Cầu cảng số 1 nước sâu và khu bến sà lan số 2–4 khai thác song song",
+      "alt_en": "Real aerial photograph of deep-water Berth 1 and domestic barge basin operating in parallel"
+    },
+    {
+      "path": "/images/real/ops-terminal-office-aerial.jpg",
+      "category": "infrastructure",
+      "width": 1600,
+      "height": 800,
+      "source": "real",
+      "size_bytes": 376539,
+      "alt_vi": "Ảnh flycam thực tế khu điều hành, tòa nhà văn phòng 4 tầng (>3.030 m²) và hệ thống kho bãi Cảng PTSC Phú Mỹ",
+      "alt_en": "Real aerial view of PTSC Phu My 4-story administration office building, gate complex, warehouses, and yards"
+    },
+    {
+      "path": "/images/real/ops-berth1-panamax-aerial.jpg",
+      "category": "operations",
+      "width": 1600,
+      "height": 800,
+      "source": "real",
+      "size_bytes": 317580,
+      "alt_vi": "Ảnh toàn cảnh thực tế tàu Panamax làm hàng dưới 03 cẩu bờ Liebherr trên luồng sông Thị Vải",
+      "alt_en": "Real aerial panorama of Panamax bulk vessel working under three Liebherr cranes on Thi Vai River"
+    },
+    {
+      "path": "/images/real/equip-tandem-liebherr-lift.jpg",
+      "category": "equipment",
+      "width": 678,
+      "height": 450,
+      "source": "real",
+      "size_bytes": 174827,
+      "alt_vi": "Phối hợp nâng đôi (tandem lift) bằng hai cẩu bờ Liebherr xếp dỡ kết cấu siêu dài tại Cảng PTSC Phú Mỹ",
+      "alt_en": "Tandem heavy lift executed by twin Liebherr shore cranes at PTSC Phu My Port"
+    },
+    {
+      "path": "/images/real/equip-hopper-truck-loading.jpg",
+      "category": "equipment",
+      "width": 678,
+      "height": 450,
+      "source": "real",
+      "size_bytes": 375306,
+      "alt_vi": "Phễu xả hàng rời dung tích lớn cấp hàng trực tiếp lên xe tải tại Cầu cảng số 1 PTSC Phú Mỹ",
+      "alt_en": "High-capacity port discharge hopper transferring bulk cargo directly into haulage truck"
+    },
+    {
+      "path": "/images/real/equip-clamshell-grabs.jpg",
+      "category": "equipment",
+      "width": 678,
+      "height": 450,
+      "source": "real",
+      "size_bytes": 268650,
+      "alt_vi": "Bộ gầu ngoạm cơ khí chuyên dụng sức chứa 5–20 tấn phục vụ xếp dỡ nông sản và hàng rời",
+      "alt_en": "Heavy-duty mechanical clamshell grabs (5–20 MT capacity) for bulk and agricultural discharge"
+    },
+    {
+      "path": "/images/real/cert-iso-9001-2015.jpg",
+      "category": "certification",
+      "width": 1241,
+      "height": 1754,
+      "source": "real",
+      "size_bytes": 511583,
+      "alt_vi": "Chứng chỉ Hệ thống Quản lý Chất lượng ISO 9001:2015 do BSI Vương quốc Anh cấp cho PTSC Phú Mỹ",
+      "alt_en": "Official BSI UK Certificate of Registration for ISO 9001:2015 Quality Management System"
+    },
+    {
+      "path": "/images/real/cert-iso-14001-2015.jpg",
+      "category": "certification",
+      "width": 1241,
+      "height": 1754,
+      "source": "real",
+      "size_bytes": 518687,
+      "alt_vi": "Chứng chỉ Hệ thống Quản lý Môi trường ISO 14001:2015 do BSI Vương quốc Anh cấp cho PTSC Phú Mỹ",
+      "alt_en": "Official BSI UK Certificate of Registration for ISO 14001:2015 Environmental Management System"
+    },
+    {
+      "path": "/images/real/cert-iso-45001-2018.jpg",
+      "category": "certification",
+      "width": 1241,
+      "height": 1754,
+      "source": "real",
+      "size_bytes": 530598,
+      "alt_vi": "Chứng chỉ Hệ thống Quản lý An toàn Sức khỏe Nghề nghiệp ISO 45001:2018 do BSI UK cấp cho PTSC Phú Mỹ",
+      "alt_en": "Official BSI UK Certificate of Registration for ISO 45001:2018 Occupational Health & Safety Management"
+    },
+    {
+      "path": "/images/real/cert-isps-socpf-121.jpg",
+      "category": "certification",
+      "width": 1131,
+      "height": 1600,
+      "source": "real",
+      "size_bytes": 403332,
+      "alt_vi": "Giấy chứng nhận Phù hợp An ninh Cảng biển Quốc tế ISPS Code số ISPS/SoCPF/121/VN",
+      "alt_en": "Official Statement of Compliance of a Port Facility under ISPS Code (ISPS/SoCPF/121/VN)"
+    },
+    {
+      "path": "/images/real/cert-vinamarine-124-2020.png",
+      "category": "certification",
+      "width": 793,
+      "height": 1121,
+      "source": "real",
+      "size_bytes": 830736,
+      "alt_vi": "Giấy chứng nhận đủ điều kiện kinh doanh khai thác cảng biển số 124/2020/GCN-CHHVN do Cục Hàng hải Việt Nam cấp",
+      "alt_en": "Official Port Operation Eligibility Certificate No. 124/2020/GCN-CHHVN issued by Vietnam Maritime Administration"
+    }
+  ],
+  "documents": [
+    {
+      "path": "/docs/PTSC-Phu-My-Company-Profile-2026.pdf",
+      "category": "profile",
+      "ref_code": "PTSCPM-PROF-2026",
+      "title_vi": "Hồ Sơ Năng Lực Cảng PTSC Phú Mỹ 2026",
+      "title_en": "PTSC Phu My Port Capability Profile 2026",
+      "size_bytes": 106540,
+      "size_label": "104 KB"
+    },
+    {
+      "path": "/docs/PTSC-Phu-My-Port-Tariff-2026.pdf",
+      "category": "tariff",
+      "ref_code": "PTSCPM-TARIFF-2026",
+      "title_vi": "Biểu Giá Dịch Vụ Cảng Biển PTSC Phú Mỹ Năm 2026",
+      "title_en": "PTSC Phu My Port Service Tariff Schedule 2026",
+      "size_bytes": 110768,
+      "size_label": "108 KB"
+    },
+    {
+      "path": "/docs/PTSC-Phu-My-AGM-Notice-2026.pdf",
+      "category": "shareholder",
+      "ref_code": "TB-01/2026/PTSCPM-HDQT",
+      "title_vi": "Thông Báo Mời Họp & Chương Trình ĐHĐCĐ Thường Niên 2026",
+      "title_en": "Notice & Agenda of 2026 Annual General Meeting of Shareholders",
+      "size_bytes": 84911,
+      "size_label": "83 KB"
+    },
+    {
+      "path": "/docs/PTSC-Phu-My-Financial-Report-2025.pdf",
+      "category": "shareholder",
+      "ref_code": "BCTC-2025/PTSCPM-KT",
+      "title_vi": "Tóm Tắt Báo Cáo Tài Chính Kiểm Toán Năm 2025",
+      "title_en": "Audited Financial Highlights Report FY 2025",
+      "size_bytes": 100811,
+      "size_label": "98 KB"
+    },
+    {
+      "path": "/docs/PTSC-Phu-My-Dividend-Notice-2025.pdf",
+      "category": "shareholder",
+      "ref_code": "NQ-12/2026/PTSCPM-HDQT",
+      "title_vi": "Nghị Quyết HĐQT & Thông Báo Chi Trả Cổ Tức Tiền Mặt",
+      "title_en": "Board Resolution & Cash Dividend Distribution Notice",
+      "size_bytes": 82781,
+      "size_label": "81 KB"
+    },
+    {
+      "path": "/docs/PTSC-Phu-My-Tender-Package-2026.pdf",
+      "category": "tender",
+      "ref_code": "HSMT-2026/PTSCPM-KH",
+      "title_vi": "Hướng Dẫn Hồ Sơ Mời Thầu & Tiêu Chuẩn Nhà Thầu 2026",
+      "title_en": "Procurement Bidding Package & HSE Qualification Guidelines 2026",
+      "size_bytes": 84815,
+      "size_label": "83 KB"
+    }
+  ]
+}

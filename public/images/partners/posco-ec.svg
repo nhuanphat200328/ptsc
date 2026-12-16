@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" width="220" height="64" role="img" aria-label="POSCO E and C">
+  <g fill="#0B1F3A">
+    <rect x="8" y="16" width="36" height="32" rx="2" fill="none" stroke="#0B1F3A" stroke-width="2"/>
+    <line x1="15" y1="24" x2="37" y2="24" stroke="#0B1F3A" stroke-width="2.5"/>
+    <line x1="15" y1="32" x2="33" y2="32" stroke="#0B1F3A" stroke-width="2.5"/>
+    <line x1="15" y1="40" x2="29" y2="40" stroke="#0B1F3A" stroke-width="2.5"/>
+    <text x="54" y="32" font-family="'Space Grotesk', 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="0.05em">POSCO E&amp;C</text>
+    <text x="54" y="47" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.09em" fill="#4A5E78">ENGINEERING &amp; CONSTRUCTION</text>
+  </g>
+</svg>

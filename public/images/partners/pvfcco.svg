@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" width="220" height="64" role="img" aria-label="PVFCCo - Dam Phu My">
+  <g fill="#0B1F3A">
+    <!-- Architectural droplet/flame emblem -->
+    <rect x="8" y="14" width="36" height="36" rx="4" fill="none" stroke="#0B1F3A" stroke-width="2"/>
+    <path d="M26 21C26 21 18 29.5 18 34.5C18 39 21.6 42.5 26 42.5C30.4 42.5 34 39 34 34.5C34 29.5 26 21 26 21ZM26 39C23.8 39 22 37.2 22 35C22 32.8 24.5 29.2 26 27.3C27.5 29.2 30 32.8 30 35C30 37.2 28.2 39 26 39Z"/>
+    <text x="54" y="32" font-family="'Space Grotesk', 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0.06em">PVFCCo</text>
+    <text x="54" y="47" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.08em" fill="#4A5E78">ĐẠM PHÚ MỸ · DPM</text>
+  </g>
+</svg>

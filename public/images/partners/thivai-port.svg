@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" width="220" height="64" role="img" aria-label="Cang Tong hop Thi Vai">
+  <g fill="#0B1F3A">
+    <!-- Port crane & water wave mark -->
+    <path d="M12 40H40M17 40V22L36 17M25 20V31M25 31H31" fill="none" stroke="#0B1F3A" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M10 46C14 44 18 44 22 46C26 48 30 48 34 46C37 44.5 39 44.5 42 46" fill="none" stroke="#0B1F3A" stroke-width="2"/>
+    <text x="50" y="31" font-family="'Space Grotesk', 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.05em">CẢNG THỊ VẢI</text>
+    <text x="50" y="46" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="8.2" font-weight="600" letter-spacing="0.08em" fill="#4A5E78">THI VAI PORT · 36% EQUITY</text>
+  </g>
+</svg>

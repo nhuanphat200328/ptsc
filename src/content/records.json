@@ -1,0 +1,3353 @@
+{
+  "domain": {
+    "BERTHS": [
+      {
+        "id": "berth-1",
+        "code": "Berth 1",
+        "name": {
+          "vi": "Cầu cảng số 1 (Cầu tàu nước sâu)",
+          "en": "Berth No. 1 (Deep-Water Main Quay)"
+        },
+        "length_m": 384.3,
+        "operational_length_note": {
+          "vi": "384,3 m kết cấu (>400 m chiều dài khai thác thực tế)",
+          "en": "384.3 m structural (>400 m effective working length)"
+        },
+        "depth_m": -14.5,
+        "max_dwt": "> 80.000 DWT",
+        "vessel_classes": {
+          "vi": "Tàu Handymax, Supramax, Panamax, tàu hàng dự án siêu trường siêu trọng",
+          "en": "Handymax, Supramax, Panamax bulkers and heavy-lift project vessels"
+        },
+        "cranes": {
+          "vi": "02 cẩu Liebherr 40T (tầm với 32m, nâng đến 60T) + 02 cẩu Liebherr 30T (tầm với 28m) + băng tải 1.000 tấn/giờ",
+          "en": "2× Liebherr 40T (32m outreach, up to 60T) + 2× Liebherr 30T (28m outreach) + 1,000 MT/hr conveyor"
+        },
+        "cargo_focus": {
+          "vi": "Nông sản rời, Đạm Phú Mỹ xuất khẩu, sắt thép cuộn/tấm, tháp điện gió, module dầu khí",
+          "en": "Bulk grain & feed, Phu My Urea export, steel coils/plates, wind towers, oil & gas modules"
+        },
+        "connectivity": {
+          "vi": "Bờ phải luồng hàng hải Vũng Tàu – Thị Vải, tiếp cận trực tiếp tuyến tàu viễn dương",
+          "en": "Right bank of Vung Tau – Thi Vai fairway with direct ocean-going channel access"
+        },
+        "apron_load": "4 – 6 MT/m² (gia cố vùng làm hàng nặng)"
+      },
+      {
+        "id": "berth-2",
+        "code": "Berth 2",
+        "name": {
+          "vi": "Cầu cảng số 2 (Cầu tàu ven biển & sà lan)",
+          "en": "Berth No. 2 (Coastal & Barge Quay)"
+        },
+        "length_m": 130,
+        "operational_length_note": {
+          "vi": "130 m tiếp nhận đồng thời tàu ven biển và sà lan lớn",
+          "en": "130 m accommodating coastal vessels and high-capacity barges"
+        },
+        "depth_m": -6.5,
+        "max_dwt": "2.500 – 4.000 DWT",
+        "vessel_classes": {
+          "vi": "Tàu hàng nội địa, sà lan chở phân bón, thép và nông sản trung chuyển",
+          "en": "Domestic coasters, fertilizer, steel and transshipment grain barges"
+        },
+        "cranes": {
+          "vi": "Cẩu bánh lốp 30–160T, băng tải xuất đạm bao/rời, phễu xả di động",
+          "en": "30–160T mobile cranes, bagged/bulk urea loaders, mobile hoppers"
+        },
+        "cargo_focus": {
+          "vi": "Đạm Phú Mỹ nội địa, thép cuộn, thức ăn chăn nuôi, hàng bao tổng hợp",
+          "en": "Domestic Phu My fertilizer, steel coils, animal feed, bagged general cargo"
+        },
+        "connectivity": {
+          "vi": "Trung chuyển đường thủy nội địa đi TP. Hồ Chí Minh, Đồng Nai và miền Trung",
+          "en": "Inland waterway distribution to Ho Chi Minh City, Dong Nai and Central Vietnam"
+        },
+        "apron_load": "4 MT/m²"
+      },
+      {
+        "id": "berth-3",
+        "code": "Berth 3",
+        "name": {
+          "vi": "Cầu cảng số 3 (Cầu sà lan thủy nội địa)",
+          "en": "Berth No. 3 (Inland Waterway Quay)"
+        },
+        "length_m": 130,
+        "operational_length_note": {
+          "vi": "130 m chuyên dụng chuyển tải sà lan và cấp hàng nhà máy",
+          "en": "130 m dedicated to barge transshipment and industrial park feed"
+        },
+        "depth_m": -6,
+        "max_dwt": "1.500 – 2.500 DWT",
+        "vessel_classes": {
+          "vi": "Sà lan tự hành, sà lan đẩy kết nối vùng nguyên liệu và khu công nghiệp",
+          "en": "Self-propelled and pusher barges serving industrial zones and river depots"
+        },
+        "cranes": {
+          "vi": "Cẩu di động, hệ thống băng tải đóng bao trực tiếp và xe nâng 3,5–30T",
+          "en": "Mobile cranes, direct bagging conveyors and 3.5–30T forklifts"
+        },
+        "cargo_focus": {
+          "vi": "Nông sản rời sang sà lan, phân bón đóng bao, nguyên liệu sản xuất KCN Phú Mỹ",
+          "en": "Barge-to-ship grain, bagged fertilizer, industrial raw materials for Phu My IPs"
+        },
+        "connectivity": {
+          "vi": "Kết nối mạng lưới sông Đồng Nai, Thị Vải và tuyến vận tải Đồng bằng sông Cửu Long",
+          "en": "Linked to Dong Nai – Thi Vai rivers and Mekong Delta waterway corridors"
+        },
+        "apron_load": "4 MT/m²"
+      },
+      {
+        "id": "berth-4",
+        "code": "Berth 4",
+        "name": {
+          "vi": "Cầu cảng số 4 (Cầu hàng tổng hợp & kết nối Bắc – Nam)",
+          "en": "Berth No. 4 (General Cargo & Feeder Quay)"
+        },
+        "length_m": 60,
+        "operational_length_note": {
+          "vi": "60 m phục vụ tàu hàng tổng hợp và sà lan tuyến ĐBSCL – miền Bắc",
+          "en": "60 m serving general cargo vessels and Mekong Delta – Northern feeder routes"
+        },
+        "depth_m": -5.5,
+        "max_dwt": "Đến 2.500 DWT",
+        "vessel_classes": {
+          "vi": "Tàu hàng tổng hợp ven biển, sà lan dịch vụ vật tư dầu khí",
+          "en": "Coastal general cargo ships and oilfield supply barges"
+        },
+        "cranes": {
+          "vi": "Cẩu bánh lốp, xe nâng hàng nặng và kết nối trực tiếp bãi chế tạo cơ khí",
+          "en": "Mobile cranes, heavy forklifts with direct transfer to fabrication yard"
+        },
+        "cargo_focus": {
+          "vi": "Thiết bị vật tư dầu khí, ống thép, hàng tổng hợp tuyến ĐBSCL & miền Bắc",
+          "en": "Oilfield supplies, steel pipes, general cargo linking Mekong Delta and Northern ports"
+        },
+        "connectivity": {
+          "vi": "Kết nối linh hoạt giữa đường thủy nội địa và Quốc lộ 51 – Cao tốc Biên Hòa – Vũng Tàu",
+          "en": "Flexible link between inland waterways, National Highway 51 and Bien Hoa – Vung Tau Expressway"
+        },
+        "apron_load": "4 MT/m²"
+      }
+    ],
+    "BRAND_ASSETS": {
+      "logoLight": "/images/brand/logo-ptsc-phumy.svg",
+      "logoDark": "/images/brand/logo-ptsc-phumy-white.svg",
+      "logoOriginalPng": "/images/real/logo-ptsc-phumy.png",
+      "favicon": "/images/brand/favicon.svg",
+      "certBadgesLight": "/images/brand/cert-badges.svg",
+      "certBadgesDark": "/images/brand/cert-badges-dark.svg",
+      "berthSchematic": "/images/brand/port-berth-schematic.svg",
+      "heroMain": "/images/generated/hero-port-main.jpg",
+      "infraAerial": "/images/generated/infra-aerial-overview.jpg",
+      "qhseMain": "/images/generated/qhse-green-port.jpg"
+    },
+    "CERTIFICATIONS": [
+      {
+        "id": "iso-9001",
+        "code": "ISO 9001:2015",
+        "standard": "Quality Management System",
+        "issuer": {
+          "vi": "BSI (Vương quốc Anh)",
+          "en": "BSI (United Kingdom)"
+        },
+        "issued_or_valid": "Hiệu lực liên tục / Active",
+        "scope": {
+          "vi": "Quản lý chất lượng khai thác cảng biển, bốc xếp, kho bãi và dịch vụ dầu khí tổng hợp",
+          "en": "Quality management for seaport operations, cargo handling, warehousing and integrated oil & gas services"
+        },
+        "image": "/images/real/cert-iso-9001-2015.jpg"
+      },
+      {
+        "id": "iso-14001",
+        "code": "ISO 14001:2015",
+        "standard": "Environmental Management System",
+        "issuer": {
+          "vi": "BSI (Vương quốc Anh)",
+          "en": "BSI (United Kingdom)"
+        },
+        "issued_or_valid": "Hiệu lực liên tục / Active",
+        "scope": {
+          "vi": "Kiểm soát môi trường cảng xanh, bụi hàng rời, nước thải công nghiệp và ứng phó sự cố tràn dầu",
+          "en": "Green port environmental management, bulk dust control, wastewater treatment and spill response"
+        },
+        "image": "/images/real/cert-iso-14001-2015.jpg"
+      },
+      {
+        "id": "iso-45001",
+        "code": "ISO 45001:2018",
+        "standard": "Occupational Health & Safety",
+        "issuer": {
+          "vi": "BSI (Vương quốc Anh)",
+          "en": "BSI (United Kingdom)"
+        },
+        "issued_or_valid": "Hiệu lực liên tục / Active",
+        "scope": {
+          "vi": "Hệ thống quản lý an toàn và sức khỏe nghề nghiệp trong nâng hạ hạng nặng, chế tạo cơ khí và khai thác cầu bến",
+          "en": "Occupational health and safety across heavy-lift handling, fabrication yard and berth operations"
+        },
+        "image": "/images/real/cert-iso-45001-2018.jpg"
+      },
+      {
+        "id": "isps-code",
+        "code": "ISPS/SoCPF/121/VN",
+        "standard": "Statement of Compliance of a Port Facility",
+        "issuer": {
+          "vi": "Cục Hàng hải Việt Nam (VINAMARINE)",
+          "en": "Vietnam Maritime Administration (VINAMARINE)"
+        },
+        "issued_or_valid": "Định kỳ đánh giá thường niên",
+        "scope": {
+          "vi": "Tuân thủ Bộ luật Quốc tế về An ninh tàu biển và Bến cảng (ISPS Code) cho tàu biển quốc tế",
+          "en": "Full compliance with the International Ship and Port Facility Security (ISPS) Code for ocean vessels"
+        },
+        "image": "/images/real/cert-isps-socpf-121.jpg"
+      },
+      {
+        "id": "port-license",
+        "code": "124/2020/GCN-CHHVN",
+        "standard": "Certificate of Port Operation Eligibility",
+        "issuer": {
+          "vi": "Cục Hàng hải Việt Nam",
+          "en": "Vietnam Maritime Administration"
+        },
+        "issued_or_valid": "Cấp ngày 29/06/2020",
+        "scope": {
+          "vi": "Giấy chứng nhận đủ điều kiện kinh doanh khai thác Bến cảng Đạm và Dịch vụ dầu khí tổng hợp Phú Mỹ",
+          "en": "Official license to operate Phu My Fertilizer and General Oil & Gas Service Port Terminal"
+        },
+        "image": "/images/real/cert-vinamarine-124-2020.png"
+      }
+    ],
+    "COMPANY_INFO": {
+      "fullName": {
+        "vi": "Công ty Cổ phần Cảng Dịch vụ Dầu khí Tổng hợp Phú Mỹ",
+        "en": "PTSC Phu My Port Joint Stock Company"
+      },
+      "shortName": {
+        "vi": "PTSC Phú Mỹ",
+        "en": "PTSC Phu My"
+      },
+      "englishAbbr": "PTSC PHU MY",
+      "parentCompany": {
+        "vi": "Tổng Công ty Cổ phần Dịch vụ Kỹ thuật Dầu khí Việt Nam (PTSC)",
+        "en": "PetroVietnam Technical Services Corporation (PTSC)"
+      },
+      "groupCompany": {
+        "vi": "Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam (Petrovietnam)",
+        "en": "Vietnam National Industry - Energy Group (Petrovietnam)"
+      },
+      "strategicEquity": {
+        "vi": "Sở hữu 36% vốn điều lệ (cổ đông lớn nhất) tại Công ty Cổ phần Cảng Tổng hợp Thị Vải",
+        "en": "Holds 36% charter capital (largest shareholder) in Thi Vai General Port Joint Stock Company"
+      },
+      "taxCode": "3501811766",
+      "businessRegDate": "04/04/2011",
+      "branchFoundedYear": 2008,
+      "portLicenseCode": "124/2020/GCN-CHHVN",
+      "portLicenseDate": "29/06/2020",
+      "ispsCode": "ISPS/SoCPF/121/VN",
+      "address": {
+        "vi": "Đường số 3, KCN Phú Mỹ I, Phường Phú Mỹ, TP. Hồ Chí Minh (Cụm cảng Cái Mép – Thị Vải)",
+        "en": "Road No. 3, Phu My I Industrial Park, Phu My Ward, Ho Chi Minh City, Vietnam (Cai Mep – Thi Vai Port Cluster)"
+      },
+      "tel": "(+84) 254 3921 658 / 659",
+      "fax": "(+84) 254 3921 660",
+      "hotline": "0254.3921.658 / 0915 111 177",
+      "email": "info@ptscphumy.com.vn",
+      "website": "https://ptscphumy.vn",
+      "coordinates": {
+        "lat": 10.57447,
+        "lng": 107.03323,
+        "label": "10°34'28.1\"N 107°01'59.6\"E"
+      },
+      "operatingHours": {
+        "vi": "Khai thác cầu bến 24/7 (3 ca liên tục)",
+        "en": "24/7 Terminal Operations (3 Continuous Shifts)"
+      },
+      "officeHours": {
+        "vi": "Giờ hành chính: 08:00 – 17:00 (Thứ Hai – Thứ Sáu)",
+        "en": "Office Hours: 08:00 – 17:00 (Monday – Friday)"
+      },
+      "shifts": [
+        {
+          "code": "SHIFT-1",
+          "name": {
+            "vi": "Ca 1 (Sáng – Chiều)",
+            "en": "Shift 1 (Day)"
+          },
+          "hours": "07:00 – 15:00",
+          "note": {
+            "vi": "Điều độ tàu, làm hàng cầu bến & giao nhận kho bãi",
+            "en": "Vessel dispatch, berth handling & yard delivery"
+          }
+        },
+        {
+          "code": "SHIFT-2",
+          "name": {
+            "vi": "Ca 2 (Chiều – Tối)",
+            "en": "Shift 2 (Evening)"
+          },
+          "hours": "15:00 – 22:00",
+          "note": {
+            "vi": "Xếp dỡ liên tục tàu mẹ, sà lan & vận hành băng tải",
+            "en": "Continuous mother-vessel, barge & conveyor operations"
+          }
+        },
+        {
+          "code": "SHIFT-3",
+          "name": {
+            "vi": "Ca 3 (Đêm)",
+            "en": "Shift 3 (Night)"
+          },
+          "hours": "22:00 – 07:00",
+          "note": {
+            "vi": "Giải phóng tàu xuyên đêm, chốt sản lượng ca 06:30",
+            "en": "Overnight vessel turnaround, shift closing at 06:30"
+          }
+        }
+      ]
+    },
+    "CORPORATE_DOCS": {
+      "companyProfile": {
+        "url": "/docs/PTSC-Phu-My-Company-Profile-2026.pdf",
+        "name": "PTSC-Phu-My-Company-Profile-2026.pdf",
+        "refCode": "PTSCPM-PROF-2026",
+        "sizeLabel": "104 KB"
+      },
+      "portTariff": {
+        "url": "/docs/PTSC-Phu-My-Port-Tariff-2026.pdf",
+        "name": "PTSC-Phu-My-Port-Tariff-2026.pdf",
+        "refCode": "PTSCPM-TARIFF-2026",
+        "sizeLabel": "108 KB"
+      },
+      "agmNotice2026": {
+        "url": "/docs/PTSC-Phu-My-AGM-Notice-2026.pdf",
+        "name": "PTSC-Phu-My-AGM-Notice-2026.pdf",
+        "refCode": "TB-01/2026/PTSCPM-HDQT",
+        "sizeLabel": "83 KB"
+      },
+      "financialReport2025": {
+        "url": "/docs/PTSC-Phu-My-Financial-Report-2025.pdf",
+        "name": "PTSC-Phu-My-Financial-Report-2025.pdf",
+        "refCode": "BCTC-2025/PTSCPM-KT",
+        "sizeLabel": "98 KB"
+      },
+      "dividendNotice2025": {
+        "url": "/docs/PTSC-Phu-My-Dividend-Notice-2025.pdf",
+        "name": "PTSC-Phu-My-Dividend-Notice-2025.pdf",
+        "refCode": "NQ-12/2026/PTSCPM-HDQT",
+        "sizeLabel": "81 KB"
+      },
+      "tenderPackage2026": {
+        "url": "/docs/PTSC-Phu-My-Tender-Package-2026.pdf",
+        "name": "PTSC-Phu-My-Tender-Package-2026.pdf",
+        "refCode": "HSMT-2026/PTSCPM-KH",
+        "sizeLabel": "83 KB"
+      }
+    },
+    "EQUIPMENT": [
+      {
+        "id": "liebherr-40t",
+        "category": "shore-crane",
+        "name": {
+          "vi": "Cẩu bờ đa năng Liebherr 40T",
+          "en": "Liebherr Multi-Purpose Shore Crane 40T"
+        },
+        "quantity": "02 chiếc",
+        "capacity": "40 tấn (đến 60T)",
+        "reach_or_rate": {
+          "vi": "Tầm với 32 m",
+          "en": "32 m outreach"
+        },
+        "specs": {
+          "vi": "Cẩu bờ chạy ray/di động đa năng chuyên dụng tàu Panamax, hỗ trợ nâng đôi (tandem lift)",
+          "en": "Heavy-duty multi-purpose shore cranes for Panamax vessels, tandem-lift capable"
+        },
+        "application": {
+          "vi": "Xếp dỡ thép cuộn nặng, thiết bị dự án, tháp điện gió, hàng rời dùng gầu ngoạm 20T",
+          "en": "Heavy steel coils, project equipment, wind tower sections, 20T grab bulk discharge"
+        }
+      },
+      {
+        "id": "liebherr-30t",
+        "category": "shore-crane",
+        "name": {
+          "vi": "Cẩu bờ đa năng Liebherr 30T",
+          "en": "Liebherr Multi-Purpose Shore Crane 30T"
+        },
+        "quantity": "02 chiếc",
+        "capacity": "30 tấn",
+        "reach_or_rate": {
+          "vi": "Tầm với 28 m",
+          "en": "28 m outreach"
+        },
+        "specs": {
+          "vi": "Tốc độ chu kỳ cao, tương thích phễu xả bụi thấp và gầu ngoạm thủy lực",
+          "en": "High-cycle shore cranes compatible with dust-controlled hoppers and hydraulic grabs"
+        },
+        "application": {
+          "vi": "Giải phóng nhanh tàu nông sản rời, phân bón, hàng bao và sắt thép tổng hợp",
+          "en": "Rapid discharge of grain, fertilizer, bagged cargo and general steel shipments"
+        }
+      },
+      {
+        "id": "crawler-crane",
+        "category": "mobile-crane",
+        "name": {
+          "vi": "Cẩu bánh xích hạng nặng",
+          "en": "Heavy-Duty Crawler Cranes"
+        },
+        "quantity": "Đội xe chuyên dụng",
+        "capacity": "135 – 250 tấn",
+        "reach_or_rate": {
+          "vi": "Phục vụ toàn khu bãi & Cầu số 1",
+          "en": "Yard-wide & Berth 1 heavy lift"
+        },
+        "specs": {
+          "vi": "Ổn định tải trọng lớn cho thao tác nâng hạ kết cấu giàn khoan và đốt tháp điện gió ~150T",
+          "en": "High-stability heavy lift cranes for offshore jackets and ~150 MT wind tower sections"
+        },
+        "application": {
+          "vi": "Hạ thủy thiết bị siêu trọng, lắp dựng kết cấu tại bãi chế tạo 15.000 m²",
+          "en": "Heavy module load-out and structural assembly at the 15,000 m² fabrication yard"
+        }
+      },
+      {
+        "id": "mobile-crane",
+        "category": "mobile-crane",
+        "name": {
+          "vi": "Cẩu bánh lốp di động",
+          "en": "All-Terrain Mobile Cranes"
+        },
+        "quantity": "Đội xe cơ động",
+        "capacity": "30 – 160 tấn",
+        "reach_or_rate": {
+          "vi": "Cơ động trên 4 cầu bến & 15 ha bãi",
+          "en": "Mobile across 4 berths & 15 ha yards"
+        },
+        "specs": {
+          "vi": "Di chuyển nhanh giữa các cầu sà lan 2, 3, 4 và các lô bãi thép",
+          "en": "Rapid deployment across barge Berths 2–4 and steel storage blocks"
+        },
+        "application": {
+          "vi": "Xếp dỡ thép tấm, ống thép, thiết bị công nghiệp lên xe đầu kéo và sà lan",
+          "en": "Loading steel plates, pipes and industrial equipment onto trucks and barges"
+        }
+      },
+      {
+        "id": "conveyor-urea-agri",
+        "category": "bulk-system",
+        "name": {
+          "vi": "Hệ thống băng tải nông sản & xuất đạm rời",
+          "en": "Bulk Agri & Urea Conveyor Systems"
+        },
+        "quantity": "02 tuyến chuyên dụng",
+        "capacity": "1.000 tấn/giờ",
+        "reach_or_rate": {
+          "vi": "Nông sản 10.000–20.000T/ngày; Đạm rời 8.000–12.000T/ngày",
+          "en": "Agri 10,000–20,000 MT/day; Bulk Urea 8,000–12,000 MT/day"
+        },
+        "specs": {
+          "vi": "Băng tải khép kín giảm rơi vãi, kết nối trực tiếp kho kín 19.000 m² và Cầu cảng số 1",
+          "en": "Enclosed anti-spillage conveyors connecting 19,000 m² warehouses directly to Berth No. 1"
+        },
+        "application": {
+          "vi": "Xuất khẩu Đạm Phú Mỹ hàng rời cho PVFCCo và nhập khẩu ngô, đậu tương, lúa mì",
+          "en": "Bulk Phu My Urea export for PVFCCo and bulk corn, soybean and wheat import"
+        }
+      },
+      {
+        "id": "hoppers-grabs",
+        "category": "bulk-system",
+        "name": {
+          "vi": "Phễu xả & gầu ngoạm thủy lực",
+          "en": "Discharge Hoppers & Hydraulic Grabs"
+        },
+        "quantity": "Đồng bộ 4 dây chuyền",
+        "capacity": "Gầu 5 – 20 tấn",
+        "reach_or_rate": {
+          "vi": "Tương thích tải trọng cẩu Liebherr & cẩu tàu",
+          "en": "Matched to Liebherr & ship gear"
+        },
+        "specs": {
+          "vi": "Phễu xả hạn chế bụi có cửa xả tự động xuống xe tải, sà lan hoặc băng tải",
+          "en": "Dust-suppression hoppers with controlled discharge to trucks, barges or conveyors"
+        },
+        "application": {
+          "vi": "Làm hàng rời khô: ngũ cốc, bã đậu nành, clinker, phân bón rời",
+          "en": "Dry bulk operations: grains, soybean meal, mineral bulk and loose fertilizers"
+        }
+      },
+      {
+        "id": "spmt-forklifts",
+        "category": "transport",
+        "name": {
+          "vi": "Xe nâng hạng nặng, SPT/SPMT & đầu kéo rơ-moóc lùn",
+          "en": "Heavy Forklifts, SPT/SPMT & Low-Bed Trailers"
+        },
+        "quantity": "Đội phương tiện đồng bộ",
+        "capacity": "Xe nâng 3,5 – 30T; SPMT siêu trọng",
+        "reach_or_rate": {
+          "vi": "Vận chuyển nội cảng & hạ thủy trực tiếp",
+          "en": "Internal haulage & direct roll-on"
+        },
+        "specs": {
+          "vi": "Rơ-moóc tự hành đa trục (SPT/SPMT) kết hợp đầu kéo rơ-moóc lùn chuyên chở module lọc dầu",
+          "en": "Multi-axle self-propelled transporters (SPT/SPMT) and low-bed trailers for refinery modules"
+        },
+        "application": {
+          "vi": "Di chuyển thép cuộn 25–30T, thiết bị dự án siêu trường, đốt tháp điện gió",
+          "en": "Handling 25–30 MT steel coils, oversized project modules and wind tower sections"
+        }
+      },
+      {
+        "id": "weighbridge-tos",
+        "category": "digital-utility",
+        "name": {
+          "vi": "Trạm cân điện tử, Smart-TOS & E-Port",
+          "en": "Electronic Weighbridges, Smart-TOS & E-Port"
+        },
+        "quantity": "Kết nối Data Center Tier-3",
+        "capacity": "Cân điện tử 120 tấn",
+        "reach_or_rate": {
+          "vi": "Đồng bộ thời gian thực 24/7",
+          "en": "Real-time 24/7 synchronization"
+        },
+        "specs": {
+          "vi": "Tự động ghi nhận biển số xe, trọng lượng tổng/bì/hàng, xuất phiếu cân điện tử và báo cáo ca",
+          "en": "Automated truck plate capture, gross/tare/net logging, e-weighbridge tickets and shift reports"
+        },
+        "application": {
+          "vi": "Tra cứu trực tuyến vận đơn B/L, phiếu cân, kiểm đếm và điều phối cổng không giấy tờ",
+          "en": "Online B/L, weighbridge and tally lookup plus paperless gate scheduling"
+        }
+      }
+    ],
+    "FACILITIES": [
+      {
+        "id": "covered-warehouse",
+        "category": "warehouse",
+        "name": {
+          "vi": "Hệ thống kho kín & kho ngoại quan",
+          "en": "Covered & Bonded Warehouses"
+        },
+        "area": "19.000 m²",
+        "capacity": {
+          "vi": "Sức chứa 100.000 tấn hàng rời & hàng bao",
+          "en": "100,000 MT storage capacity for bulk & bagged cargo"
+        },
+        "floor_load": {
+          "vi": "Nền bê tông chịu tải cao, chống ẩm, đạt chuẩn lưu trữ nông sản và phân bón",
+          "en": "High-load moisture-protected concrete floors for grain, feed and fertilizer"
+        },
+        "features": {
+          "vi": [
+            "Phân khu riêng cho kho nông sản, kho hàng bao/tổng hợp và kho ngoại quan",
+            "Kết nối hệ thống băng tải khép kín công suất 1.000 tấn/giờ từ Cầu số 1",
+            "Năng suất tiếp nhận & giải phóng nông sản đạt 10.000 – 20.000 tấn/ngày",
+            "Kiểm soát xuất nhập theo lô vận đơn, camera giám sát và PCCC tự động 24/7"
+          ],
+          "en": [
+            "Dedicated zones for agricultural bulk, bagged general cargo and customs-bonded storage",
+            "Linked directly to a 1,000 MT/hr enclosed conveyor line from Berth No. 1",
+            "Agricultural discharge and intake throughput of 10,000 – 20,000 MT/day",
+            "Lot-level inventory control by B/L with 24/7 CCTV and automated fire protection"
+          ]
+        },
+        "image": "/images/generated/service-bulk-agri.jpg"
+      },
+      {
+        "id": "open-yards",
+        "category": "yard",
+        "name": {
+          "vi": "Hệ thống bãi chứa hàng tổng hợp & ngoại quan",
+          "en": "General & Bonded Open Yards"
+        },
+        "area": "> 126.000 m² (~15 ha)",
+        "capacity": {
+          "vi": "Tập kết hàng trăm nghìn tấn thép cuộn, thép tấm, ống thép và hàng dự án",
+          "en": "Large-scale staging for steel coils, plates, pipes and oversized project cargo"
+        },
+        "floor_load": {
+          "vi": "Sức chịu tải trung bình 4 – 6 tấn/m² trên toàn khu bãi",
+          "en": "4 – 6 MT/m² average bearing capacity across yard zones"
+        },
+        "features": {
+          "vi": [
+            "Phân chia rõ bãi ngoại quan, bãi hàng bao, bãi hàng rời và bãi thép cuộn",
+            "Đường nội bộ rộng cho xe siêu trường SPMT và đầu kéo rơ-moóc lùn quay trở dễ dàng",
+            "Trạm cân điện tử đồng bộ dữ liệu trực tiếp về hệ thống Smart-TOS và E-Port",
+            "Hệ thống chiếu sáng cao áp và thoát nước tiêu chuẩn khu công nghiệp Phú Mỹ I"
+          ],
+          "en": [
+            "Segregated bonded yard, bagged cargo pad, bulk pad and steel coil storage bays",
+            "Wide internal haul roads designed for SPMT trailers and low-bed heavy haulers",
+            "Electronic weighbridges synced directly to Smart-TOS and the E-Port portal",
+            "High-mast night lighting and industrial drainage compliant with Phu My I IP standards"
+          ]
+        },
+        "image": "/images/generated/service-steel-cargo.jpg"
+      },
+      {
+        "id": "fabrication-yard",
+        "category": "fabrication",
+        "name": {
+          "vi": "Bãi chế tạo cơ khí & hạ thủy kết cấu ngoài khơi",
+          "en": "Heavy Offshore Fabrication & Load-Out Yard"
+        },
+        "area": "15.000 m²",
+        "capacity": {
+          "vi": "Chế tạo, lắp ráp và hạ thủy module, chân đế giàn khoan và kết cấu điện gió tới >5.000 tấn",
+          "en": "Fabrication, assembly and load-out of offshore jackets, modules and wind structures >5,000 MT"
+        },
+        "floor_load": {
+          "vi": "Nền gia cố đặc biệt chịu tải 30 – 80 tấn/m²",
+          "en": "Heavy-duty reinforced bearing capacity of 30 – 80 MT/m²"
+        },
+        "features": {
+          "vi": [
+            "Nằm sát mép cầu cảng nước sâu, thuận tiện hạ thủy bằng rơ-moóc tự hành SPMT hoặc cẩu hạng nặng",
+            "Đã phục vụ chế tạo kết cấu giàn Chim Sáo (2.000T), Biển Đông 1 (5.000T), EVAPCO (5.400T)",
+            "Cấp điện công nghiệp ổn định từ 03 trạm biến áp 5.600 KVA và hệ thống khí nén – nước ngọt",
+            "Đáp ứng đầy đủ tiêu chuẩn an toàn dầu khí và điện gió ngoài khơi quốc tế"
+          ],
+          "en": [
+            "Directly adjacent to the deep-water quay wall for SPMT roll-on or heavy-crane load-out",
+            "Proven track record on Chim Sao (2,000 MT), Bien Dong 1 (5,000 MT) and EVAPCO (5,400 MT)",
+            "Dedicated industrial power from three 5,600 KVA substations plus water and utility tie-ins",
+            "Operated to international offshore oil & gas and offshore wind HSE specifications"
+          ]
+        },
+        "image": "/images/generated/service-mechanical-yard.jpg"
+      },
+      {
+        "id": "office-building",
+        "category": "office",
+        "name": {
+          "vi": "Tòa nhà văn phòng điều hành & cho thuê",
+          "en": "Port Operations & Commercial Office Building"
+        },
+        "area": "> 3.030 m² (4 tầng)",
+        "capacity": {
+          "vi": "Tầng 1–2 điều hành cảng; Tầng 3–4 văn phòng cho hãng tàu, đại lý, nhà thầu dự án thuê",
+          "en": "Floors 1–2 port operations; Floors 3–4 leased offices for shipping lines, agents and EPC contractors"
+        },
+        "floor_load": {
+          "vi": "Kết cấu văn phòng tiêu chuẩn, thang máy, điều hòa trung tâm và nguồn điện dự phòng",
+          "en": "Commercial-grade structure with elevator, central HVAC and backup generator power"
+        },
+        "features": {
+          "vi": [
+            "Hội trường, phòng họp dự án đầy đủ thiết bị trình chiếu trực tuyến phục vụ chủ tàu và nhà thầu",
+            "Kết nối cáp quang tốc độ cao từ Trung tâm dữ liệu Data Center Tier-3 nội bộ",
+            "Nằm ngay trong khu vực cảng, rút ngắn thời gian phối hợp thủ tục hải quan và giám sát cầu bến",
+            "Bãi đỗ xe rộng rãi, kiểm soát an ninh ra vào theo chuẩn ISPS 24/7"
+          ],
+          "en": [
+            "Conference hall and project meeting rooms equipped for owner and EPC site teams",
+            "High-speed fiber connectivity backed by the terminal's internal Tier-3 Data Center",
+            "On-terminal location minimizing customs turnaround and direct quay supervision time",
+            "Dedicated parking with 24/7 ISPS-compliant gate security control"
+          ]
+        },
+        "image": "/images/generated/infra-aerial-overview.jpg"
+      },
+      {
+        "id": "technical-utilities",
+        "category": "utilities",
+        "name": {
+          "vi": "Hạ tầng kỹ thuật, điện – nước & Data Center Tier-3",
+          "en": "Power, Water Utilities & Tier-3 Data Center"
+        },
+        "area": "Toàn khu cảng (~15 ha)",
+        "capacity": {
+          "vi": "03 trạm biến áp tổng 5.600 KVA, máy phát dự phòng, bồn nước 600 m³",
+          "en": "3 substations totaling 5,600 KVA, standby generators, 600 m³ freshwater tank"
+        },
+        "floor_load": {
+          "vi": "Vận hành liên tục 24/7, tích hợp Smart-TOS và Cổng thông tin E-Port",
+          "en": "24/7 high-availability infrastructure powering Smart-TOS and E-Port"
+        },
+        "features": {
+          "vi": [
+            "Hệ thống điện công suất lớn bảo đảm vận hành đồng thời 04 cẩu bờ Liebherr và băng tải 1.000T/giờ",
+            "Bồn dự trữ nước ngọt 600 m³ đáp ứng cấp nước sinh hoạt cho tàu biển và hệ thống PCCC",
+            "Trung tâm dữ liệu Tier-3 đảm bảo lưu trữ thời gian thực phiếu cân, biên bản kiểm đếm và dữ liệu tàu",
+            "Camera giám sát an ninh ISPS phủ kín cầu bến, cổng cảng và các phân khu kho bãi"
+          ],
+          "en": [
+            "Heavy electrical grid supporting simultaneous operation of 4 Liebherr cranes and 1,000 MT/hr conveyors",
+            "600 m³ freshwater reservoir supplying vessel bunkering water and fire-fighting mains",
+            "Tier-3 Data Center logging real-time weighbridge tickets, tally sheets and vessel manifests",
+            "ISPS CCTV perimeter coverage across all four berths, gates and bonded storage zones"
+          ]
+        },
+        "image": "/images/generated/qhse-green-port.jpg"
+      }
+    ],
+    "ORG_CHART": [
+      {
+        "id": "agm",
+        "level": 1,
+        "group": "governance",
+        "name": {
+          "vi": "Đại hội đồng Cổ đông",
+          "en": "General Meeting of Shareholders"
+        },
+        "role": {
+          "vi": "Cơ quan quyết định cao nhất của Công ty Cổ phần",
+          "en": "Highest governing body of the Joint Stock Company"
+        }
+      },
+      {
+        "id": "bod",
+        "level": 2,
+        "group": "governance",
+        "name": {
+          "vi": "Hội đồng Quản trị",
+          "en": "Board of Directors"
+        },
+        "role": {
+          "vi": "Hoạch định chiến lược, phê duyệt đầu tư và quản trị doanh nghiệp",
+          "en": "Strategic direction, capital investment approval and corporate governance"
+        }
+      },
+      {
+        "id": "bos",
+        "level": 2,
+        "group": "governance",
+        "name": {
+          "vi": "Ban Kiểm soát",
+          "en": "Board of Supervisors"
+        },
+        "role": {
+          "vi": "Giám sát tuân thủ pháp luật, điều lệ và báo cáo tài chính",
+          "en": "Independent audit of statutory compliance, charter and financial reporting"
+        }
+      },
+      {
+        "id": "bom",
+        "level": 3,
+        "group": "executive",
+        "name": {
+          "vi": "Ban Giám đốc",
+          "en": "Board of Management"
+        },
+        "role": {
+          "vi": "Điều hành trực tiếp hoạt động sản xuất kinh doanh, an toàn HSE và khai thác cảng",
+          "en": "Direct executive leadership of port operations, commercial growth and HSE"
+        }
+      },
+      {
+        "id": "dept-ops",
+        "level": 4,
+        "group": "department",
+        "name": {
+          "vi": "Phòng Điều độ Khai thác Cảng",
+          "en": "Port Operations & Dispatch Department"
+        },
+        "role": {
+          "vi": "Lập kế hoạch cầu bến, điều hành tàu, kho bãi và kiểm soát chất lượng làm hàng 24/7",
+          "en": "Berth planning, vessel turnaround, warehouse dispatch and 24/7 cargo control"
+        }
+      },
+      {
+        "id": "dept-finance",
+        "level": 4,
+        "group": "department",
+        "name": {
+          "vi": "Phòng Tài chính Kế toán",
+          "en": "Finance & Accounting Department"
+        },
+        "role": {
+          "vi": "Quản trị tài chính, quyết toán dịch vụ cảng, kiểm toán và quan hệ cổ đông",
+          "en": "Financial management, port billing, audit control and investor reporting"
+        }
+      },
+      {
+        "id": "dept-commercial",
+        "level": 4,
+        "group": "department",
+        "name": {
+          "vi": "Phòng Kinh tế Kế hoạch",
+          "en": "Commercial & Planning Department"
+        },
+        "role": {
+          "vi": "Phát triển thị trường, hợp đồng khách hàng, đấu thầu đầu tư và kế hoạch sản lượng",
+          "en": "Business development, client contracts, procurement tenders and volume planning"
+        }
+      },
+      {
+        "id": "dept-hr",
+        "level": 4,
+        "group": "department",
+        "name": {
+          "vi": "Phòng Hành chính Nhân sự",
+          "en": "Administration & HR Department"
+        },
+        "role": {
+          "vi": "Tổ chức nhân sự, đào tạo nghề cảng, pháp chế, công nghệ thông tin và hành chính",
+          "en": "Human resources, port technical training, legal compliance, IT and administration"
+        }
+      },
+      {
+        "id": "team-vessel",
+        "level": 4,
+        "group": "operation",
+        "name": {
+          "vi": "Đội Điều độ Tàu",
+          "en": "Vessel Dispatch Team"
+        },
+        "role": {
+          "vi": "Phối hợp hoa tiêu, điều phối cập/rời cầu và giám sát làm hàng trực tiếp trên tàu",
+          "en": "Pilot liaison, berthing/unberthing coordination and vessel-side operations"
+        }
+      },
+      {
+        "id": "team-equipment",
+        "level": 4,
+        "group": "operation",
+        "name": {
+          "vi": "Đội Phương tiện",
+          "en": "Equipment & Crane Operations Team"
+        },
+        "role": {
+          "vi": "Vận hành 04 cẩu bờ Liebherr, cẩu bánh xích, cẩu bánh lốp, xe nâng và SPMT",
+          "en": "Operating 4 Liebherr cranes, crawler/mobile cranes, heavy forklifts and SPMT"
+        }
+      },
+      {
+        "id": "team-delivery",
+        "level": 4,
+        "group": "operation",
+        "name": {
+          "vi": "Đội Giao nhận",
+          "en": "Cargo Delivery & Tally Team"
+        },
+        "role": {
+          "vi": "Kiểm đếm hàng hóa, vận hành trạm cân điện tử 120T, thủ tục xuất nhập kho bãi",
+          "en": "Cargo tallying, 120 MT weighbridge operations and yard/warehouse release"
+        }
+      },
+      {
+        "id": "team-foreman",
+        "level": 4,
+        "group": "operation",
+        "name": {
+          "vi": "Đội Đốc công Sản xuất",
+          "en": "Production Stevedoring Foremen"
+        },
+        "role": {
+          "vi": "Chỉ huy trực tiếp các máng xếp dỡ 3 ca, bảo đảm tiến độ và an toàn hầm hàng",
+          "en": "Frontline supervision of 3-shift stevedoring gangs, hold safety and productivity"
+        }
+      },
+      {
+        "id": "team-security",
+        "level": 4,
+        "group": "operation",
+        "name": {
+          "vi": "Đội Bảo vệ",
+          "en": "ISPS Port Security Team"
+        },
+        "role": {
+          "vi": "Kiểm soát an ninh cổng cảng, tuần tra cầu bến, kho ngoại quan theo chuẩn ISPS Code",
+          "en": "Gate access control, quay and bonded yard patrol compliant with ISPS Code"
+        }
+      },
+      {
+        "id": "workshop-mech",
+        "level": 4,
+        "group": "operation",
+        "name": {
+          "vi": "Xưởng Cơ khí Bảo dưỡng",
+          "en": "Mechanical Maintenance Workshop"
+        },
+        "role": {
+          "vi": "Bảo dưỡng dự phòng thiết bị cẩu – băng tải và gia công cơ khí tại bãi chế tạo",
+          "en": "Preventive crane/conveyor maintenance and on-site mechanical fabrication support"
+        }
+      }
+    ],
+    "PARTNERS": [
+      {
+        "id": "petrovietnam",
+        "name": "Petrovietnam",
+        "logo": "/images/partners/petrovietnam.svg",
+        "sector": {
+          "vi": "Tập đoàn Công nghiệp - Năng lượng Quốc gia",
+          "en": "National Industry - Energy Group"
+        },
+        "relationship": {
+          "vi": "Tập đoàn chủ quản",
+          "en": "Parent Group"
+        }
+      },
+      {
+        "id": "ptsc",
+        "name": "PTSC Corporation",
+        "logo": "/images/partners/ptsc.svg",
+        "sector": {
+          "vi": "Dịch vụ Kỹ thuật Dầu khí & Năng lượng",
+          "en": "Oil & Gas and Energy Technical Services"
+        },
+        "relationship": {
+          "vi": "Tổng Công ty mẹ",
+          "en": "Parent Corporation"
+        }
+      },
+      {
+        "id": "pvfcco",
+        "name": "PVFCCo – Đạm Phú Mỹ",
+        "logo": "/images/partners/pvfcco.svg",
+        "sector": {
+          "vi": "Phân bón & Hóa chất Dầu khí",
+          "en": "Fertilizers & Petrochemicals"
+        },
+        "relationship": {
+          "vi": "Khách hàng chiến lược (>500.000 tấn/năm)",
+          "en": "Strategic Client (>500,000 MT/yr)"
+        }
+      },
+      {
+        "id": "thivai-port",
+        "name": "Cảng Tổng hợp Thị Vải",
+        "logo": "/images/partners/thivai-port.svg",
+        "sector": {
+          "vi": "Khai thác Cảng biển Cái Mép – Thị Vải",
+          "en": "Cai Mep – Thi Vai Seaport Operations"
+        },
+        "relationship": {
+          "vi": "Công ty liên kết (PTSC Phú Mỹ sở hữu 36%)",
+          "en": "Associate (36% PTSC Phu My Equity)"
+        }
+      },
+      {
+        "id": "posco-ec",
+        "name": "POSCO E&C",
+        "logo": "/images/partners/posco-ec.svg",
+        "sector": {
+          "vi": "Tổng thầu EPC Lọc hóa dầu & Công nghiệp",
+          "en": "Petrochemical & Industrial EPC Contractor"
+        },
+        "relationship": {
+          "vi": "Đối tác dự án siêu trọng (Dos Bocas)",
+          "en": "Heavy-Lift Project Client (Dos Bocas)"
+        }
+      },
+      {
+        "id": "cs-wind",
+        "name": "CS Wind Vietnam",
+        "logo": "/images/partners/cs-wind.svg",
+        "sector": {
+          "vi": "Sản xuất Tháp điện gió Xuất khẩu",
+          "en": "Export Wind Tower Manufacturing"
+        },
+        "relationship": {
+          "vi": "Khách hàng xuất khẩu tháp điện gió 150T",
+          "en": "150 MT Wind Tower Export Client"
+        }
+      },
+      {
+        "id": "hoa-sen",
+        "name": "Tập đoàn Tôn Hoa Sen",
+        "logo": "/images/partners/hoa-sen.svg",
+        "sector": {
+          "vi": "Sản xuất Tôn & Thép cuộn",
+          "en": "Coated Steel & Coil Manufacturing"
+        },
+        "relationship": {
+          "vi": "Khách hàng xuất nhập thép cuộn",
+          "en": "Steel Coil Import/Export Client"
+        }
+      },
+      {
+        "id": "csvc",
+        "name": "China Steel & Nippon Steel Vietnam (CSVC)",
+        "logo": "/images/partners/csvc.svg",
+        "sector": {
+          "vi": "Thép cán nguội & Thép mạ công nghiệp",
+          "en": "Cold-Rolled & Coated Steel Manufacturing"
+        },
+        "relationship": {
+          "vi": "Khách hàng kho bãi & bốc xếp thép",
+          "en": "Steel Stevedoring & Yard Client"
+        }
+      },
+      {
+        "id": "nippon-pile",
+        "name": "Nippon Steel Pipe / Pile",
+        "logo": "/images/partners/nippon-pile.svg",
+        "sector": {
+          "vi": "Cọc ống thép & Kết cấu hạ tầng biển",
+          "en": "Steel Pipe Piles & Marine Structures"
+        },
+        "relationship": {
+          "vi": "Đối tác cung ứng & xuất nhập ống thép",
+          "en": "Steel Pipe Handling Partner"
+        }
+      },
+      {
+        "id": "vinalogistics",
+        "name": "VinaLogistics & Maritime Agents",
+        "logo": "/images/partners/vinalogistics.svg",
+        "sector": {
+          "vi": "Vận tải đa phương thức & Đại lý tàu biển",
+          "en": "Multimodal Logistics & Ship Agency"
+        },
+        "relationship": {
+          "vi": "Đối tác chuỗi vận tải & sà lan",
+          "en": "Multimodal & Barge Logistics Partner"
+        }
+      }
+    ],
+    "SERVICES": [
+      {
+        "slug": "khai-thac-cang-va-cau-ben",
+        "code": "SRV-01",
+        "icon": "Anchor",
+        "image": "/images/generated/service-berth-ops.jpg",
+        "name": {
+          "vi": "Khai thác cảng & dịch vụ cầu bến nước sâu",
+          "en": "Deep-Water Port & Berth Operations"
+        },
+        "tagline": {
+          "vi": "Đón tàu trên 80.000 DWT, vận hành 3 ca liên tục 24/7 tại luồng Vũng Tàu – Thị Vải",
+          "en": "Receiving vessels >80,000 DWT with continuous 24/7 operations on the Vung Tau – Thi Vai channel"
+        },
+        "summary": {
+          "vi": "4 cầu bến tổng chiều dài hơn 704 m, độ sâu trước bến -14,5 m tại Cầu số 1, kết nối đồng thời tàu viễn dương và hệ thống sà lan thủy nội địa.",
+          "en": "Four berths totaling over 704 m, -14.5 m alongside depth at Berth 1, handling ocean bulkers and inland barges simultaneously."
+        },
+        "overview": {
+          "vi": "Nằm ở bờ phải luồng hàng hải Vũng Tàu – Thị Vải trong cụm cảng nước sâu Cái Mép – Thị Vải, PTSC Phú Mỹ tiếp nhận trực tiếp các tàu Handymax, Panamax trọng tải trên 80.000 DWT không cần giảm tải. Ba cầu bến nội địa số 2, 3 và 4 tạo thành trục chuyển tải khép kín từ tàu mẹ sang sà lan đi TP. Hồ Chí Minh, Đồng bằng sông Cửu Long và các cảng phía Bắc.",
+          "en": "Positioned on the right bank of the Vung Tau – Thi Vai navigation channel within the Cai Mep – Thi Vai deep-water cluster, PTSC Phu My berths Handymax and Panamax vessels above 80,000 DWT directly without lighterage. Domestic Berths 2, 3 and 4 operate alongside Berth 1 to transfer cargo directly to barges serving Ho Chi Minh City, the Mekong Delta and Northern ports."
+        },
+        "metrics": [
+          {
+            "value": "704,3 m",
+            "label": {
+              "vi": "Tổng chiều dài 4 cầu bến",
+              "en": "Combined quay length"
+            }
+          },
+          {
+            "value": "-14,5 m",
+            "label": {
+              "vi": "Độ sâu trước bến Cầu số 1",
+              "en": "Berth 1 alongside depth"
+            }
+          },
+          {
+            "value": ">80.000",
+            "label": {
+              "vi": "Trọng tải tàu (DWT)",
+              "en": "Max vessel capacity (DWT)"
+            }
+          },
+          {
+            "value": "24/7",
+            "label": {
+              "vi": "Khai thác 3 ca liên tục",
+              "en": "3-shift continuous operations"
+            }
+          }
+        ],
+        "capabilities": {
+          "vi": [
+            "Bố trí cầu bến linh hoạt cho tàu viễn dương (Cầu 1) kết hợp làm hàng song song tàu ven biển & sà lan (Cầu 2, 3, 4)",
+            "Cung ứng trọn gói hoa tiêu phối hợp, buộc/cởi dây, cấp nước ngọt (bồn 600 m³) và dịch vụ đại lý hàng hải",
+            "An ninh cảng biển đạt chuẩn quốc tế ISPS Code (ISPS/SoCPF/121/VN), giám sát ra vào 24/7",
+            "Cập nhật tiến độ làm hàng theo từng ca trên hệ thống Smart-TOS và Cổng E-Port công khai"
+          ],
+          "en": [
+            "Coordinated berthing for ocean vessels (Berth 1) running in parallel with coastal ships and barges (Berths 2–4)",
+            "Complete marine support including mooring/unmooring, pilot coordination, freshwater supply (600 m³ tank) and agency liaison",
+            "Full international ISPS Code port facility security (ISPS/SoCPF/121/VN) with 24/7 access control",
+            "Shift-by-shift turnaround reporting published live via Smart-TOS and the public E-Port portal"
+          ]
+        },
+        "cargoes": {
+          "vi": [
+            "Tàu hàng rời Panamax / Handymax",
+            "Tàu hàng tổng hợp & sắt thép",
+            "Tàu chuyên dụng hàng siêu trọng",
+            "Sà lan tuyến ĐBSCL & tàu ven biển Bắc – Nam"
+          ],
+          "en": [
+            "Panamax / Handymax bulk carriers",
+            "General cargo & steel vessels",
+            "Heavy-lift project carriers",
+            "Mekong Delta barges & coastal feeders"
+          ]
+        },
+        "process_steps": [
+          {
+            "step": "01",
+            "title": {
+              "vi": "Đăng ký tàu đến (ETA Notice)",
+              "en": "Pre-Arrival Vessel Notice"
+            },
+            "detail": {
+              "vi": "Đại lý gửi thông báo tàu qua E-Port trước 72 giờ kèm thông số LOA, DWT, mớn nước và sơ đồ hầm hàng.",
+              "en": "Agents submit vessel specs (LOA, DWT, draft, stowage plan) via E-Port 72 hours prior to ETA."
+            }
+          },
+          {
+            "step": "02",
+            "title": {
+              "vi": "Lập kế hoạch cầu bến & ca kíp",
+              "en": "Berth & Shift Planning"
+            },
+            "detail": {
+              "vi": "Phòng Điều độ phân bổ cầu bến, cẩu bờ Liebherr, băng tải và nhân lực theo 3 ca cố định.",
+              "en": "Operations Planning allocates berth window, Liebherr cranes, conveyors and 3-shift gangs."
+            }
+          },
+          {
+            "step": "03",
+            "title": {
+              "vi": "Tiếp nhận tàu & làm hàng 24/7",
+              "en": "Berthing & 24/7 Cargo Ops"
+            },
+            "detail": {
+              "vi": "Đội Điều độ tàu phối hợp hoa tiêu cập cầu, triển khai kiểm đếm và báo cáo sản lượng cuối mỗi ca.",
+              "en": "Marine Dispatch coordinates berthing, tally teams and live shift tonnage reporting."
+            }
+          },
+          {
+            "step": "04",
+            "title": {
+              "vi": "Chốt biên bản kết toán & rời cầu",
+              "en": "Final Statement & Sailing"
+            },
+            "detail": {
+              "vi": "Xuất biên bản kết toán tàu (Final Report) và chứng từ điện tử ngay khi hoàn tất mã hàng cuối cùng.",
+              "en": "Issue certified Final Vessel Report and digital clearance immediately upon completion."
+            }
+          }
+        ],
+        "equipment_used": {
+          "vi": [
+            "04 cẩu bờ đa năng Liebherr (30T – 40T/60T)",
+            "Hệ thống đệm va và bích neo tiêu chuẩn tàu >80.000 DWT",
+            "Bồn cấp nước ngọt 600 m³ & điện bờ 5.600 KVA",
+            "Hệ thống điều hành cảng Smart-TOS"
+          ],
+          "en": [
+            "4× Liebherr multi-purpose shore cranes (30T – 40T/60T)",
+            "Heavy fender & bollard system rated for >80,000 DWT",
+            "600 m³ freshwater supply & 5,600 KVA shore power grid",
+            "Smart-TOS terminal operating system"
+          ]
+        },
+        "related_sector": "steel-general"
+      },
+      {
+        "slug": "boc-xep-hang-roi-va-nong-san",
+        "code": "SRV-02",
+        "icon": "Wheat",
+        "image": "/images/generated/service-bulk-agri.jpg",
+        "name": {
+          "vi": "Bốc xếp hàng rời, nông sản & phân bón",
+          "en": "Bulk, Agri-Commodity & Fertilizer Handling"
+        },
+        "tagline": {
+          "vi": "Giải phóng tàu nông sản 10.000–20.000 tấn/ngày và xuất đạm rời 8.000–12.000 tấn/ngày",
+          "en": "10,000–20,000 MT/day agri discharge and 8,000–12,000 MT/day bulk fertilizer loading"
+        },
+        "summary": {
+          "vi": "Dây chuyền cơ giới hóa đồng bộ gồm gầu ngoạm 5–20T, phễu xả hạn chế bụi, băng tải khép kín 1.000 tấn/giờ và 19.000 m² kho kín chống ẩm.",
+          "en": "Mechanized bulk handling with 5–20T hydraulic grabs, low-dust hoppers, 1,000 MT/hr enclosed conveyors and 19,000 m² dry warehouses."
+        },
+        "overview": {
+          "vi": "PTSC Phú Mỹ là điểm tiếp nhận hàng nông sản nhập khẩu quy mô lớn (ngô hạt, khô dầu đậu nành, lúa mì) cho các nhà máy thức ăn chăn nuôi Đông Nam Bộ và là cảng xuất khẩu chủ lực hơn 500.000 tấn Đạm Phú Mỹ mỗi năm cho PVFCCo. Hệ thống băng tải trực tiếp từ kho ra Cầu số 1 giúp rút ngắn thời gian tàu nằm cầu và giữ tỷ lệ hao hụt ở mức rất thấp.",
+          "en": "PTSC Phu My is a primary gateway for imported feed grains (corn, soybean meal, wheat) serving Southeast Vietnam feed mills and the main export terminal handling over 500,000 MT of Phu My Urea annually for PVFCCo. Direct enclosed conveyors linking the covered warehouses to Berth 1 shorten vessel laytime while keeping cargo loss minimal."
+        },
+        "metrics": [
+          {
+            "value": "10–20k",
+            "label": {
+              "vi": "Tấn nông sản giải phóng/ngày",
+              "en": "MT/day agri throughput"
+            }
+          },
+          {
+            "value": "8–12k",
+            "label": {
+              "vi": "Tấn đạm rời xuất tàu/ngày",
+              "en": "MT/day bulk urea loading"
+            }
+          },
+          {
+            "value": "1.000",
+            "label": {
+              "vi": "Công suất băng tải (tấn/giờ)",
+              "en": "Conveyor rate (MT/hr)"
+            }
+          },
+          {
+            "value": "100.000",
+            "label": {
+              "vi": "Sức chứa kho kín (tấn)",
+              "en": "Covered storage (MT)"
+            }
+          }
+        ],
+        "capabilities": {
+          "vi": [
+            "Giải phóng nhanh tàu nông sản Panamax 65.000–75.000 tấn (như tàu MV DORIC KATANA 71.500 tấn ngô)",
+            "Xuất khẩu Đạm Phú Mỹ hàng rời qua tuyến băng tải riêng biệt và hàng đóng bao 50 kg / bao jumbo 1.000 kg",
+            "Sang mạn trực tiếp tàu mẹ – sà lan hoặc rút hàng vào kho kín 19.000 m² theo yêu cầu chủ hàng",
+            "Cân điện tử 120T đối soát từng xe, xuất phiếu cân và bảng kiểm đếm điện tử theo từng vận đơn"
+          ],
+          "en": [
+            "Rapid turnaround of 65,000–75,000 MT Panamax grain carriers (proven on MV DORIC KATANA, 71,500 MT corn)",
+            "Dedicated bulk urea export conveyor alongside 50 kg bagged and 1,000 kg jumbo-bag handling",
+            "Direct ship-to-barge transshipment or intake into 19,000 m² segregated covered warehouses",
+            "120 MT electronic weighbridge tracking per truck with digital tickets and B/L tally reconciliation"
+          ]
+        },
+        "cargoes": {
+          "vi": [
+            "Ngô hạt, lúa mì, khô dầu đậu nành",
+            "Đạm Phú Mỹ (Ure hạt trong, Ure hạt đục, NPK)",
+            "Nguyên liệu thức ăn chăn nuôi đóng bao & rời",
+            "Hàng rời công nghiệp & khoáng sản khô"
+          ],
+          "en": [
+            "Yellow corn, milling wheat, soybean meal",
+            "Phu My Urea (prilled/granular) & NPK",
+            "Bagged and bulk animal feed ingredients",
+            "Dry industrial bulk and mineral cargoes"
+          ]
+        },
+        "process_steps": [
+          {
+            "step": "01",
+            "title": {
+              "vi": "Kiểm định hầm hàng & vệ sinh dây chuyền",
+              "en": "Hold Inspection & Line Cleaning"
+            },
+            "detail": {
+              "vi": "Giám định độc lập kiểm tra độ sạch băng tải, phễu xả và kho chứa trước khi làm hàng nông sản hoặc phân bón.",
+              "en": "Independent surveyors inspect conveyors, hoppers and warehouse bays before handling begins."
+            }
+          },
+          {
+            "step": "02",
+            "title": {
+              "vi": "Bốc dỡ bằng cẩu bờ, gầu ngoạm & băng tải",
+              "en": "Grab, Hopper & Conveyor Handling"
+            },
+            "detail": {
+              "vi": "Triển khai đồng thời 3–4 máng làm hàng với gầu ngoạm 5–20T, phun sương kiểm soát bụi tại phễu.",
+              "en": "Deploy 3–4 simultaneous gangs using 5–20T grabs with dust-controlled hopper discharge."
+            }
+          },
+          {
+            "step": "03",
+            "title": {
+              "vi": "Cân điện tử & phân bổ kho/xe/sà lan",
+              "en": "Weighing & Dispatch Allocation"
+            },
+            "detail": {
+              "vi": "Mỗi lượt xe hoặc sà lan được ghi nhận trọng lượng thực tế, tự động đồng bộ mã B/L trên E-Port.",
+              "en": "Each truckload or barge lot is weighed electronically and synced by B/L to E-Port."
+            }
+          },
+          {
+            "step": "04",
+            "title": {
+              "vi": "Đối soát hao hụt & hoàn tất chứng từ",
+              "en": "Reconciliation & Final Release"
+            },
+            "detail": {
+              "vi": "Lập biên bản giám định mớn nước (Draft Survey) và bảng quyết toán sản lượng giao chủ hàng.",
+              "en": "Complete Draft Survey reconciliation and issue certified final tonnage statements."
+            }
+          }
+        ],
+        "equipment_used": {
+          "vi": [
+            "Băng tải khép kín 1.000 tấn/giờ",
+            "Phễu xả bụi thấp & gầu ngoạm thủy lực 5–20T",
+            "04 cẩu bờ Liebherr & máy xúc lật trong kho",
+            "Trạm cân điện tử 120T kết nối Smart-TOS"
+          ],
+          "en": [
+            "1,000 MT/hr enclosed conveyor lines",
+            "Low-dust hoppers & 5–20T hydraulic grabs",
+            "4× Liebherr shore cranes & warehouse wheel loaders",
+            "120 MT electronic weighbridges linked to Smart-TOS"
+          ]
+        },
+        "related_sector": "bulk-agri"
+      },
+      {
+        "slug": "hang-sieu-truong-sieu-trong-va-du-an",
+        "code": "SRV-03",
+        "icon": "Construction",
+        "image": "/images/generated/service-heavylift-wind.jpg",
+        "name": {
+          "vi": "Hàng siêu trường, siêu trọng & thiết bị dự án",
+          "en": "Heavy-Lift, Oversized & Project Cargo"
+        },
+        "tagline": {
+          "vi": "Kinh nghiệm thực chiến với module lọc dầu Dos Bocas, tháp điện gió 150T và Shipunloader",
+          "en": "Field-proven on Dos Bocas refinery modules, 150 MT wind towers and port shipunloaders"
+        },
+        "summary": {
+          "vi": "Tổ chức nâng hạ, chằng buộc và vận chuyển thiết bị nặng hàng trăm tấn bằng cẩu bánh xích 250T, cẩu bờ Liebherr và rơ-moóc tự hành SPMT.",
+          "en": "Engineered lifting, lashing and quay-to-yard transport for multi-hundred-ton cargo via 250T crawler cranes, Liebherr cranes and SPMT."
+        },
+        "overview": {
+          "vi": "Với lợi thế sát khu công nghiệp Phú Mỹ và nền bãi gia cố chịu tải 30–80 tấn/m², PTSC Phú Mỹ là đầu mối xuất nhập thiết bị cho các nhà thầu EPC lớn như POSCO E&C, CS Wind và các dự án lọc hóa dầu, điện gió ngoài khơi. Mỗi mã hàng siêu trọng đều được đội kỹ sư lập phương án nâng hạ (Lifting Plan), tính toán phân bố tải trọng cầu bến và giám sát HSE nghiêm ngặt.",
+          "en": "Adjacent to major industrial fabricators in Phu My and backed by 30–80 MT/m² reinforced pads, PTSC Phu My serves EPC contractors including POSCO E&C and CS Wind for petrochemical and wind-energy projects. Every heavy lift executes under a dedicated engineered Lifting Plan, quay bearing verification and strict HSE supervision."
+        },
+        "metrics": [
+          {
+            "value": "250 T",
+            "label": {
+              "vi": "Sức nâng cẩu bánh xích",
+              "en": "Crawler crane capacity"
+            }
+          },
+          {
+            "value": "30–80",
+            "label": {
+              "vi": "Tải trọng nền bãi (tấn/m²)",
+              "en": "Reinforced pad load (MT/m²)"
+            }
+          },
+          {
+            "value": "~150 T",
+            "label": {
+              "vi": "Trọng lượng mỗi đốt tháp điện gió",
+              "en": "Weight per wind tower section"
+            }
+          },
+          {
+            "value": "0",
+            "label": {
+              "vi": "Sự cố an toàn hàng dự án (LTI)",
+              "en": "Project cargo LTI incidents"
+            }
+          }
+        ],
+        "capabilities": {
+          "vi": [
+            "Xuất nhập module nhà máy lọc dầu siêu trường (dự án Dos Bocas – POSCO E&C, ~2.100 tấn trên tàu MV JUMBO KINETIC)",
+            "Tập kết, đảo chuyển và xếp tàu chuỗi tháp điện gió ~150 tấn/đốt cho CS Wind (MV REGINE, MV WIEBKE)",
+            "Tiếp nhận và lắp đặt thiết bị cảng cỡ lớn (Shipunloader AUTK 124 & 7074, nồi hơi, bồn áp lực)",
+            "Lập bản vẽ phương án nâng hạ, tính toán tâm tải, chằng buộc hàng trên boong (lashing & securing) và hộ tống SPMT"
+          ],
+          "en": [
+            "Handling refinery process modules (Dos Bocas – POSCO E&C, ~2,100 MT aboard MV JUMBO KINETIC)",
+            "Staging, marshaling and loading ~150 MT wind tower sections for CS Wind (MV REGINE, MV WIEBKE)",
+            "Receiving large industrial equipment including Shipunloaders AUTK 124 & 7074, boilers and pressure vessels",
+            "Engineered Lifting Plans, center-of-gravity checks, sea-fastening/lashing and SPMT quay transfers"
+          ]
+        },
+        "cargoes": {
+          "vi": [
+            "Module lọc hóa dầu & bồn áp lực siêu trường",
+            "Đốt tháp điện gió, cánh quạt & chân đế điện gió ngoài khơi",
+            "Cẩu cảng, thiết bị bốc dỡ Shipunloader & máy biến áp",
+            "Kết cấu thép nhà máy điện & công trình công nghiệp nặng"
+          ],
+          "en": [
+            "Refinery modules & oversized pressure vessels",
+            "Wind turbine towers, blades & offshore foundations",
+            "Port cranes, shipunloaders & power transformers",
+            "Power plant & heavy industrial steel structures"
+          ]
+        },
+        "process_steps": [
+          {
+            "step": "01",
+            "title": {
+              "vi": "Khảo sát kỹ thuật & lập Lifting Plan",
+              "en": "Engineering Survey & Lifting Plan"
+            },
+            "detail": {
+              "vi": "Kiểm tra bản vẽ mã hàng, vị trí móc cẩu, tải trọng trục SPMT và cường độ nền cầu bến.",
+              "en": "Review cargo drawings, lifting lugs, SPMT axle loads and berth apron bearing limits."
+            }
+          },
+          {
+            "step": "02",
+            "title": {
+              "vi": "Kiểm định thiết bị & họp an toàn (Toolbox Talk)",
+              "en": "Rigging Audit & Safety Briefing"
+            },
+            "detail": {
+              "vi": "Kiểm tra chứng chỉ cáp, ma ní, dầm nâng (spreader beam) và thống nhất tín hiệu với thuyền trưởng/chủ hàng.",
+              "en": "Inspect certified slings, shackles, spreader beams and align signals with vessel crew and MWS."
+            }
+          },
+          {
+            "step": "03",
+            "title": {
+              "vi": "Vận chuyển SPMT & nâng hạ chính xác",
+              "en": "SPMT Transfer & Precision Lift"
+            },
+            "detail": {
+              "vi": "Đưa kiện hàng ra mép bến đúng khung thủy triều, nâng hạ bằng cẩu tàu, cẩu Liebherr hoặc cẩu bánh xích 250T.",
+              "en": "Position cargo at quay edge on tidal window; execute lift with ship gear, Liebherr or 250T crawler."
+            }
+          },
+          {
+            "step": "04",
+            "title": {
+              "vi": "Chằng buộc, nghiệm thu MWS & bàn giao",
+              "en": "Lashing, MWS Sign-Off & Handover"
+            },
+            "detail": {
+              "vi": "Hoàn tất hàn chân đế/chằng buộc an toàn hàng hải, nghiệm thu cùng giám định viên bảo hiểm hàng hải (MWS).",
+              "en": "Complete sea-fastening/lashing and sign off with Marine Warranty Surveyor (MWS)."
+            }
+          }
+        ],
+        "equipment_used": {
+          "vi": [
+            "Cẩu bánh xích 135–250 tấn & cẩu bánh lốp 30–160 tấn",
+            "02 cẩu bờ Liebherr 40T (tối đa 60T, hỗ trợ tandem)",
+            "Rơ-moóc tự hành SPT/SPMT & đầu kéo rơ-moóc lùn",
+            "Dầm nâng chuyên dụng, cáp thép và thiết bị đo lực căng"
+          ],
+          "en": [
+            "135–250T crawler cranes & 30–160T mobile cranes",
+            "2× Liebherr 40T shore cranes (up to 60T, tandem capable)",
+            "SPT/SPMT modular transporters & low-bed trailers",
+            "Certified spreader beams, wire slings and load cells"
+          ]
+        },
+        "related_sector": "heavylift-project"
+      },
+      {
+        "slug": "kho-bai-va-logistics-tich-hop",
+        "code": "SRV-04",
+        "icon": "Warehouse",
+        "image": "/images/generated/service-steel-cargo.jpg",
+        "name": {
+          "vi": "Kho bãi, kho ngoại quan & logistics tích hợp",
+          "en": "Warehousing, Bonded Yard & Integrated Logistics"
+        },
+        "tagline": {
+          "vi": "19.000 m² kho kín, hơn 126.000 m² bãi và chuỗi giao nhận sắt thép – hàng công nghiệp trọn gói",
+          "en": "19,000 m² covered warehouses, >126,000 m² yards and turnkey steel & industrial logistics"
+        },
+        "summary": {
+          "vi": "Cung cấp dịch vụ lưu kho nội địa, kho ngoại quan, khai báo hải quan, đóng rút hàng và vận tải đa phương thức kết nối các KCN Phú Mỹ, Đồng Nai và TP. Hồ Chí Minh.",
+          "en": "Domestic and bonded storage, customs clearance, stuffing/stripping and multimodal haulage serving Phu My IPs, Dong Nai and Ho Chi Minh City."
+        },
+        "overview": {
+          "vi": "Với tổng quỹ đất bãi khoảng 15 ha ngay trong KCN Phú Mỹ I, PTSC Phú Mỹ đáp ứng nhu cầu lưu trữ ngắn và dài hạn cho các doanh nghiệp thép (CSVC, CSGT, Tôn Hoa Sen, Nippon Pile), phân bón, thức ăn chăn nuôi và hàng nhập khẩu chờ làm thủ tục hải quan. Khách hàng theo dõi tồn kho, lịch sử xuất nhập và đăng ký lệnh giao hàng trực tuyến qua Cổng E-Port.",
+          "en": "Across roughly 15 hectares inside Phu My I Industrial Park, PTSC Phu My provides short- and long-term storage for major steel producers (CSVC, CSGT, Hoa Sen Group, Nippon Pile), fertilizer exporters and bonded cargo importers. Customers track stock lots, gate movements and delivery orders directly through E-Port."
+        },
+        "metrics": [
+          {
+            "value": "19.000 m²",
+            "label": {
+              "vi": "Diện tích kho kín",
+              "en": "Covered warehouse area"
+            }
+          },
+          {
+            "value": ">126.000",
+            "label": {
+              "vi": "Bãi chứa hàng (m²)",
+              "en": "Open yard area (m²)"
+            }
+          },
+          {
+            "value": "4–6 T/m²",
+            "label": {
+              "vi": "Sức chịu tải khu bãi",
+              "en": "Yard floor bearing load"
+            }
+          },
+          {
+            "value": "36%",
+            "label": {
+              "vi": "Cổ phần chiến lược tại Cảng Thị Vải",
+              "en": "Strategic stake in Thi Vai Port"
+            }
+          }
+        ],
+        "capabilities": {
+          "vi": [
+            "Khai thác kho ngoại quan và bãi ngoại quan cho hàng nhập khẩu chờ phân phối hoặc tái xuất",
+            "Lưu trữ, đảo chuyển và giao nhận thép cuộn cán nóng/nguội, thép tấm, cọc ống thép bằng xe nâng 30T và ngàm kẹp chuyên dụng",
+            "Vận chuyển đường bộ bằng đầu kéo rơ-moóc và chuyển tải đường thủy bằng sà lan đến tận nhà máy khách hàng",
+            "Dịch vụ thủ tục hải quan, kiểm dịch, giám định số lượng và đóng gói lại hàng hóa theo đơn hàng"
+          ],
+          "en": [
+            "Customs-bonded warehouse and yard operations for imports awaiting distribution or re-export",
+            "Storage and dispatch of HRC/CRC steel coils, steel plates and steel pipe piles via 30T forklifts and coil clamps",
+            "Door-to-door trucking and inland barge deliveries directly to customer plants and depots",
+            "Customs brokerage, quarantine coordination, tally verification and cargo repacking services"
+          ]
+        },
+        "cargoes": {
+          "vi": [
+            "Thép cuộn HRC/CRC, thép tấm, thép hình, cọc ống thép",
+            "Hàng ngoại quan & nguyên liệu sản xuất KCN",
+            "Phân bón đóng bao, hạt nhựa, hóa chất đóng kiện",
+            "Thiết bị máy móc dây chuyền nhà máy"
+          ],
+          "en": [
+            "HRC/CRC steel coils, plates, beams and steel pipe piles",
+            "Bonded cargo & industrial park raw materials",
+            "Bagged fertilizers, polymers and packaged chemicals",
+            "Factory machinery and production line units"
+          ]
+        },
+        "process_steps": [
+          {
+            "step": "01",
+            "title": {
+              "vi": "Tiếp nhận yêu cầu lưu kho & phân lô",
+              "en": "Storage Request & Bay Assignment"
+            },
+            "detail": {
+              "vi": "Khách hàng đăng ký sản lượng, quy cách kiện hàng qua E-Port để cảng bố trí ô kho/bãi phù hợp.",
+              "en": "Clients submit volume and cargo specs on E-Port to reserve dedicated warehouse or yard bays."
+            }
+          },
+          {
+            "step": "02",
+            "title": {
+              "vi": "Nhập kho, kiểm đếm & cập nhật Smart-TOS",
+              "en": "Intake, Tally & Smart-TOS Logging"
+            },
+            "detail": {
+              "vi": "Kiểm tra tình trạng ngoại quan từng cuộn/kiện, gắn mã lô vận đơn và nhập hệ thống tồn kho.",
+              "en": "Inspect exterior condition per coil/package, tag by B/L lot and post live inventory."
+            }
+          },
+          {
+            "step": "03",
+            "title": {
+              "vi": "Bảo quản & kiểm soát định kỳ",
+              "en": "Custody & Routine Monitoring"
+            },
+            "detail": {
+              "vi": "Tuần tra an ninh ISPS 24/7, kiểm tra chèn lót gỗ kê thép, độ ẩm kho nông sản và báo cáo tồn kho.",
+              "en": "24/7 ISPS patrol, timber dunnage checks for steel, humidity monitoring and periodic stock reports."
+            }
+          },
+          {
+            "step": "04",
+            "title": {
+              "vi": "Cấp lệnh ra cổng & giao hàng đa phương thức",
+              "en": "Gate Pass & Multimodal Release"
+            },
+            "detail": {
+              "vi": "Duyệt đăng ký xe qua E-Port, cân điện tử hai chiều và xuất phiếu giao hàng điện tử.",
+              "en": "Approve truck gate pass via E-Port, execute tare/gross weighing and issue e-delivery notes."
+            }
+          }
+        ],
+        "equipment_used": {
+          "vi": [
+            "Xe nâng 3,5 – 30 tấn gắn cành nâng cuộn thép",
+            "Cẩu bánh lốp 30–160T đảo chuyển bãi thép",
+            "Hệ thống kho kín 19.000 m² & bãi ngoại quan >126.000 m²",
+            "Trạm cân điện tử 120T & Cổng E-Port"
+          ],
+          "en": [
+            "3.5–30T forklifts with steel-coil rams",
+            "30–160T mobile cranes for steel yard marshaling",
+            "19,000 m² warehouses & >126,000 m² bonded/open yards",
+            "120 MT weighbridges & E-Port portal"
+          ]
+        },
+        "related_sector": "steel-general"
+      },
+      {
+        "slug": "co-khi-che-tao-va-van-phong-cho-thue",
+        "code": "SRV-05",
+        "icon": "Wrench",
+        "image": "/images/generated/service-mechanical-yard.jpg",
+        "name": {
+          "vi": "Bãi chế tạo cơ khí ngoài khơi & văn phòng cho thuê",
+          "en": "Offshore Fabrication Yard & Office Leasing"
+        },
+        "tagline": {
+          "vi": "15.000 m² bãi gia cố 30–80 tấn/m² sát mép bến cùng tòa nhà văn phòng >3.030 m²",
+          "en": "15,000 m² 30–80 MT/m² quay-side fabrication yard plus >3,030 m² commercial office building"
+        },
+        "summary": {
+          "vi": "Cho thuê bãi chế tạo kết cấu giàn khoan dầu khí, điện gió ngoài khơi, gia công cơ khí bảo dưỡng và văn phòng dự án ngay trong khu cảng nước sâu.",
+          "en": "Quay-side leasing for oil & gas and offshore wind fabrication, mechanical maintenance workshop services, and on-port project offices."
+        },
+        "overview": {
+          "vi": "Khu bãi chế tạo cơ khí rộng 15.000 m² với nền gia cố chịu tải 30–80 tấn/m² nằm trực tiếp phía sau cầu cảng nước sâu, giúp các nhà thầu dầu khí và năng lượng tái tạo cắt giảm tối đa chi phí vận chuyển siêu trọng khi hạ thủy. Song song đó, tầng 3 và tầng 4 tòa nhà văn phòng >3.030 m² cung cấp không gian làm việc tiêu chuẩn cho ban quản lý dự án, hãng tàu và đại lý hàng hải.",
+          "en": "Our 15,000 m² reinforced fabrication yard (30–80 MT/m² bearing capacity) sits directly behind the deep-water quay, eliminating overland heavy-haulage bottlenecks during offshore load-out. Complementing the yard, Floors 3 and 4 of our >3,030 m² port building provide move-in-ready office suites and conference facilities for EPC project teams and shipping agencies."
+        },
+        "metrics": [
+          {
+            "value": "15.000 m²",
+            "label": {
+              "vi": "Bãi chế tạo cơ khí gia cố",
+              "en": "Reinforced fabrication yard"
+            }
+          },
+          {
+            "value": "30–80",
+            "label": {
+              "vi": "Tải trọng nền (tấn/m²)",
+              "en": "Bearing load (MT/m²)"
+            }
+          },
+          {
+            "value": ">3.030 m²",
+            "label": {
+              "vi": "Tòa nhà văn phòng 4 tầng",
+              "en": "4-story office building"
+            }
+          },
+          {
+            "value": "5.600 KVA",
+            "label": {
+              "vi": "03 trạm biến áp công nghiệp",
+              "en": "3 industrial substations"
+            }
+          }
+        ],
+        "capabilities": {
+          "vi": [
+            "Cho thuê bãi chế tạo và hạ thủy kết cấu dầu khí, chân đế điện gió ngoài khơi (Chim Sáo 2.000T, Biển Đông 1 5.000T, EVAPCO 5.400T)",
+            "Dịch vụ Xưởng Cơ khí Bảo dưỡng: sửa chữa, gia công kết cấu thép phụ trợ, bảo dưỡng thiết bị nâng hạ",
+            "Cho thuê văn phòng tầng 3–4 tòa nhà điều hành cảng kèm phòng họp, hội trường và hạ tầng cáp quang Data Center Tier-3",
+            "Cung cấp trọn gói tiện ích điện công nghiệp 3 pha, nước ngọt, an ninh ISPS và hỗ trợ cẩu/SPMT tại chỗ"
+          ],
+          "en": [
+            "Leasing quay-side yard for offshore oil & gas and wind structures (Chim Sao 2,000T, Bien Dong 1 5,000T, EVAPCO 5,400T)",
+            "On-site Mechanical Maintenance Workshop for secondary steel fabrication, welding repairs and crane servicing",
+            "Commercial office leasing on Floors 3–4 with meeting rooms, auditorium and Tier-3 Data Center fiber",
+            "Bundled 3-phase industrial power, freshwater, ISPS site security and on-call heavy cranes/SPMT"
+          ]
+        },
+        "cargoes": {
+          "vi": [
+            "Chân đế & khối thượng tầng giàn khoan dầu khí",
+            "Kết cấu chuyển tiếp & chân đế điện gió ngoài khơi",
+            "Module công nghiệp & thiết bị trao đổi nhiệt EVAPCO",
+            "Văn phòng ban điều hành dự án EPC & đại lý tàu biển"
+          ],
+          "en": [
+            "Offshore oil & gas jackets and topsides",
+            "Offshore wind transition pieces and foundations",
+            "Industrial modules & EVAPCO heat-exchange units",
+            "EPC project management offices & maritime agencies"
+          ]
+        },
+        "process_steps": [
+          {
+            "step": "01",
+            "title": {
+              "vi": "Khảo sát mặt bằng & nhu cầu tải trọng",
+              "en": "Site Walkdown & Load Assessment"
+            },
+            "detail": {
+              "vi": "Thống nhất diện tích thuê bãi chế tạo hoặc diện tích sàn văn phòng, nhu cầu điện nước và lịch hạ thủy.",
+              "en": "Confirm yard footprint or office floorplan, utility loads and projected load-out windows."
+            }
+          },
+          {
+            "step": "02",
+            "title": {
+              "vi": "Ký hợp đồng & bàn giao mặt bằng chuẩn HSE",
+              "en": "Contract & HSE Site Handover"
+            },
+            "detail": {
+              "vi": "Thiết lập rào chắn khu vực dự án, cấp thẻ an ninh ISPS cho nhân sự nhà thầu và đấu nối điện nước.",
+              "en": "Establish project perimeter, issue ISPS badges for contractor personnel and activate utility tie-ins."
+            }
+          },
+          {
+            "step": "03",
+            "title": {
+              "vi": "Hỗ trợ thi công, cẩu chuyển & bảo dưỡng",
+              "en": "Execution, Crane & Workshop Support"
+            },
+            "detail": {
+              "vi": "Phối hợp cung ứng cẩu bánh xích, xe nâng, xưởng cơ khí và kiểm soát an toàn công trường 24/7.",
+              "en": "Provide on-demand crawler cranes, forklifts, workshop support and 24/7 joint HSE oversight."
+            }
+          },
+          {
+            "step": "04",
+            "title": {
+              "vi": "Hạ thủy trực tiếp ra sà lan / tàu chuyên dụng",
+              "en": "Direct Quay-Side Load-Out"
+            },
+            "detail": {
+              "vi": "Bố trí cầu bến số 1 cho sà lan bán chìm hoặc tàu hạng nặng tiếp nhận kết cấu xuất khẩu.",
+              "en": "Allocate Berth 1 for heavy-transport barges or semi-submersible vessels to complete export load-out."
+            }
+          }
+        ],
+        "equipment_used": {
+          "vi": [
+            "Bãi gia cố 15.000 m² chịu tải 30–80 tấn/m²",
+            "03 trạm biến áp 5.600 KVA + máy phát dự phòng",
+            "Xưởng Cơ khí Bảo dưỡng & đội cẩu bánh xích 135–250T",
+            "Tòa nhà văn phòng 4 tầng >3.030 m² kết nối Data Center Tier-3"
+          ],
+          "en": [
+            "15,000 m² reinforced yard (30–80 MT/m²)",
+            "3× 5,600 KVA substations + standby generators",
+            "Mechanical Workshop & 135–250T crawler crane fleet",
+            "4-story >3,030 m² office building on Tier-3 Data Center"
+          ]
+        },
+        "related_sector": "mechanical-offshore"
+      }
+    ],
+    "TARIFF_SCHEDULES": [
+      {
+        "id": "berthage-marine",
+        "title": {
+          "vi": "I. Giá dịch vụ cầu bến & hỗ trợ tàu biển",
+          "en": "I. Berthage & Marine Support Services"
+        },
+        "subtitle": {
+          "vi": "Áp dụng cho tàu biển nước ngoài và tàu nội địa cập Cầu cảng số 1 – 4 tại Bến cảng PTSC Phú Mỹ",
+          "en": "Applicable to ocean-going and domestic vessels calling at Berths 1–4, PTSC Phu My Terminal"
+        },
+        "rows": [
+          {
+            "code": "CB-01",
+            "item": {
+              "vi": "Phí sử dụng cầu bến (tàu xuất nhập khẩu)",
+              "en": "Wharfage / Berthage (international vessel)"
+            },
+            "unit": {
+              "vi": "GT / giờ",
+              "en": "GT / hour"
+            },
+            "rate_vnd": "Theo khung Bộ GTVT",
+            "rate_usd": "0.0031 USD",
+            "note": {
+              "vi": "Tính từ thời điểm buộc dây đầu tiên đến khi cởi dây cuối cùng",
+              "en": "Calculated from first line ashore to last line off"
+            }
+          },
+          {
+            "code": "CB-02",
+            "item": {
+              "vi": "Phí sử dụng cầu bến (tàu nội địa / sà lan)",
+              "en": "Berthage (domestic vessel / barge)"
+            },
+            "unit": {
+              "vi": "GT / giờ",
+              "en": "GT / hour"
+            },
+            "rate_vnd": "15 – 22 VNĐ",
+            "rate_usd": "—",
+            "note": {
+              "vi": "Áp dụng tại Cầu số 2, 3, 4 và sà lan cặp mạn",
+              "en": "Applicable at Berths 2–4 and alongside barges"
+            }
+          },
+          {
+            "code": "CB-03",
+            "item": {
+              "vi": "Dịch vụ buộc / cởi dây tàu > 30.000 GT",
+              "en": "Mooring / Unmooring (> 30,000 GT vessel)"
+            },
+            "unit": {
+              "vi": "Lượt tàu",
+              "en": "Per movement"
+            },
+            "rate_vnd": "6.800.000 VNĐ",
+            "rate_usd": "270 USD",
+            "note": {
+              "vi": "Bao gồm nhân lực cầu bến và ca-nô hỗ trợ dây nếu cần",
+              "en": "Includes shore linesmen; mooring boat billed separately if required"
+            }
+          },
+          {
+            "code": "CB-04",
+            "item": {
+              "vi": "Cấp nước ngọt tại cầu bến (bồn 600 m³)",
+              "en": "Freshwater supply at quay (600 m³ tank)"
+            },
+            "unit": {
+              "vi": "m³",
+              "en": "m³"
+            },
+            "rate_vnd": "75.000 VNĐ",
+            "rate_usd": "3.20 USD",
+            "note": {
+              "vi": "Tối thiểu 50 m³/lần cấp, đo bằng đồng hồ kiểm định",
+              "en": "Minimum 50 m³ per supply, metered flow"
+            }
+          }
+        ]
+      },
+      {
+        "id": "cargo-handling",
+        "title": {
+          "vi": "II. Giá dịch vụ xếp dỡ hàng rời, nông sản, phân bón & sắt thép",
+          "en": "II. Stevedoring for Bulk, Agri, Fertilizer & Steel"
+        },
+        "subtitle": {
+          "vi": "Đơn giá tham chiếu theo phương án giao thẳng (Tàu – Xe/Sà lan) và phương án qua kho bãi",
+          "en": "Reference tariffs for direct delivery (Ship – Truck/Barge) and indirect yard/warehouse handling"
+        },
+        "rows": [
+          {
+            "code": "XD-01",
+            "item": {
+              "vi": "Xếp dỡ nông sản rời (ngô, đậu tương, lúa mì) — Tàu – Xe/Sà lan",
+              "en": "Bulk grain / feed discharge — Ship to Truck/Barge"
+            },
+            "unit": {
+              "vi": "Tấn",
+              "en": "MT"
+            },
+            "rate_vnd": "52.000 – 65.000 VNĐ",
+            "rate_usd": "2.10 – 2.65 USD",
+            "note": {
+              "vi": "Bao gồm cẩu bờ Liebherr, gầu ngoạm, phễu xả; chưa gồm VAT",
+              "en": "Includes Liebherr crane, grab & hopper; excl. VAT"
+            }
+          },
+          {
+            "code": "XD-02",
+            "item": {
+              "vi": "Xếp dỡ nông sản qua hệ thống băng tải 1.000T/giờ vào kho kín",
+              "en": "Bulk grain intake via 1,000 MT/hr conveyor to warehouse"
+            },
+            "unit": {
+              "vi": "Tấn",
+              "en": "MT"
+            },
+            "rate_vnd": "72.000 – 85.000 VNĐ",
+            "rate_usd": "2.90 – 3.45 USD",
+            "note": {
+              "vi": "Áp dụng cho tàu Panamax/Handymax cập Cầu số 1",
+              "en": "Applicable for Panamax/Handymax calls at Berth 1"
+            }
+          },
+          {
+            "code": "XD-03",
+            "item": {
+              "vi": "Xuất khẩu phân bón rời (Đạm Phú Mỹ) qua băng tải",
+              "en": "Bulk fertilizer export (Phu My Urea) via conveyor"
+            },
+            "unit": {
+              "vi": "Tấn",
+              "en": "MT"
+            },
+            "rate_vnd": "58.000 – 70.000 VNĐ",
+            "rate_usd": "2.35 – 2.85 USD",
+            "note": {
+              "vi": "Năng suất cam kết 8.000 – 12.000 tấn/ngày thời tiết thuận lợi",
+              "en": "Target rate 8,000 – 12,000 MT/day weather working"
+            }
+          },
+          {
+            "code": "XD-04",
+            "item": {
+              "vi": "Xếp dỡ thép cuộn (HRC/CRC), thép tấm, ống thép",
+              "en": "Steel coils (HRC/CRC), plates & pipes handling"
+            },
+            "unit": {
+              "vi": "Tấn",
+              "en": "MT"
+            },
+            "rate_vnd": "64.000 – 82.000 VNĐ",
+            "rate_usd": "2.60 – 3.30 USD",
+            "note": {
+              "vi": "Phụ thuộc trọng lượng cuộn (≤20T hoặc >20T) và quy cách chèn lót",
+              "en": "Varies by coil weight (≤20 MT or >20 MT) and dunnage spec"
+            }
+          },
+          {
+            "code": "XD-05",
+            "item": {
+              "vi": "Xếp dỡ hàng siêu trường, siêu trọng & thiết bị dự án (>20 tấn/kiện)",
+              "en": "Heavy-lift & oversized project cargo (>20 MT/piece)"
+            },
+            "unit": {
+              "vi": "Tấn / FRT",
+              "en": "MT / FRT"
+            },
+            "rate_vnd": "Báo giá theo phương án",
+            "rate_usd": "6.50 – 18.00 USD",
+            "note": {
+              "vi": "Báo giá chi tiết sau khi khảo sát bản vẽ kỹ thuật & Lifting Plan",
+              "en": "Firm quotation issued upon technical drawing & Lifting Plan review"
+            }
+          }
+        ]
+      },
+      {
+        "id": "storage-weighing",
+        "title": {
+          "vi": "III. Lưu kho, lưu bãi, bãi chế tạo & cân điện tử",
+          "en": "III. Warehousing, Yard Storage, Fabrication & Weighing"
+        },
+        "subtitle": {
+          "vi": "Miễn phí lưu bãi từ 03 – 05 ngày đầu theo từng loại hợp đồng khai thác sản lượng",
+          "en": "3–5 free storage days available depending on annual volume contracts"
+        },
+        "rows": [
+          {
+            "code": "KB-01",
+            "item": {
+              "vi": "Lưu kho kín (nông sản, hàng bao, hàng tổng hợp)",
+              "en": "Covered warehouse storage (agri, bagged, general)"
+            },
+            "unit": {
+              "vi": "Tấn / ngày",
+              "en": "MT / day"
+            },
+            "rate_vnd": "3.200 – 4.500 VNĐ",
+            "rate_usd": "0.13 – 0.18 USD",
+            "note": {
+              "vi": "Hoặc thuê trọn ô kho theo m²/tháng cho hợp đồng dài hạn",
+              "en": "Dedicated bay leases by m²/month available for long-term contracts"
+            }
+          },
+          {
+            "code": "KB-02",
+            "item": {
+              "vi": "Lưu bãi chứa hàng (thép, hàng dự án, bãi ngoại quan)",
+              "en": "Open & bonded yard storage (steel, project cargo)"
+            },
+            "unit": {
+              "vi": "Tấn / ngày",
+              "en": "MT / day"
+            },
+            "rate_vnd": "1.800 – 2.800 VNĐ",
+            "rate_usd": "0.08 – 0.12 USD",
+            "note": {
+              "vi": "Khu vực bãi 4–6 tấn/m², bảo vệ ISPS 24/7",
+              "en": "4–6 MT/m² yard zones with 24/7 ISPS security"
+            }
+          },
+          {
+            "code": "KB-03",
+            "item": {
+              "vi": "Thuê bãi chế tạo cơ khí gia cố 30–80 tấn/m²",
+              "en": "Reinforced fabrication yard lease (30–80 MT/m²)"
+            },
+            "unit": {
+              "vi": "m² / tháng",
+              "en": "m² / month"
+            },
+            "rate_vnd": "Theo diện tích & thời hạn",
+            "rate_usd": "3.20 – 4.80 USD",
+            "note": {
+              "vi": "Chưa bao gồm điện công nghiệp, nước và chi phí cẩu/SPMT hỗ trợ",
+              "en": "Excludes industrial electricity, water and on-call crane/SPMT"
+            }
+          },
+          {
+            "code": "KB-04",
+            "item": {
+              "vi": "Dịch vụ cân xe điện tử 120 tấn (đồng bộ E-Port)",
+              "en": "120 MT electronic weighbridge service (E-Port synced)"
+            },
+            "unit": {
+              "vi": "Lượt cân",
+              "en": "Per weighing"
+            },
+            "rate_vnd": "80.000 – 120.000 VNĐ",
+            "rate_usd": "3.50 – 5.00 USD",
+            "note": {
+              "vi": "Xuất phiếu cân có mã tra cứu trực tuyến trên Cổng E-Port",
+              "en": "Issues weighbridge ticket with online E-Port verification code"
+            }
+          }
+        ]
+      },
+      {
+        "id": "equipment-office",
+        "title": {
+          "vi": "IV. Cho thuê thiết bị nâng hạ & văn phòng tại cảng",
+          "en": "IV. Equipment Rental & On-Port Office Leasing"
+        },
+        "subtitle": {
+          "vi": "Cung ứng kèm thợ vận hành có chứng chỉ an toàn và bảo dưỡng định kỳ tại Xưởng Cơ khí",
+          "en": "Supplied with certified operators and backed by on-site mechanical maintenance"
+        },
+        "rows": [
+          {
+            "code": "TB-01",
+            "item": {
+              "vi": "Thuê cẩu bờ Liebherr 30T / 40T theo ca",
+              "en": "Liebherr 30T / 40T shore crane hire"
+            },
+            "unit": {
+              "vi": "Giờ vận hành",
+              "en": "Operating hour"
+            },
+            "rate_vnd": "7.500.000 – 11.500.000 VNĐ",
+            "rate_usd": "300 – 460 USD",
+            "note": {
+              "vi": "Tối thiểu 04 giờ/ca; áp dụng phụ phí nâng đôi tandem lift",
+              "en": "Minimum 4 hrs/shift; tandem lift surcharge applies"
+            }
+          },
+          {
+            "code": "TB-02",
+            "item": {
+              "vi": "Thuê cẩu bánh xích 135–250 tấn / cẩu bánh lốp 30–160 tấn",
+              "en": "135–250T crawler crane / 30–160T mobile crane"
+            },
+            "unit": {
+              "vi": "Ca (08 giờ)",
+              "en": "8-hr shift"
+            },
+            "rate_vnd": "Thỏa thuận theo tải trọng",
+            "rate_usd": "Liên hệ phòng KHKT",
+            "note": {
+              "vi": "Bao gồm nhiên liệu tiêu chuẩn và đội phụ cẩu tín hiệu",
+              "en": "Includes standard fuel and certified riggers/signalmen"
+            }
+          },
+          {
+            "code": "TB-03",
+            "item": {
+              "vi": "Thuê văn phòng tòa nhà điều hành cảng (Tầng 3 – 4)",
+              "en": "Port Office Building leasing (Floors 3–4)"
+            },
+            "unit": {
+              "vi": "m² / tháng",
+              "en": "m² / month"
+            },
+            "rate_vnd": "240.000 – 310.000 VNĐ",
+            "rate_usd": "9.50 – 12.50 USD",
+            "note": {
+              "vi": "Gồm điều hòa, an ninh ISPS, bãi xe và ưu đãi thuê hội trường",
+              "en": "Includes HVAC, ISPS access, parking and conference hall discounts"
+            }
+          }
+        ]
+      }
+    ],
+    "TIMELINE": [
+      {
+        "year": "2008",
+        "title": {
+          "vi": "Thành lập Chi nhánh PTSC tại Phú Mỹ",
+          "en": "Establishment of PTSC Phu My Branch"
+        },
+        "detail": {
+          "vi": "Tổng Công ty PTSC thành lập đơn vị tiền thân tại KCN Phú Mỹ I nhằm khai thác cảng phục vụ Nhà máy Đạm Phú Mỹ và khu công nghiệp nặng.",
+          "en": "PTSC established its Phu My branch inside Phu My I Industrial Park to operate port logistics for the Phu My Fertilizer Plant and heavy industries."
+        },
+        "metric": {
+          "vi": "Nền móng bến cảng Đạm & Dầu khí",
+          "en": "Foundation of Fertilizer & Oilfield Terminal"
+        }
+      },
+      {
+        "year": "04/2011",
+        "title": {
+          "vi": "Chuyển đổi thành Công ty Cổ phần (MSDN 3501811766)",
+          "en": "Incorporation as Joint Stock Company"
+        },
+        "detail": {
+          "vi": "Chính thức cấp Giấy chứng nhận ĐKKD lần đầu ngày 04/04/2011 với tên gọi Công ty Cổ phần Cảng Dịch vụ Dầu khí Tổng hợp Phú Mỹ, mở rộng sang hàng rời, sắt thép và hàng dự án.",
+          "en": "Incorporated on April 4, 2011 under Enterprise Code 3501811766, expanding from fertilizer handling into bulk agri-commodities, steel and project cargo."
+        },
+        "metric": {
+          "vi": "Vốn hóa & đầu tư hạ tầng cầu bến",
+          "en": "JSC Governance & Terminal Expansion"
+        }
+      },
+      {
+        "year": "2014–2018",
+        "title": {
+          "vi": "Đầu tư 04 cẩu bờ Liebherr, kho 19.000 m² & bãi chế tạo",
+          "en": "Liebherr Fleet, 19,000 m² Warehouses & Fabrication Yard"
+        },
+        "detail": {
+          "vi": "Hoàn thiện 4 cầu cảng dài hơn 704 m, lắp đặt 4 cẩu bờ đa năng Liebherr, xây dựng bãi chế tạo gia cố 30–80 tấn/m² phục vụ giàn Chim Sáo (2.000T) và Biển Đông 1 (5.000T); nắm giữ 36% cổ phần Cảng Tổng hợp Thị Vải.",
+          "en": "Completed 4 berths (>704 m), commissioned 4 Liebherr shore cranes, built the 30–80 MT/m² fabrication yard serving Chim Sao (2,000T) and Bien Dong 1 (5,000T), and secured 36% equity in Thi Vai General Port."
+        },
+        "metric": {
+          "vi": "36% cổ phần Cảng Thị Vải",
+          "en": "36% Stake in Thi Vai Port"
+        }
+      },
+      {
+        "year": "06/2020",
+        "title": {
+          "vi": "Chứng nhận khai thác cảng biển 124/2020/GCN-CHHVN",
+          "en": "Official Deep-Water Operating License 124/2020"
+        },
+        "detail": {
+          "vi": "Cục Hàng hải Việt Nam cấp GCN đủ điều kiện khai thác cảng biển ngày 29/06/2020; hoàn thiện chuẩn tích hợp BSI ISO 9001:2015, ISO 14001:2015, ISO 45001:2018 và ISPS/SoCPF/121/VN.",
+          "en": "Awarded Port Operating License 124/2020/GCN-CHHVN on June 29, 2020 alongside integrated BSI ISO 9001/14001/45001 and ISPS/SoCPF/121/VN certifications."
+        },
+        "metric": {
+          "vi": "Cầu số 1 độ sâu -14,5 m, tàu >80.000 DWT",
+          "en": "Berth 1 -14.5 m depth, >80,000 DWT"
+        }
+      },
+      {
+        "year": "2021–2023",
+        "title": {
+          "vi": "Dấu ấn hàng siêu trọng quốc tế & kỷ lục giải phóng tàu",
+          "en": "International Heavy-Lift & Bulk Throughput Records"
+        },
+        "detail": {
+          "vi": "Xếp dỡ an toàn ~2.100 tấn module nhà máy lọc dầu Dos Bocas (POSCO E&C – tàu MV JUMBO KINETIC), tiếp nhận tàu MV DORIC KATANA (71.500 tấn ngô) và chuỗi tàu xuất khẩu tháp điện gió MV REGINE & MV WIEBKE cho CS Wind.",
+          "en": "Successfully executed ~2,100 MT Dos Bocas refinery modules (POSCO E&C – MV JUMBO KINETIC), discharged 71,500 MT corn from MV DORIC KATANA, and loaded CS Wind towers on MV REGINE & MV WIEBKE."
+        },
+        "metric": {
+          "vi": "71.500 tấn ngô / 1 chuyến tàu Panamax",
+          "en": "71,500 MT corn / single Panamax call"
+        }
+      },
+      {
+        "year": "2024–2026",
+        "title": {
+          "vi": "Chuyển đổi số Smart-TOS, E-Port & Chuỗi cung ứng điện gió ngoài khơi",
+          "en": "Smart-TOS, E-Port & Offshore Wind Supply Chain"
+        },
+        "detail": {
+          "vi": "Vận hành Data Center Tier-3, hệ thống điều hành cảng Smart-TOS và Cổng E-Port tra cứu thời gian thực; mở rộng hạ tầng bãi phục vụ các dự án điện gió ngoài khơi và định hướng cảng xanh cụm Cái Mép – Thị Vải.",
+          "en": "Commissioned internal Tier-3 Data Center, Smart-TOS and public E-Port portal while scaling heavy-yard readiness for offshore wind export campaigns and green port standards across Cai Mep – Thi Vai."
+        },
+        "metric": {
+          "vi": "Số hóa 100% phiếu cân & lệnh giao nhận",
+          "en": "100% digital weighbridge & gate ops"
+        }
+      }
+    ]
+  },
+  "articles": [
+    {
+      "slug": "nghi-quyet-dai-hoi-dong-co-dong-thuong-nien-2026",
+      "category": "co-dong",
+      "title_vi": "Nghị quyết và Biên bản Đại hội đồng Cổ đông thường niên năm 2026",
+      "title_en": "Resolutions & Minutes of the 2026 Annual General Meeting of Shareholders",
+      "excerpt_vi": "Công bố Nghị quyết ĐHĐCĐ thường niên năm 2026 thông qua kết quả kinh doanh 2025, kế hoạch sản lượng – đầu tư thiết bị 2026 và phương án phân phối lợi nhuận.",
+      "excerpt_en": "Official 2026 AGM Resolutions approving 2025 audited results, 2026 throughput and CapEx plans, and profit distribution.",
+      "content_vi": "Ngày 24/04/2026, Công ty Cổ phần Cảng Dịch vụ Dầu khí Tổng hợp Phú Mỹ đã tổ chức thành công Đại hội đồng Cổ đông thường niên năm 2026 tại Hội trường Tòa nhà điều hành cảng (Đường số 3, KCN Phú Mỹ I, Phường Phú Mỹ, TP. Hồ Chí Minh).\n\nĐại hội đã biểu quyết thông qua các nội dung trọng tâm: Báo cáo kết quả sản xuất kinh doanh năm 2025 vượt 108% kế hoạch sản lượng thông qua cảng; Báo cáo tài chính năm 2025 đã được kiểm toán độc lập; Kế hoạch đầu tư nâng cấp phễu xả hàng rời chống bụi, đại tu cẩu bờ Liebherr và mở rộng hạ tầng Smart-TOS trong năm 2026.\n\nCổ đông có thể tải toàn văn Nghị quyết, Biên bản họp và Tài liệu ĐHĐCĐ năm 2026 theo tệp PDF đính kèm bên dưới.",
+      "content_en": "On April 24, 2026, PTSC Phu My Port Joint Stock Company convened its 2026 Annual General Meeting of Shareholders at the Terminal Headquarters Conference Hall (Road No. 3, Phu My I Industrial Park, Phu My Ward, Ho Chi Minh City).\n\nShareholders approved the 2025 operating performance exceeding 108% of annual throughput targets, the independently audited 2025 financial statements, and the 2026 capital plan covering low-dust bulk hoppers, Liebherr crane overhaul and Smart-TOS expansion.\n\nThe full 2026 AGM Notice and Resolutions dossier is available for download below.",
+      "cover_image": "/images/real/ops-terminal-office-aerial.jpg",
+      "author": "Thư ký Công ty & Hội đồng Quản trị",
+      "published_at": "2026-04-25",
+      "is_featured": true,
+      "is_published": true,
+      "doc_code": "NQ-01/2026/ĐHĐCĐ-PM",
+      "doc_year": 2026,
+      "doc_type": "Nghị quyết ĐHĐCĐ / AGM Resolution",
+      "attachment_url": "/docs/PTSC-Phu-My-AGM-Notice-2026.pdf",
+      "attachment_name": "PTSC-Phu-My-AGM-Notice-2026.pdf",
+      "views": 1248
+    },
+    {
+      "slug": "bao-cao-tai-chinh-kiem-toan-nam-2025",
+      "category": "co-dong",
+      "title_vi": "Công bố Báo cáo Tài chính năm 2025 đã được kiểm toán độc lập",
+      "title_en": "Release of Independently Audited Financial Statements for FY 2025",
+      "excerpt_vi": "Toàn văn Báo cáo Tài chính năm 2025 (Bảng cân đối kế toán, Kết quả hoạt động kinh doanh, Lưu chuyển tiền tệ và Thuyết minh) kèm ý kiến kiểm toán chấp nhận toàn phần.",
+      "excerpt_en": "Complete FY 2025 audited financial statements with unqualified audit opinion, covering port operations and associate income from Thi Vai General Port.",
+      "content_vi": "PTSC Phú Mỹ trân trọng công bố Báo cáo Tài chính năm tài chính kết thúc ngày 31/12/2025 đã được kiểm toán độc lập theo Chuẩn mực Kế toán Việt Nam.\n\nTrong năm 2025, doanh thu dịch vụ khai thác cảng, bốc xếp nông sản, xuất khẩu Đạm Phú Mỹ và hàng siêu trọng dự án tăng trưởng ổn định. Bên cạnh hoạt động cốt lõi tại 4 cầu bến Phú Mỹ, khoản đầu tư nắm giữ 36% vốn điều lệ tại Công ty Cổ phần Cảng Tổng hợp Thị Vải tiếp tục đóng góp hiệu quả vào lợi nhuận tài chính và khả năng điều phối tàu trong cụm Cái Mép – Thị Vải.\n\nQuý cổ đông vui lòng tải bản PDF đầy đủ bên dưới để xem chi tiết các chỉ tiêu tài chính.",
+      "content_en": "PTSC Phu My formally releases its audited financial statements for the fiscal year ended December 31, 2025, prepared in full compliance with Vietnamese Accounting Standards.\n\nRevenue across deep-water stevedoring, agri-bulk handling, Phu My Urea exports and project cargo maintained solid growth throughout 2025. Our 36% strategic equity stake in Thi Vai General Port JSC also continued to contribute stable associate earnings and coordinated berth flexibility.\n\nDownload the full audited financial report PDF below.",
+      "cover_image": "/images/generated/infra-aerial-overview.jpg",
+      "author": "Phòng Tài chính Kế toán",
+      "published_at": "2026-03-28",
+      "is_featured": false,
+      "is_published": true,
+      "doc_code": "BCTC-2025/KT-PM",
+      "doc_year": 2025,
+      "doc_type": "Báo cáo tài chính / Audited Financials",
+      "attachment_url": "/docs/PTSC-Phu-My-Financial-Report-2025.pdf",
+      "attachment_name": "PTSC-Phu-My-Financial-Report-2025.pdf",
+      "views": 982
+    },
+    {
+      "slug": "thong-bao-chi-tra-co-tuc-nam-2025-bang-tien-mat",
+      "category": "co-dong",
+      "title_vi": "Thông báo ngày đăng ký cuối cùng và lịch chi trả cổ tức năm 2025 bằng tiền mặt",
+      "title_en": "Notice of Record Date & FY 2025 Cash Dividend Distribution",
+      "excerpt_vi": "Thực hiện Nghị quyết ĐHĐCĐ năm 2026, PTSC Phú Mỹ thông báo tỷ lệ chi trả cổ tức năm 2025 bằng tiền mặt và hướng dẫn nhận cổ tức cho cổ đông.",
+      "excerpt_en": "Following the 2026 AGM resolution, PTSC Phu My announces the cash dividend payout rate, record date and settlement instructions for shareholders.",
+      "content_vi": "Căn cứ Nghị quyết Đại hội đồng Cổ đông thường niên năm 2026, Hội đồng Quản trị Công ty Cổ phần Cảng Dịch vụ Dầu khí Tổng hợp Phú Mỹ thông báo triển khai chi trả cổ tức năm 2025 bằng tiền mặt cho các cổ đông có tên trong danh sách chốt tại ngày đăng ký cuối cùng.\n\nCổ đông chưa lưu ký hoặc thay đổi thông tin tài khoản ngân hàng vui lòng gửi phiếu đăng ký thông tin nhận cổ tức theo mẫu đính kèm về Phòng Tài chính Kế toán trước ngày thanh toán 05 ngày làm việc.\n\nMọi thắc mắc liên hệ trực tiếp điện thoại (+84) 254 3921 658 (nhánh 202) hoặc email info@ptscphumy.com.vn.",
+      "content_en": "Pursuant to the 2026 Annual General Meeting Resolution, the Board of Directors of PTSC Phu My Port JSC announces cash dividend settlement for FY 2025 to shareholders of record.\n\nShareholders holding un-deposited shares or updating bank account details are kindly requested to submit the attached payout form to the Finance & Accounting Department at least five business days before payment date.\n\nFor assistance, contact (+84) 254 3921 658 (Ext. 202) or info@ptscphumy.com.vn.",
+      "cover_image": "/images/real/ops-berths-dual-aerial.jpg",
+      "author": "Hội đồng Quản trị PTSC Phú Mỹ",
+      "published_at": "2026-05-04",
+      "is_featured": false,
+      "is_published": true,
+      "doc_code": "TB-18/2026/HĐQT-PM",
+      "doc_year": 2026,
+      "doc_type": "Thông báo cổ tức / Dividend Notice",
+      "attachment_url": "/docs/PTSC-Phu-My-Dividend-Notice-2025.pdf",
+      "attachment_name": "PTSC-Phu-My-Dividend-Notice-2025.pdf",
+      "views": 1105
+    },
+    {
+      "slug": "bao-cao-thuong-nien-va-ho-so-nang-luc-2025-2026",
+      "category": "co-dong",
+      "title_vi": "Báo cáo Thường niên 2025 & Hồ sơ Năng lực Quản trị Doanh nghiệp 2026",
+      "title_en": "2025 Annual Report & 2026 Corporate Capability Profile",
+      "excerpt_vi": "Tổng kết toàn diện sản lượng khai thác 4 cầu bến, chỉ số an toàn QHSE, cơ cấu cổ đông và định hướng phát triển cảng xanh – chuyển đổi số giai đoạn 2026–2030.",
+      "excerpt_en": "Comprehensive overview of 4-berth throughput, QHSE metrics, shareholding structure and the 2026–2030 digital & green port roadmap.",
+      "content_vi": "Báo cáo Thường niên năm 2025 kết hợp Hồ sơ Năng lực cập nhật năm 2026 trình bày đầy đủ bức tranh vận hành của PTSC Phú Mỹ: cơ cấu quản trị theo chuẩn doanh nghiệp đại chúng, sản lượng từng nhóm hàng (nông sản, Đạm Phú Mỹ, sắt thép, siêu trường siêu trọng, chế tạo ngoài khơi) và kết quả duy trì chứng nhận BSI ISO 9001/14001/45001.\n\nTài liệu đồng thời cập nhật danh mục thiết bị cẩu bờ Liebherr, năng lực bãi chế tạo 15.000 m² và định hướng tham gia sâu vào chuỗi hậu cần năng lượng ngoài khơi tại cụm Cái Mép – Thị Vải.",
+      "content_en": "Our 2025 Annual Report and 2026 Corporate Capability Profile present a complete record of PTSC Phu My's governance structure, cargo mix across grain, fertilizer, steel, heavy-lift and offshore fabrication, and ongoing BSI ISO 9001/14001/45001 compliance.\n\nThe publication also summarizes our Liebherr fleet, 15,000 m² heavy yard capacity and long-term positioning within the Cai Mep – Thi Vai offshore energy logistics hub.",
+      "cover_image": "/images/generated/hero-port-main.jpg",
+      "author": "Ban Tổng Giám đốc PTSC Phú Mỹ",
+      "published_at": "2026-04-10",
+      "is_featured": false,
+      "is_published": true,
+      "doc_code": "BCTN-2025/PTSC-PM",
+      "doc_year": 2025,
+      "doc_type": "Báo cáo thường niên / Annual Report",
+      "attachment_url": "/docs/PTSC-Phu-My-Company-Profile-2026.pdf",
+      "attachment_name": "PTSC-Phu-My-Company-Profile-2026.pdf",
+      "views": 845
+    },
+    {
+      "slug": "ptsc-phu-my-giai-phong-nhanh-tau-panamax-71500-tan-nong-san",
+      "category": "hoat-dong",
+      "title_vi": "Cầu số 1 đón tàu Panamax 71.500 tấn ngô, đạt tốc độ dỡ gần 20.000 tấn/ngày",
+      "title_en": "Berth 1 Welcomes 71,500 MT Panamax Grain Vessel at Near 20,000 MT/Day Rate",
+      "excerpt_vi": "Huy động đồng loạt 04 cẩu bờ Liebherr, băng tải 1.000 tấn/giờ và 3 ca liên tục giúp rút ngắn gần 18 giờ tàu nằm cầu so với hợp đồng.",
+      "excerpt_en": "Deploying all four Liebherr cranes, 1,000 MT/hr conveyors and three continuous shifts cut 18 hours off contracted vessel laytime.",
+      "content_vi": "Sáng ngày 11/05/2026, Phòng Điều độ Khai thác Cảng đã đón an toàn tàu hàng rời Panamax MV DORIC KATANA (LOA 229 m, trọng tải 81.840 DWT) chở 71.500 tấn ngô hạt cập trực tiếp Cầu cảng số 1 có độ sâu trước bến -14,5 m.\n\nNgay sau khi hoàn tất giám định mớn nước đầu tàu, cả 4 máng làm hàng với 02 cẩu bờ Liebherr 40T và 02 cẩu bờ Liebherr 30T đã vận hành đồng loạt. Hàng rời được chuyển song song theo 3 hướng: băng tải kín 1.000 tấn/giờ vào kho kín 19.000 m², xả phễu trực tiếp lên xe đầu kéo qua trạm cân điện tử 120T và sang mạn sà lan đi các tỉnh Đồng bằng sông Cửu Long.\n\nKết quả đạt năng suất cao điểm 19.200 tấn/ngày, tiếp tục khẳng định năng lực giải phóng nhanh các tàu nông sản trọng tải lớn tại cụm Cái Mép – Thị Vải.",
+      "content_en": "On May 11, 2026, Port Operations safely berthed the 229 m Panamax bulk carrier MV DORIC KATANA (81,840 DWT) carrying 71,500 MT of imported corn directly alongside Berth 1 (-14.5 m depth).\n\nImmediately following initial draft survey, four stevedoring gangs backed by two 40T and two 30T Liebherr shore cranes commenced continuous 24/7 discharge across three parallel channels: our 1,000 MT/hr enclosed conveyor to 19,000 m² covered warehouses, direct hopper-to-truck loading via 120 MT electronic scales, and barge transshipment for Mekong Delta feed mills.\n\nPeak output reached 19,200 MT/day, trimming roughly 18 hours from contracted laytime.",
+      "cover_image": "/images/real/project-doric-katana-corn.jpg",
+      "author": "Phòng Điều độ Khai thác Cảng",
+      "published_at": "2026-05-12",
+      "is_featured": true,
+      "is_published": true,
+      "views": 1540
+    },
+    {
+      "slug": "van-hanh-chinh-thuc-smart-tos-va-cong-eport-2026",
+      "category": "hoat-dong",
+      "title_vi": "PTSC Phú Mỹ đưa vào khai thác đồng bộ Smart-TOS và Cổng E-Port phiên bản mới",
+      "title_en": "PTSC Phu My Launches Upgraded Smart-TOS & Open Public E-Port Portal",
+      "excerpt_vi": "Kết nối thời gian thực từ Data Center Tier-3 tới trạm cân điện tử 120T, cho phép chủ hàng và nhà xe tra cứu B/L, phiếu cân, kiểm đếm và đăng ký Gate Pass 24/7.",
+      "excerpt_en": "Real-time integration from our Tier-3 Data Center to 120 MT weighbridges gives agents, shippers and truckers 24/7 online B/L lookup and Gate Pass booking.",
+      "content_vi": "Nhằm rút ngắn thời gian làm thủ tục giao nhận và minh bạch hóa toàn bộ số liệu cân – kiểm đếm, PTSC Phú Mỹ chính thức vận hành Cổng thông tin Cảng điện tử (E-Port) kết nối trực tiếp với hệ thống điều hành cảng Smart-TOS đặt tại Data Center Tier-3 nội bộ.\n\nKhách hàng, đại lý hãng tàu và đơn vị vận tải nay có thể truy cập trực tiếp mục E-Port để theo dõi lịch tàu trên cả 4 cầu cảng, nhập mã vận đơn (B/L), mã phiếu cân hoặc mã kiểm đếm (Tally) để kiểm tra trọng lượng thực tế, báo cáo ca và biên bản kết toán tàu.\n\nSong song đó, tính năng đăng ký xe ra/vào cổng (ISPS Gate Pass), yêu cầu dịch vụ hàng hóa và gửi thông báo tàu đến (ETA Notice) giúp giảm hơn 40% thời gian chờ giấy tờ tại cổng cảng.",
+      "content_en": "To accelerate gate turnaround and deliver full transparency across tonnage records, PTSC Phu My has rolled out its upgraded public E-Port portal integrated directly with Smart-TOS inside our on-site Tier-3 Data Center.\n\nShipowners, agents, cargo owners and hauliers can now view live schedules across Berths 1–4 and enter B/L, weighbridge or tally codes to inspect verified scale weights, shift output logs and certified final vessel reports.\n\nOnline ISPS Gate Pass registration, cargo booking and Vessel ETA notices have already cut gate paperwork waiting times by over 40%.",
+      "cover_image": "/images/generated/hero-port-main.jpg",
+      "author": "Tổ CNTT & Chuyển đổi số",
+      "published_at": "2026-04-18",
+      "is_featured": true,
+      "is_published": true,
+      "views": 1320
+    },
+    {
+      "slug": "hoan-tat-chuoi-tau-xuat-khau-thap-dien-gio-150-tan-cho-cs-wind",
+      "category": "hoat-dong",
+      "title_vi": "Hoàn tất an toàn chuyến tàu MV REGINE xuất khẩu 32 đốt tháp điện gió CS Wind",
+      "title_en": "MV REGINE Completes Zero-Incident Loading of 32 CS Wind Tower Sections",
+      "excerpt_vi": "Toàn bộ 32 đốt tháp điện gió nặng trung bình 150 tấn/đốt (tổng 4.800 tấn) được đảo chuyển, xếp hầm và chằng buộc đạt chuẩn MWS sớm hơn kế hoạch.",
+      "excerpt_en": "All 32 export wind tower sections (~150 MT each, totaling 4,800 MT) loaded, lashed and certified by MWS ahead of sailing window.",
+      "content_vi": "Tàu hàng siêu trường siêu trọng MV REGINE vừa rời Cầu cảng số 1 sau khi hoàn tất xếp 32 đốt tháp điện gió xuất khẩu do CS Wind sản xuất tại KCN Phú Mỹ. Mỗi đốt tháp dài từ 22 đến 30 m, nặng xấp xỉ 150 tấn, đòi hỏi kiểm soát tuyệt đối bề mặt sơn phủ và điểm nâng.\n\nĐội Phương tiện và Đội Đốc công Sản xuất của PTSC Phú Mỹ đã phối hợp chặt chẽ cùng chuyên gia kỹ thuật CS Wind, sử dụng xe nâng 30T, cẩu bánh xích 250T và hệ thống dầm nâng chuyên dụng để xếp hàng liên tục 3 ca. Toàn bộ quá trình đạt chỉ tiêu Zero LTI và được đại diện chủ tàu đánh giá cao về tính kỷ luật.",
+      "content_en": "Heavy-lift carrier MV REGINE sailed from Berth 1 after loading 32 export wind tower sections manufactured by CS Wind in Phu My Industrial Park. Measuring 22–30 m in length and roughly 150 MT per section, the cargo demanded strict coating protection and synchronized dual-crane handling.\n\nPTSC Phu My's Equipment and Stevedoring teams operated 30T forklifts, 250T crawlers and engineered spreader beams across three shifts, achieving Zero LTI and full MWS sign-off ahead of schedule.",
+      "cover_image": "/images/real/project-regine-wiebke-wind-vessels.jpg",
+      "author": "Phòng Điều độ Khai thác Cảng",
+      "published_at": "2026-05-08",
+      "is_featured": false,
+      "is_published": true,
+      "views": 874
+    },
+    {
+      "slug": "ptsc-phu-my-can-moc-520000-tan-dam-phu-my-xuat-cang-2025",
+      "category": "hoat-dong",
+      "title_vi": "Sản lượng Đạm Phú Mỹ thông qua cảng vượt mốc 520.000 tấn, giữ vững nhịp xuất khẩu",
+      "title_en": "Phu My Urea Throughput Surpasses 520,000 MT Across Bulk & Bagged Lines",
+      "excerpt_vi": "Hệ thống băng tải xuất đạm rời đạt 8.000–12.000 tấn/ngày phối hợp kho kín 19.000 m² bảo đảm chuỗi xuất khẩu và cung ứng nội địa liên tục cho PVFCCo.",
+      "excerpt_en": "Our 8,000–12,000 MT/day bulk conveyor and moisture-controlled warehouses sustained uninterrupted export and coastal urea supply for PVFCCo.",
+      "content_vi": "Khép lại chu kỳ cao điểm vụ Đông Xuân 2025–2026, sản lượng phân bón Đạm Phú Mỹ (Ure rời, Ure bao và NPK) thông qua Bến cảng PTSC Phú Mỹ vượt mốc 520.000 tấn, tăng 6,4% so với cùng kỳ.\n\nLợi thế kết nối gần nhà máy cùng dây chuyền băng tải khép kín từ kho ra Cầu số 1 giúp các lô tàu xuất khẩu đi thị trường Châu Á – Thái Bình Dương hoàn tất xếp hàng nhanh trong khung thời tiết thuận lợi, đồng thời bảo đảm điều tiết hàng bao đi Đồng bằng sông Cửu Long qua Cầu số 2 và Cầu số 3.",
+      "content_en": "Closing the 2025–2026 Winter–Spring agricultural cycle, combined bulk and bagged Phu My fertilizer throughput crossed 520,000 MT, up 6.4% year-on-year.\n\nDirect proximity to the PVFCCo plant and enclosed conveyor loading at Berth 1 enabled rapid weather-window loading for Asia-Pacific export vessels while sustaining continuous domestic barge distribution from Berths 2 and 3.",
+      "cover_image": "/images/real/project-urea-bulk-tipping.jpg",
+      "author": "Phòng Kinh tế Kế hoạch",
+      "published_at": "2026-02-20",
+      "is_featured": false,
+      "is_published": true,
+      "views": 760
+    },
+    {
+      "slug": "thong-bao-ap-dung-bieu-cuoc-tham-chieu-va-lich-khai-thac-2026",
+      "category": "thong-bao",
+      "title_vi": "Thông báo áp dụng Biểu cước dịch vụ cảng tham chiếu năm 2026 và trực khai thác 24/7",
+      "title_en": "Notice on 2026 Reference Port Tariff Schedule & 24/7 Shift Continuity",
+      "excerpt_vi": "Công bố khung biểu cước tham chiếu năm 2026 cho dịch vụ cầu bến, xếp dỡ hàng rời, thép, siêu trọng, lưu kho bãi và xác nhận lịch trực 3 ca liên tục.",
+      "excerpt_en": "Published 2026 reference tariffs for berthage, bulk/steel/heavy-lift handling, storage and confirmation of uninterrupted 24/7 three-shift operations.",
+      "content_vi": "Công ty Cổ phần Cảng Dịch vụ Dầu khí Tổng hợp Phú Mỹ thông báo tới Quý Hãng tàu, Đại lý hàng hải và Chủ hàng về Biểu cước dịch vụ cảng biển tham chiếu áp dụng từ năm 2026 tuân thủ khung giá của Cục Hàng hải Việt Nam.\n\nToàn bộ hoạt động điều độ tàu, cẩu bờ Liebherr, băng tải, trạm cân điện tử 120T và an ninh cổng ISPS duy trì trực 24/7 theo 3 ca cố định (Ca 1: 07:00–15:00; Ca 2: 15:00–22:00; Ca 3: 22:00–07:00). Đối với hợp đồng sản lượng năm và hàng dự án siêu trọng, Quý khách vui lòng liên hệ Phòng Kinh tế Kế hoạch để nhận báo giá riêng.\n\nTải chi tiết Biểu cước PDF tại liên kết đính kèm hoặc tra cứu trực tiếp tại mục Biểu cước trên website.",
+      "content_en": "PTSC Phu My Port JSC notifies shipping lines, agencies and cargo owners of our 2026 Reference Port Tariff Schedule aligned with Vietnam Maritime Administration guidelines.\n\nTerminal operations, Liebherr shore cranes, conveyors, 120 MT weighbridges and ISPS gates remain open 24/7 across three shifts (07:00–15:00, 15:00–22:00 and 22:00–07:00). Shippers with annual volume contracts or project heavy-lift requirements are invited to request tailored pricing from our Commercial & Planning Department.",
+      "cover_image": "/images/real/ops-berth1-liebherr-cranes.jpg",
+      "author": "Phòng Kinh tế Kế hoạch",
+      "published_at": "2026-01-05",
+      "is_featured": false,
+      "is_published": true,
+      "doc_code": "TB-05/2026/PTSC-PM",
+      "doc_year": 2026,
+      "doc_type": "Thông báo biểu cước / Tariff Notice",
+      "attachment_url": "/docs/PTSC-Phu-My-Port-Tariff-2026.pdf",
+      "attachment_name": "PTSC-Phu-My-Port-Tariff-2026.pdf",
+      "views": 1185
+    },
+    {
+      "slug": "thong-bao-tuan-thu-an-ninh-isps-va-dang-ky-gate-pass-truc-tuyen",
+      "category": "thong-bao",
+      "title_vi": "Hướng dẫn đăng ký Gate Pass trực tuyến và quy định an ninh ISPS khi vào cảng",
+      "title_en": "ISPS Gate Security Guidelines & Mandatory Pre-Registration via E-Port",
+      "excerpt_vi": "Đề nghị các đơn vị vận tải và nhà thầu đăng ký biển số xe, CCCD lái xe và mã B/L trước tối thiểu 02 giờ trên Cổng E-Port để rút ngắn thủ tục tại cổng cảng.",
+      "excerpt_en": "Haulage companies and contractors are advised to register truck plates, driver IDs and B/L codes at least 2 hours ahead on E-Port for rapid ISPS gate clearance.",
+      "content_vi": "Thực hiện nghiêm Bộ luật Quốc tế về An ninh tàu biển và Bến cảng (ISPS/SoCPF/121/VN), Đội Bảo vệ và Phòng Điều độ Khai thác Cảng khuyến nghị toàn bộ đơn vị vận tải, nhà thầu và khách đến làm việc thực hiện khai báo đăng ký ra/vào cổng (Gate Pass) trực tuyến qua Cổng E-Port trước khi xe tới Đường số 3, KCN Phú Mỹ I.\n\nKhi vào khu vực cầu bến và kho bãi, lái xe và nhân sự bắt buộc trang bị đầy đủ bảo hộ lao động (giày bảo hộ, áo phản quang, mũ cứng), tuân thủ tốc độ nội cảng tối đa 20 km/h và chỉ dẫn của Đội Đốc công Sản xuất.",
+      "content_en": "In accordance with the International Ship and Port Facility Security Code (ISPS/SoCPF/121/VN), PTSC Phu My Security and Dispatch encourage all hauliers, contractors and visitors to file Gate Pass pre-registrations via E-Port prior to arriving at Road No. 3, Phu My I IP.\n\nAll personnel entering berth aprons or yards must wear standard PPE (hard hat, high-visibility vest, safety boots), obey the 20 km/h terminal speed limit and follow Stevedoring Foremen directions.",
+      "cover_image": "/images/generated/qhse-green-port.jpg",
+      "author": "Ban An ninh Cảng (PFSO) & Đội Bảo vệ",
+      "published_at": "2026-03-10",
+      "is_featured": false,
+      "is_published": true,
+      "doc_code": "TB-11/2026/AN-ISPS",
+      "doc_year": 2026,
+      "doc_type": "Thông báo an ninh / Security Notice",
+      "views": 690
+    },
+    {
+      "slug": "ptsc-day-manh-chuoi-cung-ung-dien-gio-ngoai-khoi-tai-cum-cai-mep-thi-vai",
+      "category": "tin-ptsc",
+      "title_vi": "Hệ thống cảng dịch vụ PTSC mở rộng năng lực hậu cần cho chuỗi điện gió ngoài khơi",
+      "title_en": "PTSC Port Network Scales Heavy-Lift & Yard Readiness for Offshore Wind",
+      "excerpt_vi": "PTSC Phú Mỹ phối hợp đồng bộ với các đơn vị thành viên PTSC và Petrovietnam trong tiếp nhận thép đóng chân đế, tập kết đốt tháp và hạ thủy thiết bị năng lượng tái tạo.",
+      "excerpt_en": "PTSC Phu My aligns closely with sister PTSC units and Petrovietnam to handle high-tensile wind steel, tower staging and offshore load-out.",
+      "content_vi": "Trước làn sóng đầu tư điện gió ngoài khơi tại khu vực Châu Á – Thái Bình Dương và định hướng chuyển dịch năng lượng của Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam (Petrovietnam), Tổng Công ty PTSC đang tăng cường liên kết hạ tầng cảng biển và bãi chế tạo trọng điểm phía Nam.\n\nVới lợi thế Cầu cảng nước sâu -14,5 m, 15.000 m² bãi chế tạo gia cố chịu tải 30–80 tấn/m² và vị trí sát các nhà máy sản xuất kết cấu tại KCN Phú Mỹ, PTSC Phú Mỹ đóng vai trò điểm tiếp nhận vật tư thép siêu nặng và xuất khẩu chuỗi tháp điện gió, bổ trợ trực tiếp cho trung tâm cơ khí năng lượng PTSC.",
+      "content_en": "Responding to expanding Asia-Pacific offshore wind contracts and Petrovietnam's energy transition roadmap, PTSC is linking its southern deep-water terminals and heavy fabrication facilities into a unified logistics corridor.\n\nWith -14.5 m draft at Berth 1, a 15,000 m² 30–80 MT/m² heavy yard and direct proximity to Phu My fabricators, PTSC Phu My serves as a strategic node for structural steel intake, wind tower exports and secondary offshore steelwork.",
+      "cover_image": "/images/generated/service-heavylift-wind.jpg",
+      "author": "Ban Truyền thông PTSC Phú Mỹ",
+      "published_at": "2026-04-02",
+      "is_featured": false,
+      "is_published": true,
+      "views": 912
+    },
+    {
+      "slug": "ptsc-phu-my-phat-huy-lien-ket-36-phan-tram-von-tai-cang-tong-hop-thi-vai",
+      "category": "tin-ptsc",
+      "title_vi": "Tối ưu điều phối cầu bến liên kết giữa PTSC Phú Mỹ và Cảng Tổng hợp Thị Vải",
+      "title_en": "Strengthening Berth Synergy Between PTSC Phu My and Thi Vai General Port",
+      "excerpt_vi": "Với vị thế cổ đông lớn nhất sở hữu 36% vốn điều lệ tại Cảng Tổng hợp Thị Vải, hai bến cảng tăng cường phối hợp lịch tàu cao điểm và chia sẻ năng lực kho bãi.",
+      "excerpt_en": "As largest shareholder (36% equity) in Thi Vai General Port, PTSC Phu My coordinates peak-season vessel windows and backup yard storage across both terminals.",
+      "content_vi": "Trong giai đoạn sản lượng hàng nông sản, sắt thép và phân bón tăng cao tại cụm cảng Cái Mép – Thị Vải, cơ chế phối hợp điều độ giữa PTSC Phú Mỹ và Công ty Cổ phần Cảng Tổng hợp Thị Vải (đơn vị PTSC Phú Mỹ nắm giữ 36% vốn điều lệ) đã phát huy rõ hiệu quả.\n\nNhờ liên kết lịch tàu và chia sẻ phương án tiếp nhận sà lan – bãi lưu trữ trong mùa cao điểm, khách hàng khu vực Phú Mỹ giảm thiểu nguy cơ chờ cầu kéo dài, duy trì chuỗi cung ứng ổn định cho các nhà máy thép và thức ăn chăn nuôi.",
+      "content_en": "During peak agricultural, steel and fertilizer shipping seasons in Cai Mep – Thi Vai, operational coordination between PTSC Phu My and Thi Vai General Port JSC (36% owned by PTSC Phu My) has delivered measurable turnaround improvements.\n\nShared peak-period vessel scheduling and complementary barge/yard buffers help Phu My industrial shippers avoid anchorage congestion and keep factory supply lines steady.",
+      "cover_image": "/images/generated/infra-aerial-overview.jpg",
+      "author": "Phòng Kinh tế Kế hoạch",
+      "published_at": "2026-01-24",
+      "is_featured": false,
+      "is_published": true,
+      "views": 744
+    },
+    {
+      "slug": "tai-danh-gia-thanh-cong-bo-ba-tieu-chuan-bsi-iso-9001-14001-45001",
+      "category": "chinh-sach",
+      "title_vi": "PTSC Phú Mỹ hoàn thành đánh giá giám sát bộ 3 tiêu chuẩn BSI ISO 9001, 14001 và 45001",
+      "title_en": "PTSC Phu My Passes BSI Surveillance Audit for ISO 9001, 14001 & 45001",
+      "excerpt_vi": "Tổ chức chứng nhận BSI (Vương quốc Anh) xác nhận hệ thống quản trị Chất lượng – Môi trường – An toàn của PTSC Phú Mỹ duy trì tuân thủ 100%, không có điểm không phù hợp nặng.",
+      "excerpt_en": "BSI (United Kingdom) confirmed full compliance across Quality, Environmental and Occupational Safety systems with zero major non-conformities.",
+      "content_vi": "Đoàn chuyên gia đánh giá của Tổ chức Tiêu chuẩn Anh Quốc (BSI UK) vừa hoàn tất kỳ đánh giá giám sát thường niên đối với Hệ thống Quản lý tích hợp ISO 9001:2015, ISO 14001:2015 và ISO 45001:2018 tại toàn bộ các cầu bến, kho kín, bãi chế tạo và Xưởng Cơ khí Bảo dưỡng của PTSC Phú Mỹ.\n\nĐoàn đánh giá ghi nhận cao việc số hóa nhật ký bảo dưỡng cẩu bờ Liebherr, hồ sơ kiểm định thiết bị nâng hạ, quy trình lập Lifting Plan cho hàng siêu trọng và hệ thống kiểm soát bụi hàng rời trên băng tải 1.000 tấn/giờ.",
+      "content_en": "Auditors from the British Standards Institution (BSI UK) concluded their annual surveillance audit of PTSC Phu My's integrated ISO 9001:2015, ISO 14001:2015 and ISO 45001:2018 management systems covering all four berths, warehouses, fabrication pads and the Mechanical Workshop.\n\nAuditors commended digitized Liebherr maintenance logs, rigorous heavy-lift Lifting Plans and dust-control performance along the 1,000 MT/hr enclosed bulk conveyor.",
+      "cover_image": "/images/generated/qhse-green-port.jpg",
+      "author": "Ban QHSE PTSC Phú Mỹ",
+      "published_at": "2026-03-19",
+      "is_featured": false,
+      "is_published": true,
+      "views": 638
+    },
+    {
+      "slug": "lo-trinh-cang-xanh-va-kiem-soat-moi-truong-hang-roi-2026-2030",
+      "category": "chinh-sach",
+      "title_vi": "Chính sách Cảng xanh 2026 – 2030: Kiểm soát bụi, tiết kiệm điện và chuyển đổi số không giấy tờ",
+      "title_en": "2026–2030 Green Port Policy: Dust Control, Energy Efficiency & Paperless E-Port",
+      "excerpt_vi": "Triển khai đồng bộ băng tải kín, phễu xả phun sương, chiếu sáng LED công suất cao và số hóa 100% chứng từ cân – giao nhận hướng tới tiêu chuẩn Cảng xanh Việt Nam.",
+      "excerpt_en": "Combining enclosed conveyors, misting hoppers, high-efficiency LED yard lighting and paperless E-Port workflows toward Vietnam Green Port standards.",
+      "content_vi": "Bám sát định hướng phát triển Cảng xanh của Cục Hàng hải Việt Nam và mục tiêu giảm phát thải của Petrovietnam, PTSC Phú Mỹ triển khai lộ trình hành động 2026–2030 tập trung vào 04 nhóm giải pháp thực chất:\n\n1. Đầu tư bổ sung phễu xả hàng rời chống bụi tích hợp phun sương và duy trì vận hành băng tải kín 1.000 tấn/giờ.\n2. Chuyển đổi toàn bộ đèn cao áp khu bãi >126.000 m² sang hệ thống LED hiệu suất cao và giám sát điện năng tại 03 trạm biến áp 5.600 KVA.\n3. Số hóa 100% lệnh ra/vào cổng, phiếu cân điện tử và biên bản kiểm đếm qua E-Port để loại bỏ chứng từ giấy và giảm thời gian xe tải nổ máy chờ cổng.\n4. Duy trì diễn tập ứng phó sự cố tràn dầu, quản lý chất thải nguy hại Xưởng Cơ khí đúng chuẩn ISO 14001:2015.",
+      "content_en": "Aligned with Vietnam Maritime Administration Green Port criteria and Petrovietnam emissions commitments, PTSC Phu My is executing a practical 2026–2030 environmental action plan:\n\n1. Adding dust-suppressed misting bulk hoppers alongside our 1,000 MT/hr enclosed conveyor lines.\n2. Retrofitting >126,000 m² of yard lighting to high-efficiency LEDs with power monitoring across our three 5,600 KVA substations.\n3. Digitizing 100% of gate passes, weighbridge tickets and tally sheets on E-Port to cut paper use and reduce idling truck emissions.\n4. Sustaining oil-spill response drills and hazardous-waste controls under ISO 14001:2015.",
+      "cover_image": "/images/real/ops-warehouses-b1-b2.jpg",
+      "author": "Ban QHSE & Ban Giám đốc",
+      "published_at": "2026-02-08",
+      "is_featured": false,
+      "is_published": true,
+      "views": 589
+    }
+  ],
+  "jobs": [
+    {
+      "slug": "ky-su-dieu-do-khai-thac-cang",
+      "code": "TD-PM-2026-01",
+      "title_vi": "Kỹ sư Điều độ Khai thác Cảng",
+      "title_en": "Port Operations & Dispatch Engineer",
+      "department_vi": "Phòng Điều độ Khai thác Cảng",
+      "department_en": "Port Operations & Dispatch Department",
+      "location_vi": "KCN Phú Mỹ I, Phường Phú Mỹ, TP. Hồ Chí Minh",
+      "location_en": "Phu My I IP, Phu My Ward, Ho Chi Minh City",
+      "employment_type": "full-time",
+      "experience_vi": "Từ 02 năm kinh nghiệm khai thác cảng / hàng hải",
+      "experience_en": "2+ years in seaport operations or maritime dispatch",
+      "salary_range": "18 – 26 triệu VNĐ/tháng + Thưởng sản lượng",
+      "vacancies": 2,
+      "deadline": "2026-07-31",
+      "status": "open",
+      "description_vi": "Lập kế hoạch tiếp nhận tàu tại 04 cầu cảng (tàu Panamax >80.000 DWT và sà lan nội địa), phân bổ cẩu bờ Liebherr, băng tải, nhân lực 3 ca và điều phối trực tiếp tiến độ giải phóng tàu trên hệ thống Smart-TOS.\n\nPhối hợp chặt chẽ với Đại lý tàu biển, Hoa tiêu, Hải quan và khách hàng để xử lý phát sinh hiện trường và bảo đảm chỉ tiêu năng suất, an toàn.",
+      "description_en": "Plan vessel berthing across Berths 1–4 (including >80,000 DWT Panamax bulkers and coastal barges), allocate Liebherr cranes, conveyors and 3-shift gangs, and monitor live turnaround inside Smart-TOS.\n\nCoordinate directly with shipping agents, pilots, customs and shippers to resolve quay-side bottlenecks while upholding productivity and HSE targets.",
+      "requirements_vi": [
+        "Tốt nghiệp Đại học chuyên ngành Khai thác vận tải biển, Quản trị cảng biển, Hàng hải hoặc Logistics",
+        "Thành thạo quy trình làm hàng rời, sắt thép hoặc hàng dự án tại cảng biển tổng hợp",
+        "Tiếng Anh giao tiếp và đọc hiểu chứng từ hàng hải tốt (TOEIC >= 600 hoặc tương đương)",
+        "Sẵn sàng làm việc linh hoạt theo lịch tàu và sử dụng thành thạo phần mềm điều hành cảng (TOS)"
+      ],
+      "requirements_en": [
+        "Bachelor's degree in Maritime Transport, Port Management, Marine Operations or Logistics",
+        "Hands-on knowledge of bulk, steel or project cargo terminal workflows",
+        "Strong maritime English for vessel/agent communication (TOEIC 600+ or equivalent)",
+        "Willingness to support 24/7 vessel schedules and proficiency in Terminal Operating Systems"
+      ],
+      "benefits_vi": [
+        "Thu nhập cạnh tranh, thưởng hiệu quả sản lượng quý/năm và thưởng các ngày lễ lớn của PTSC",
+        "Đóng đầy đủ BHXH, BHYT, BHTN và gói bảo hiểm sức khỏe bổ sung PVI Care",
+        "Xe đưa đón hoặc hỗ trợ nhà ở, ăn ca miễn phí và đào tạo chuyên sâu hàng năm"
+      ],
+      "benefits_en": [
+        "Competitive salary, quarterly/annual throughput bonuses and PTSC holiday allowances",
+        "Full statutory social insurance plus comprehensive PVI Care health coverage",
+        "Commuter shuttle / housing support, shift meals and annual technical training"
+      ]
+    },
+    {
+      "slug": "nhan-vien-van-hanh-cau-bo-liebherr",
+      "code": "TD-PM-2026-02",
+      "title_vi": "Nhân viên Vận hành Cẩu bờ Liebherr (30T – 40T)",
+      "title_en": "Liebherr Shore Crane Operator (30T – 40T)",
+      "department_vi": "Đội Phương tiện",
+      "department_en": "Equipment & Crane Operations Team",
+      "location_vi": "Cầu cảng số 1 – KCN Phú Mỹ I, TP. Hồ Chí Minh",
+      "location_en": "Berth 1 – Phu My I IP, Ho Chi Minh City",
+      "employment_type": "full-time",
+      "experience_vi": "Từ 02 năm lái cẩu bờ / cẩu cảng trọng tải lớn",
+      "experience_en": "2+ years operating heavy port shore cranes",
+      "salary_range": "20 – 30 triệu VNĐ/tháng (theo ca & sản lượng)",
+      "vacancies": 3,
+      "deadline": "2026-08-15",
+      "status": "open",
+      "description_vi": "Trực tiếp vận hành 02 cẩu bờ Liebherr 40T (tầm với 32 m) và 02 cẩu bờ Liebherr 30T xếp dỡ nông sản bằng gầu ngoạm, sắt thép cuộn bằng C-hook và hàng dự án siêu trọng theo 3 ca.\n\nThực hiện kiểm tra kỹ thuật đầu ca, ghi chép nhật ký thiết bị và phối hợp Xưởng Cơ khí Bảo dưỡng phát hiện sớm bất thường.",
+      "description_en": "Operate our two 40T (32 m outreach) and two 30T Liebherr multi-purpose shore cranes handling bulk grain grabs, heavy steel coils and project cargo across a 3-shift rotation.\n\nConduct pre-shift mechanical checks, log operating hours and report early maintenance indicators to the Mechanical Workshop.",
+      "requirements_vi": [
+        "Có chứng chỉ nghề vận hành cần trục / cẩu cảng biển hợp lệ và chứng chỉ an toàn nhóm 3",
+        "Kinh nghiệm thực tế vận hành cẩu bờ Liebherr, Gottwald hoặc cẩu cảng sức nâng >= 30 tấn",
+        "Sức khỏe tốt, không sợ độ cao, thị lực chuẩn và kỷ luật tuyệt đối với quy tắc an toàn nâng hạ",
+        "Ưu tiên ứng viên có kinh nghiệm làm hàng gầu ngoạm tàu Panamax và nâng đôi tandem"
+      ],
+      "requirements_en": [
+        "Valid seaport crane operator license and Group 3 occupational safety certification",
+        "Proven seat time on Liebherr, Gottwald or >=30T multi-purpose shore cranes",
+        "Medically fit for height work with strict adherence to rigging and wind-limit rules",
+        "Experience in Panamax grab discharge and tandem lifting is a strong advantage"
+      ],
+      "benefits_vi": [
+        "Phụ cấp ca đêm, phụ cấp độc hại nặng nhọc và thưởng năng suất theo từng chuyến tàu",
+        "Trang bị đầy đủ bảo hộ lao động chuẩn dầu khí, khám sức khỏe định kỳ 2 lần/năm",
+        "Cơ hội đào tạo nâng bậc kỹ thuật trực tiếp với chuyên gia hãng Liebherr"
+      ],
+      "benefits_en": [
+        "Night-shift allowances, heavy-duty stipends and per-vessel productivity incentives",
+        "Oilfield-grade PPE kit and biannual occupational health checkups",
+        "OEM refresher training directly with certified Liebherr technical instructors"
+      ]
+    },
+    {
+      "slug": "ky-su-an-toan-suc-khoe-moi-truong-hse",
+      "code": "TD-PM-2026-03",
+      "title_vi": "Kỹ sư An toàn – Sức khỏe – Môi trường (QHSE)",
+      "title_en": "QHSE & Maritime Safety Engineer",
+      "department_vi": "Ban An toàn – Chất lượng – Môi trường (QHSE)",
+      "department_en": "QHSE Department",
+      "location_vi": "KCN Phú Mỹ I, Phường Phú Mỹ, TP. Hồ Chí Minh",
+      "location_en": "Phu My I IP, Phu My Ward, Ho Chi Minh City",
+      "employment_type": "full-time",
+      "experience_vi": "Từ 03 năm kinh nghiệm HSE cảng biển / dầu khí / cơ khí",
+      "experience_en": "3+ years in port, oil & gas or heavy fabrication HSE",
+      "salary_range": "19 – 28 triệu VNĐ/tháng",
+      "vacancies": 1,
+      "deadline": "2026-07-20",
+      "status": "open",
+      "description_vi": "Giám sát tuân thủ an toàn nâng hạ hàng siêu trọng, bãi chế tạo cơ khí ngoài khơi 15.000 m² và hoạt động cầu bến; thẩm định Lifting Plan, đánh giá rủi ro (JSA/TRA) và tổ chức Toolbox Talk.\n\nDuy trì hệ thống quản trị tích hợp BSI ISO 9001:2015, ISO 14001:2015, ISO 45001:2018 và hồ sơ tuân thủ an ninh cảng biển ISPS Code.",
+      "description_en": "Oversee safety compliance across heavy-lift berth operations and the 15,000 m² offshore fabrication yard; review Lifting Plans, lead JSA/TRA assessments and conduct shift Toolbox Talks.\n\nMaintain integrated BSI ISO 9001/14001/45001 audits and ISPS maritime security documentation.",
+      "requirements_vi": [
+        "Tốt nghiệp Đại học chuyên ngành Bảo hộ lao động, Kỹ thuật Môi trường, Cơ khí hoặc Hàng hải",
+        "Am hiểu hệ thống ISO 14001, ISO 45001; có chứng chỉ NEBOSH IGC hoặc ISO Lead Auditor là lợi thế lớn",
+        "Kinh nghiệm giám sát an toàn nâng hạ hạng nặng, làm việc trên cao và bãi chế tạo dầu khí",
+        "Tiếng Anh viết báo cáo HSE và làm việc trực tiếp với MWS / khách hàng nước ngoài (POSCO, CS Wind)"
+      ],
+      "requirements_en": [
+        "Bachelor's degree in Occupational Safety, Environmental Engineering, Mechanical or Maritime fields",
+        "Strong command of ISO 14001/45001; NEBOSH IGC or ISO Lead Auditor certification preferred",
+        "Field track record in heavy-lift safety, work at height and offshore fabrication yards",
+        "Fluent written/spoken English for international client (POSCO, CS Wind) and MWS audits"
+      ],
+      "benefits_vi": [
+        "Chế độ phúc lợi toàn diện theo hệ thống Tổng Công ty PTSC & Bảo hiểm PVI Care",
+        "Tài trợ 100% chi phí thi chứng chỉ an toàn quốc tế định kỳ",
+        "Môi trường làm việc chuẩn mực, đề cao quyền dừng công việc khi mất an toàn (Stop Work Authority)"
+      ],
+      "benefits_en": [
+        "Full PTSC corporate benefits package plus PVI Care medical insurance",
+        "Company sponsorship for international HSE certification renewals",
+        "Empowering safety culture backed by full Stop Work Authority"
+      ]
+    },
+    {
+      "slug": "chuyen-vien-kinh-doanh-logistics-cang-bien",
+      "code": "TD-PM-2026-04",
+      "title_vi": "Chuyên viên Kinh doanh & Phát triển Khách hàng Logistics",
+      "title_en": "Commercial & Port Logistics Business Development Executive",
+      "department_vi": "Phòng Kinh tế Kế hoạch",
+      "department_en": "Commercial & Planning Department",
+      "location_vi": "KCN Phú Mỹ I, Phường Phú Mỹ, TP. Hồ Chí Minh",
+      "location_en": "Phu My I IP, Phu My Ward, Ho Chi Minh City",
+      "employment_type": "full-time",
+      "experience_vi": "Từ 02 năm kinh nghiệm B2B cảng biển / giao nhận / EPC",
+      "experience_en": "2+ years in B2B port commercial, freight forwarding or EPC logistics",
+      "salary_range": "17 – 25 triệu VNĐ/tháng + Thưởng doanh số",
+      "vacancies": 2,
+      "deadline": "2026-08-10",
+      "status": "open",
+      "description_vi": "Phát triển và chăm sóc danh mục khách hàng xuất nhập khẩu nông sản, sắt thép, phân bón, hàng dự án điện gió và cho thuê bãi chế tạo/văn phòng tòa nhà cảng.\n\nLập phương án giá cước cạnh tranh, thương thảo hợp đồng dịch vụ cảng, phối hợp hồ sơ dự thầu và theo dõi mức độ hài lòng của khách hàng.",
+      "description_en": "Grow and manage commercial accounts across bulk agri-commodities, steel, fertilizers, wind-energy project cargo, fabrication yard leases and port office space.\n\nPrepare competitive tariff proposals, negotiate terminal service agreements, coordinate bids and track customer KPIs.",
+      "requirements_vi": [
+        "Tốt nghiệp Đại học Kinh tế đối ngoại, Logistics, Kinh tế vận tải biển hoặc Quản trị kinh doanh",
+        "Am hiểu thị trường hàng rời, sắt thép hoặc hàng dự án tại cụm cảng Cái Mép – Thị Vải",
+        "Kỹ năng phân tích giá thành, lập hợp đồng thương mại và đàm phán B2B tốt",
+        "Tiếng Anh giao tiếp thương mại trôi chảy (TOEIC >= 650)"
+      ],
+      "requirements_en": [
+        "Degree in International Business, Maritime Economics, Logistics or Business Administration",
+        "Working knowledge of bulk, steel or project cargo markets in Cai Mep – Thi Vai",
+        "Strong commercial costing, contract drafting and B2B negotiation skills",
+        "Business-fluent English (TOEIC 650+ or equivalent)"
+      ],
+      "benefits_vi": [
+        "Lương cố định cạnh tranh cùng chính sách thưởng phát triển sản lượng mới minh bạch",
+        "Phụ cấp công tác phí, điện thoại và bảo hiểm sức khỏe cao cấp",
+        "Lộ trình phát triển lên vị trí Trưởng nhóm Kinh doanh / Phó phòng Kinh tế Kế hoạch"
+      ],
+      "benefits_en": [
+        "Competitive base pay paired with transparent new-volume commercial incentives",
+        "Travel and mobile allowances plus comprehensive medical insurance",
+        "Clear progression path into Senior Commercial Lead and Planning Management"
+      ]
+    },
+    {
+      "slug": "ky-su-co-khi-bao-duong-thiet-bi-cang",
+      "code": "TD-PM-2026-05",
+      "title_vi": "Kỹ sư Cơ khí – Thủy lực Bảo dưỡng Thiết bị Cảng",
+      "title_en": "Port Mechanical & Hydraulics Maintenance Engineer",
+      "department_vi": "Xưởng Cơ khí Bảo dưỡng",
+      "department_en": "Mechanical Maintenance Workshop",
+      "location_vi": "KCN Phú Mỹ I, Phường Phú Mỹ, TP. Hồ Chí Minh",
+      "location_en": "Phu My I IP, Phu My Ward, Ho Chi Minh City",
+      "employment_type": "full-time",
+      "experience_vi": "Từ 02 năm bảo trì cẩu / thiết bị nặng / băng tải công nghiệp",
+      "experience_en": "2+ years maintaining cranes, heavy plant or bulk conveyors",
+      "salary_range": "18 – 26 triệu VNĐ/tháng",
+      "vacancies": 2,
+      "deadline": "2026-08-20",
+      "status": "open",
+      "description_vi": "Lập kế hoạch và trực tiếp thực hiện bảo dưỡng phòng ngừa (PM), sửa chữa cơ khí – thủy lực – điện điều khiển cho 04 cẩu bờ Liebherr, cẩu bánh xích, xe nâng 30T, gầu ngoạm thủy lực và dây chuyền băng tải 1.000 tấn/giờ.\n\nQuản lý định mức vật tư phụ tùng dự phòng và giám sát các gói đại tu thiết bị tại Xưởng Cơ khí.",
+      "description_en": "Plan and execute preventive maintenance (PM) and mechanical/hydraulic troubleshooting across 4 Liebherr cranes, crawler cranes, 30T forklifts, hydraulic grabs and 1,000 MT/hr conveyors.\n\nManage critical spare-part inventories and supervise third-party equipment overhaul contractors.",
+      "requirements_vi": [
+        "Tốt nghiệp Đại học Kỹ thuật Cơ khí, Cơ điện tử, Máy xây dựng hoặc Kỹ thuật Thủy lực",
+        "Đọc hiểu thành thạo bản vẽ sơ đồ thủy lực, cơ khí và tài liệu kỹ thuật tiếng Anh của Liebherr",
+        "Kinh nghiệm thực tế xử lý sự cố cẩu cảng, băng tải hoặc thiết bị nâng hạng nặng",
+        "Sử dụng tốt AutoCAD và phần mềm quản lý bảo trì thiết bị"
+      ],
+      "requirements_en": [
+        "Bachelor's degree in Mechanical, Mechatronics, Heavy Equipment or Hydraulics Engineering",
+        "Ability to read hydraulic schematics and English OEM service manuals (Liebherr)",
+        "Hands-on troubleshooting background in port cranes, conveyors or heavy mobile plant",
+        "Proficiency in AutoCAD and computerized maintenance management tools"
+      ],
+      "benefits_vi": [
+        "Thu nhập hấp dẫn kèm phụ cấp kỹ thuật chuyên ngành và chế độ làm thêm giờ đúng luật",
+        "Làm việc tại Xưởng Cơ khí trang bị đầy đủ máy công cụ và thiết bị chẩn đoán hiện đại",
+        "Tham gia các khóa đào tạo bảo trì chính hãng trong và ngoài nước"
+      ],
+      "benefits_en": [
+        "Attractive compensation with engineering allowances and statutory overtime pay",
+        "Well-equipped on-site workshop with modern diagnostic and hydraulic test rigs",
+        "Access to domestic and international OEM technical maintenance courses"
+      ]
+    },
+    {
+      "slug": "chuyen-vien-cntt-he-thong-smart-tos",
+      "code": "TD-PM-2026-06",
+      "title_vi": "Chuyên viên CNTT & Quản trị Hệ thống Smart-TOS / E-Port",
+      "title_en": "IT & Smart-TOS / E-Port Systems Specialist",
+      "department_vi": "Phòng Hành chính Nhân sự (Tổ CNTT)",
+      "department_en": "Administration & HR (IT & Digital Systems Unit)",
+      "location_vi": "Tòa nhà Điều hành – KCN Phú Mỹ I, TP. Hồ Chí Minh",
+      "location_en": "Operations Building – Phu My I IP, Ho Chi Minh City",
+      "employment_type": "full-time",
+      "experience_vi": "Từ 02 năm quản trị hệ thống mạng / SQL / phần mềm vận hành",
+      "experience_en": "2+ years in systems administration, SQL databases or TOS/ERP",
+      "salary_range": "18 – 27 triệu VNĐ/tháng",
+      "vacancies": 1,
+      "deadline": "2026-07-25",
+      "status": "open",
+      "description_vi": "Quản trị hạ tầng máy chủ Data Center Tier-3 nội bộ, mạng cáp quang toàn khu cảng, hệ thống camera an ninh ISPS và vận hành liên tục nền tảng Smart-TOS, E-Port kết nối trạm cân điện tử 120T.\n\nPhối hợp các phòng nghiệp vụ phát triển báo cáo dữ liệu sản lượng và nâng cao an toàn thông tin mạng.",
+      "description_en": "Administer our internal Tier-3 Data Center, terminal fiber backbone, ISPS CCTV network and 24/7 uptime for Smart-TOS, E-Port and 120 MT weighbridge integrations.\n\nCollaborate with operational units to automate tonnage reporting and strengthen cybersecurity controls.",
+      "requirements_vi": [
+        "Tốt nghiệp Đại học Công nghệ Thông tin, Hệ thống Thông tin hoặc An toàn Thông tin",
+        "Thành thạo quản trị Linux/Windows Server, SQL (PostgreSQL/SQLite/SQL Server), mạng VLAN và tường lửa",
+        "Có kinh nghiệm tích hợp API/IoT (trạm cân điện tử, camera ANPR hoặc phần mềm TOS/WMS) là lợi thế",
+        "Tư duy hệ thống, chủ động hỗ trợ sự cố kỹ thuật đảm bảo uptime 24/7"
+      ],
+      "requirements_en": [
+        "Bachelor's degree in Computer Science, Information Systems or Cybersecurity",
+        "Strong administration skills in Linux/Windows Server, SQL databases, VLAN networking and firewalls",
+        "Experience integrating APIs or industrial IoT (weighbridges, ANPR cameras, TOS/WMS) is a plus",
+        "Structured troubleshooting mindset committed to 24/7 terminal system uptime"
+      ],
+      "benefits_vi": [
+        "Lương thưởng theo hệ thống PTSC, chế độ khám sức khỏe và bảo hiểm PVI Care toàn diện",
+        "Trực tiếp làm chủ hạ tầng Data Center Tier-3 và dự án chuyển đổi số Cảng thông minh",
+        "Hỗ trợ chi phí thi các chứng chỉ mạng/bảo mật quốc tế (CCNA, CompTIA Security+, AWS)"
+      ],
+      "benefits_en": [
+        "PTSC compensation scale with full PVI Care health coverage and annual bonuses",
+        "Direct ownership of Tier-3 Data Center infrastructure and Smart Port initiatives",
+        "Training budget for international IT certifications (CCNA, Security+, cloud)"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "du-an-nha-may-loc-dau-dos-bocas-posco-ec",
+      "sector": "heavylift-project",
+      "title_vi": "Xếp dỡ ~2.100 tấn module siêu trường Dự án Nhà máy lọc dầu Dos Bocas",
+      "title_en": "Heavy-Lift Loading of ~2,100 MT Dos Bocas Refinery Modules for POSCO E&C",
+      "summary_vi": "Tiếp nhận, tập kết bãi gia cố và xếp an toàn lô module công nghệ siêu trường siêu trọng lên tàu chuyên dụng MV JUMBO KINETIC xuất khẩu đi Mexico.",
+      "summary_en": "Quay-side staging and tandem heavy-lift loading of oversized petrochemical modules onto MV JUMBO KINETIC bound for Mexico.",
+      "description_vi": "Dự án Nhà máy lọc dầu Dos Bocas (Mexico) do tổng thầu POSCO E&C triển khai yêu cầu độ chính xác tuyệt đối về tải trọng nền bãi, tâm nâng và chằng buộc hàng hải. PTSC Phú Mỹ bố trí khu bãi gia cố sát Cầu số 1, phối hợp hệ thống rơ-moóc tự hành SPMT đưa từng tổ hợp module công nghệ ra mép cầu đúng cửa sổ thủy triều.\n\nĐội Kỹ thuật và Đốc công sản xuất trực tiếp làm việc với Giám định viên bảo hiểm hàng hải (MWS) và thuyền trưởng tàu MV JUMBO KINETIC trong suốt quá trình nâng hạ đôi. Toàn bộ lô hàng ~2.100 tấn hoàn tất đúng tiến độ xuất tàu, không xảy ra bất kỳ sự cố an toàn hay hư hại ngoại quan nào.",
+      "description_en": "Executed for EPC contractor POSCO E&C, the Dos Bocas Refinery module shipment demanded strict quay bearing verification, center-of-gravity checks and marine sea-fastening discipline. PTSC Phu My allocated reinforced staging pads immediately behind Berth 1 and coordinated SPMT transfers to the quay apron within scheduled tidal windows.\n\nOur lifting engineers worked directly alongside Marine Warranty Surveyors (MWS) and the crew of MV JUMBO KINETIC throughout heavy-lift loading. All ~2,100 MT of oversized refinery modules sailed on schedule with zero safety incidents and zero cargo damage.",
+      "client": "POSCO E&C (Dos Bocas Refinery Project)",
+      "vessel_name": "MV JUMBO KINETIC",
+      "tonnage": "~2,100 MT",
+      "duration": "05 ngày / 5 days",
+      "year": 2023,
+      "berth": "Berth 1 & Reinforced Fabrication Yard",
+      "workscope_vi": "Tiếp nhận hàng từ nhà máy chế tạo, lưu bãi gia cố chịu tải 30–80 tấn/m², vận chuyển SPMT ra cầu tàu, hỗ trợ nâng hạ, hàn chằng buộc (sea-fastening) và thủ tục xuất khẩu.",
+      "workscope_en": "Receiving modules from fabrication shops, staging on 30–80 MT/m² heavy pads, SPMT quay transfer, heavy-lift supervision, sea-fastening support and export customs clearance.",
+      "highlights_vi": [
+        "Cầu cảng số 1 đón trực tiếp tàu siêu trọng MV JUMBO KINETIC với mớn nước ổn định",
+        "Vận hành đồng bộ SPMT nhiều trục trên nền bãi chịu tải 30–80 tấn/m²",
+        "Nghiệm thu 100% tiêu chuẩn an toàn hàng hải cùng POSCO E&C và MWS"
+      ],
+      "highlights_en": [
+        "Direct berthing of heavy-lift carrier MV JUMBO KINETIC at Berth 1",
+        "Multi-axle SPMT maneuvering across 30–80 MT/m² reinforced quay pads",
+        "100% Marine Warranty Surveyor sign-off with zero LTI incidents"
+      ],
+      "cover_image": "/images/real/project-dos-bocas-jumbo-kinetic.jpg",
+      "gallery_images": [
+        "/images/real/project-dos-bocas-jumbo-kinetic.jpg",
+        "/images/real/project-dos-bocas-spmt-module.jpg",
+        "/images/generated/service-heavylift-wind.jpg"
+      ],
+      "is_featured": true
+    },
+    {
+      "slug": "xuat-khau-thap-dien-gio-cs-wind-mv-regine-wiebke",
+      "sector": "heavylift-project",
+      "title_vi": "Chuỗi tàu MV REGINE & MV WIEBKE xuất khẩu tháp điện gió ~150 tấn/đốt",
+      "title_en": "MV REGINE & MV WIEBKE Export Campaigns for 150 MT CS Wind Towers",
+      "summary_vi": "Tập kết bãi, đảo chuyển bằng xe nâng hạng nặng và xếp tàu liên tục các đốt tháp điện gió siêu trường nặng tới 150 tấn/đốt cho nhà sản xuất CS Wind.",
+      "summary_en": "Marshaling, heavy-forklift staging and multi-vessel export loading of ~150 MT wind turbine tower sections for CS Wind Vietnam.",
+      "description_vi": "CS Wind Vietnam sản xuất các đốt tháp điện gió xuất khẩu đi thị trường Mỹ, Châu Âu và Châu Á với đường kính lớn, lớp sơn công nghiệp đòi hỏi bảo quản khắt khe. PTSC Phú Mỹ bố trí bãi tập kết chuyên biệt sát Cầu số 1, sử dụng gối đỡ cao su chuyên dụng và đội xe nâng hạng nặng 30T kết hợp cẩu bánh xích 250T để đảo chuyển an toàn.\n\nQua nhiều chuyến tàu nối tiếp như MV REGINE và MV WIEBKE, cảng duy trì nhịp xếp tàu ổn định cả ngày lẫn đêm, đáp ứng yêu cầu tiến độ chặt chẽ của các dự án điện gió quốc tế.",
+      "description_en": "CS Wind Vietnam fabricates export wind turbine towers bound for North American, European and Asian wind farms, requiring surface-safe handling and generous turning radii. PTSC Phu My dedicated heavy yard bays adjacent to Berth 1, utilizing padded steel cradles, 30T heavy forklifts and 250T crawler cranes for controlled staging.\n\nAcross recurring sailings of MV REGINE and MV WIEBKE, our three-shift teams delivered consistent round-the-clock loading rates meeting strict international project deadlines.",
+      "client": "CS Wind Vietnam",
+      "vessel_name": "MV REGINE & MV WIEBKE",
+      "tonnage": "4,800+ MT / campaign (~150 MT/section)",
+      "duration": "Chuỗi xuất khẩu 2023 – 2026",
+      "year": 2025,
+      "berth": "Berth 1 & Heavy Open Yard",
+      "workscope_vi": "Tiếp nhận đốt tháp từ nhà máy CS Wind KCN Phú Mỹ, lưu bãi chuyên dụng, kiểm soát ngoại quan lớp sơn, cẩu chuyển ra cầu tàu và xếp chằng buộc trong hầm/trên boong.",
+      "workscope_en": "Receiving tower sections from CS Wind Phu My plant, specialized yard staging, coating inspection, quay haulage and under-deck/on-deck loading & lashing.",
+      "highlights_vi": [
+        "Xử lý an toàn từng đốt tháp nặng tới ~150 tấn với dầm nâng và cáp vải bọc bảo vệ sơn",
+        "Rút ngắn quãng đường vận chuyển siêu trường từ nhà máy KCN Phú Mỹ ra cầu tàu dưới 3 km",
+        "Vận hành song song 02 tàu hàng dự án và hệ thống bãi tập kết rộng >126.000 m²"
+      ],
+      "highlights_en": [
+        "Damage-free lifting of ~150 MT tower sections with certified spreader beams and soft slings",
+        "Under 3 km heavy-haul distance from CS Wind Phu My factory directly to Berth 1",
+        "Supported by >126,000 m² open staging yards and 24/7 ISPS gate escort"
+      ],
+      "cover_image": "/images/real/project-regine-wiebke-wind-vessels.jpg",
+      "gallery_images": [
+        "/images/real/project-regine-wiebke-wind-vessels.jpg",
+        "/images/real/project-cswind-towers-yard.jpg",
+        "/images/real/project-cswind-heavy-forklift.jpg"
+      ],
+      "is_featured": true
+    },
+    {
+      "slug": "tiep-nhan-thiet-bi-boc-do-shipunloader-autk-124-7074",
+      "sector": "heavylift-project",
+      "title_vi": "Tiếp nhận & hạ bãi tổ hợp thiết bị bốc dỡ tàu Shipunloader AUTK 124 & 7074",
+      "title_en": "Discharge & Assembly Staging of Shipunloaders AUTK 124 & 7074",
+      "summary_vi": "Tổ chức tiếp nhận từ tàu biển và hạ bãi lắp ráp các cụm kết cấu cần trục bốc dỡ tàu (Shipunloader) cỡ lớn bằng phương án nâng đôi và cẩu hạng nặng.",
+      "summary_en": "Marine discharge and quay-side assembly staging of oversized port Shipunloader structures AUTK 124 & 7074.",
+      "description_vi": "Hai tổ hợp thiết bị bốc dỡ tàu chuyên dụng Shipunloader AUTK 124 và 7074 bao gồm nhiều cụm chân đế, dầm chính và cần vươn có kích thước cồng kềnh, trọng tâm lệch. PTSC Phú Mỹ lập phương án kỹ thuật chi tiết, huy động đồng thời cẩu bờ Liebherr 40T và cẩu bánh xích hạng nặng để hạ từng cụm kết cấu xuống khu vực lắp ráp an toàn.\n\nNhờ mặt bằng Cầu số 1 rộng rãi và nền chịu tải lớn, quá trình tiếp nhận, kiểm đếm phụ kiện và bàn giao cho đội lắp đặt hoàn thành sớm hơn kế hoạch dự kiến.",
+      "description_en": "Shipunloaders AUTK 124 and 7074 arrived as oversized portal legs, main girders and boom assemblies with eccentric centers of gravity. PTSC Phu My engineered detailed tandem-lift procedures deploying Liebherr 40T shore cranes alongside heavy crawler cranes to land each sub-assembly safely onto the quay staging area.\n\nWide apron clearances at Berth 1 enabled rapid discharge, component tallying and clean handover to the erection contractor ahead of schedule.",
+      "client": "Tổ hợp Dự án Công nghiệp Cái Mép – Phú Mỹ",
+      "vessel_name": "Heavy-Lift Project Carrier",
+      "tonnage": "1,650 MT (oversized assemblies)",
+      "duration": "04 ngày / 4 days",
+      "year": 2024,
+      "berth": "Berth 1",
+      "workscope_vi": "Lập Lifting Plan, tiếp nhận hàng từ tàu biển, nâng hạ bằng cẩu bờ Liebherr tandem kết hợp cẩu bánh xích, tập kết bãi lắp ráp và bàn giao kỹ thuật.",
+      "workscope_en": "Engineered Lifting Plan, vessel discharge via tandem Liebherr and crawler cranes, assembly-pad staging and technical handover.",
+      "highlights_vi": [
+        "Nâng hạ chính xác các cụm kết cấu dài >25 m có trọng tâm lệch",
+        "Phối hợp nhịp nhàng cẩu bờ Liebherr và cẩu bánh xích 135–250T trên cùng mặt cầu",
+        "Kiểm soát chặt chẽ an toàn gió và bán kính quay cẩu trong toàn bộ ca làm việc"
+      ],
+      "highlights_en": [
+        "Precision handling of >25 m asymmetric steel boom and gantry assemblies",
+        "Synchronized Liebherr shore crane and 135–250T crawler crane deployment",
+        "Strict wind-speed monitoring and exclusion-zone HSE enforcement"
+      ],
+      "cover_image": "/images/real/project-shipunloader-autk-1.jpg",
+      "gallery_images": [
+        "/images/real/project-shipunloader-autk-1.jpg",
+        "/images/real/project-shipunloader-autk-2.jpg",
+        "/images/real/equip-tandem-liebherr-lift.jpg"
+      ],
+      "is_featured": false
+    },
+    {
+      "slug": "mv-doric-katana-71500-tan-ngo-nhap-khau",
+      "sector": "bulk-agri",
+      "title_vi": "Tàu Panamax MV DORIC KATANA: Giải phóng kỷ lục 71.500 tấn ngô nhập khẩu",
+      "title_en": "Panamax MV DORIC KATANA: Rapid Discharge of 71,500 MT Imported Corn",
+      "summary_vi": "Đón trực tiếp tàu Panamax cỡ lớn tại Cầu số 1 (-14,5 m), vận hành đồng loạt 04 cẩu bờ Liebherr, gầu ngoạm 20T và băng tải đạt năng suất lên tới 18.000–20.000 tấn/ngày.",
+      "summary_en": "Direct berthing of Panamax carrier MV DORIC KATANA at Berth 1 (-14.5 m), achieving peak discharge rates up to 18,000–20,000 MT/day via 4 Liebherr cranes and enclosed conveyors.",
+      "description_vi": "Tàu MV DORIC KATANA (trọng tải >81.000 DWT, chiều dài 229 m) chở 71.500 tấn ngô hạt nhập khẩu cập thẳng Cầu cảng số 1 của PTSC Phú Mỹ không cần giảm tải ngoài phao. Cảng huy động tối đa 04 cẩu bờ Liebherr kết hợp gầu ngoạm thủy lực 5–20T, phễu xả hạn chế bụi và dây chuyền băng tải 1.000 tấn/giờ chạy thẳng vào hệ thống kho kín 19.000 m².\n\nSong song với rút hàng vào kho và giao xe tải qua trạm cân điện tử 120T, phần hàng chuyển tải được đưa thẳng xuống sà lan tại Cầu số 2 và Cầu số 3 đi các nhà máy thức ăn chăn nuôi miền Tây. Tiến độ giải phóng tàu nhanh giúp chủ hàng tiết kiệm đáng kể chi phí thưởng/phạt xếp dỡ (despatch).",
+      "description_en": "Carrying 71,500 MT of imported yellow corn, the 229 m Panamax bulk carrier MV DORIC KATANA berthed directly at Berth 1 without offshore lighterage. PTSC Phu My deployed all four Liebherr shore cranes with hydraulic grabs, dust-controlled hoppers and our 1,000 MT/hr enclosed conveyor line feeding the 19,000 m² covered warehouses.\n\nSimultaneous truck dispatch across 120 MT electronic weighbridges and barge transshipment at Berths 2–3 enabled peak discharge throughput of 18,000–20,000 MT/day, generating substantial despatch savings for consignees.",
+      "client": "Các nhà nhập khẩu nguyên liệu thức ăn chăn nuôi Đông Nam Bộ",
+      "vessel_name": "MV DORIC KATANA (Panamax, 81,840 DWT)",
+      "tonnage": "71,500 MT",
+      "duration": "04 ngày / 4 days (peak ~19,200 MT/day)",
+      "year": 2024,
+      "berth": "Berth 1, Berth 2 & Covered Warehouses",
+      "workscope_vi": "Tiếp nhận tàu Panamax độ sâu -14,5 m, dỡ hàng 3 ca liên tục bằng 04 cẩu bờ Liebherr, băng tải 1.000T/giờ vào kho kín, giao thẳng xe bộ và chuyển tải sà lan.",
+      "workscope_en": "Direct -14.5 m Panamax berthing, 24/7 four-crane grab discharge, 1,000 MT/hr conveyor intake to covered stores, direct truck loading and barge transshipment.",
+      "highlights_vi": [
+        "Đón trực tiếp tàu Panamax >80.000 DWT chở 71.500 tấn ngô không cần sang mạn ngoài luồng",
+        "Năng suất giải phóng đạt 18.000 – 20.000 tấn/ngày nhờ cơ giới hóa đồng bộ 04 máng hàng",
+        "Đối soát 100% sản lượng trên trạm cân điện tử 120T và xuất báo cáo ca qua E-Port"
+      ],
+      "highlights_en": [
+        "Direct full-parcel berthing for >80,000 DWT Panamax without lighterage",
+        "18,000–20,000 MT/day turnaround via four simultaneous mechanized gangs",
+        "100% digital scale reconciliation and live shift logs via Smart-TOS/E-Port"
+      ],
+      "cover_image": "/images/real/project-doric-katana-corn.jpg",
+      "gallery_images": [
+        "/images/real/project-doric-katana-corn.jpg",
+        "/images/real/ops-berth1-panamax-aerial.jpg",
+        "/images/real/equip-hopper-truck-loading.jpg"
+      ],
+      "is_featured": true
+    },
+    {
+      "slug": "xuat-khau-dam-phu-my-pvfcco-hon-500000-tan-nam",
+      "sector": "bulk-agri",
+      "title_vi": "Xuất khẩu Đạm Phú Mỹ hàng rời & đóng bao hơn 500.000 tấn/năm cho PVFCCo",
+      "title_en": "Annual Export of >500,000 MT Phu My Urea (Bulk & Bagged) for PVFCCo",
+      "summary_vi": "Cảng đầu mối xuất khẩu chiến lược của Nhà máy Đạm Phú Mỹ với dây chuyền băng tải đạm rời đạt 8.000–12.000 tấn/ngày và xuất hàng bao đi cả nước, quốc tế.",
+      "summary_en": "Primary maritime gateway for PVFCCo Phu My Fertilizer Plant, loading bulk urea at 8,000–12,000 MT/day alongside domestic and export bagged shipments.",
+      "description_vi": "Từ những ngày đầu thành lập năm 2008, PTSC Phú Mỹ gắn liền với sứ mệnh bảo đảm đầu ra hàng hải thông suốt cho Nhà máy Đạm Phú Mỹ (PVFCCo). Cảng vận hành tuyến băng tải chuyên biệt xuất đạm rời trực tiếp xuống tàu viễn dương đạt 8.000–12.000 tấn/ngày, đồng thời tổ chức đóng bao, lưu kho kín chống ẩm và xếp lên đội tàu ven biển, sà lan đi Đồng bằng sông Cửu Long, miền Trung và miền Bắc.\n\nSản lượng thông qua hàng năm duy trì vững chắc trên 500.000 tấn, đáp ứng yêu cầu sạch tạp chất, kiểm soát độ ẩm nghiêm ngặt cho cả đơn hàng xuất khẩu đi Đông Nam Á, Úc, Hàn Quốc và Ấn Độ.",
+      "description_en": "Since 2008, PTSC Phu My has served as the core maritime export terminal for PVFCCo's Phu My Fertilizer Plant. Dedicated bulk conveyor lines load ocean vessels at 8,000–12,000 MT/day, complemented by moisture-protected warehousing and coastal/barge loading for domestic agricultural supply.\n\nWith annual throughput exceeding 500,000 MT, strict line cleaning and humidity controls safeguard prilled and granular urea quality for exports across Southeast Asia, Australia, South Korea and India.",
+      "client": "Tổng Công ty Phân bón và Hóa chất Dầu khí (PVFCCo – Đạm Phú Mỹ)",
+      "vessel_name": "Tàu xuất khẩu & đội tàu/sà lan nội địa",
+      "tonnage": ">500,000 MT / năm",
+      "duration": "Khai thác thường xuyên 24/7 (8.000–12.000 MT/ngày)",
+      "year": 2026,
+      "berth": "Berth 1, Berth 2 & Berth 3",
+      "workscope_vi": "Tiếp nhận Đạm Phú Mỹ từ nhà máy, lưu kho kín chống ẩm, vận hành băng tải xuất đạm rời xuống tàu biển, xếp đạm bao 50 kg / jumbo 1.000 kg lên sà lan và tàu ven biển.",
+      "workscope_en": "Factory intake, dry warehouse custody, bulk urea conveyor ship-loading, 50 kg and jumbo-bag loading for ocean vessels, coasters and Mekong barges.",
+      "highlights_vi": [
+        "Năng suất xuất đạm rời ổn định 8.000 – 12.000 tấn/ngày giúp giải phóng nhanh tàu xuất khẩu",
+        "Quy trình vệ sinh băng tải và kiểm soát ẩm nghiêm ngặt tránh vón cục, tạp chất",
+        "Phân phối đồng thời qua 03 cầu bến cho cả thị trường xuất khẩu và nông nghiệp trong nước"
+      ],
+      "highlights_en": [
+        "Consistent 8,000–12,000 MT/day bulk urea ship-loading performance",
+        "Dedicated conveyor sanitation and anti-moisture controls preserving fertilizer grade",
+        "Simultaneous export ship-loading and domestic barge distribution across Berths 1–3"
+      ],
+      "cover_image": "/images/real/project-urea-bulk-tipping.jpg",
+      "gallery_images": [
+        "/images/real/project-urea-bulk-tipping.jpg",
+        "/images/real/project-urea-clamshell-grab.jpg",
+        "/images/real/ops-berth-barge-conveyor.jpg"
+      ],
+      "is_featured": true
+    },
+    {
+      "slug": "tiep-nhan-dau-tuong-va-lua-mi-panamax-2025",
+      "sector": "bulk-agri",
+      "title_vi": "Tiếp nhận & chuyển tải 64.500 tấn khô dầu đậu nành và lúa mì cho cụm nhà máy Đông Nam Bộ",
+      "title_en": "Handling 64,500 MT Soybean Meal & Milling Wheat for Regional Feed Mills",
+      "summary_vi": "Phối hợp giao thẳng xe tải, nạp kho kín 19.000 m² và sang mạn sà lan đồng bộ với hệ thống cân điện tử 120T và báo cáo tồn kho Smart-TOS.",
+      "summary_en": "Integrated ship-to-warehouse intake, direct truck delivery and barge transshipment tracked via 120 MT weighbridges and Smart-TOS.",
+      "description_vi": "Đáp ứng nhu cầu cao điểm nguyên liệu thức ăn chăn nuôi và chế biến bột mì cuối năm 2025, PTSC Phú Mỹ tiếp nhận tàu hàng rời MV AFRICAN SWAN (64.500 tấn khô dầu đậu nành và lúa mì nhập khẩu từ Nam Mỹ). Cảng phân tách hầm hàng theo từng chủ hàng ngay trên tuyến băng tải và ô kho kín để bảo đảm không lẫn lô.\n\nNhờ áp dụng đăng ký Gate Pass trực tuyến trên E-Port, lưu lượng hơn 450 lượt xe đầu kéo mỗi ngày ra vào cổng ISPS và trạm cân diễn ra thông suốt, không ùn tắc.",
+      "description_en": "During the late-2025 peak feed-grain season, PTSC Phu My discharged 64,500 MT of South American soybean meal and milling wheat from MV AFRICAN SWAN. Each consignee's parcel was strictly segregated across dedicated bays inside our 19,000 m² covered warehouses.\n\nPre-registered E-Port Gate Passes kept over 450 daily truck movements flowing cleanly through ISPS security gates and electronic weighbridges without queue delays.",
+      "client": "Tổ hợp Khách hàng Thức ăn chăn nuôi & Bột mì Miền Nam",
+      "vessel_name": "MV AFRICAN SWAN (Ultramax / Panamax)",
+      "tonnage": "64,500 MT",
+      "duration": "04 ngày / 4 days",
+      "year": 2025,
+      "berth": "Berth 1 & Covered Warehouses B1–B2",
+      "workscope_vi": "Dỡ hàng bằng gầu ngoạm 16–20T, nạp kho kín phân lô theo B/L, cấp lệnh xuất xe điện tử và chuyển tải sà lan đi Đồng Nai, Long An, Tiền Giang.",
+      "workscope_en": "16–20T hydraulic grab discharge, B/L-segregated covered warehousing, digital gate-pass dispatch and inland barge deliveries.",
+      "highlights_vi": [
+        "Phân lô chính xác cho 06 chủ hàng trên cùng chuyến tàu bằng hệ thống Smart-TOS",
+        "Hơn 450 lượt xe/ngày qua trạm cân điện tử 120T với phiếu cân tra cứu trực tuyến",
+        "Kiểm soát bụi chặt chẽ bằng phễu phun sương và băng tải khép kín 1.000T/giờ"
+      ],
+      "highlights_en": [
+        "Strict lot segregation for 6 consignees on one vessel tracked in Smart-TOS",
+        "Over 450 daily truck cycles processed via 120 MT scales with live E-Port lookup",
+        "Dust-controlled hopper discharge and 1,000 MT/hr enclosed conveyor transfer"
+      ],
+      "cover_image": "/images/real/ops-berth1-bulk-carrier.jpg",
+      "gallery_images": [
+        "/images/real/ops-berth1-bulk-carrier.jpg",
+        "/images/real/equip-clamshell-grabs.jpg",
+        "/images/real/ops-warehouses-b1-b2.jpg"
+      ],
+      "is_featured": false
+    },
+    {
+      "slug": "cung-ung-thep-cuon-hrc-crc-csvc-ton-hoa-sen",
+      "sector": "steel-general",
+      "title_vi": "Chuỗi khai thác & lưu bãi thép cuộn HRC/CRC cho CSVC, CSGT và Tôn Hoa Sen",
+      "title_en": "HRC/CRC Steel Coil Stevedoring & Yard Hub for CSVC, CSGT & Hoa Sen Group",
+      "summary_vi": "Xếp dỡ, lưu trữ hàng trăm nghìn tấn thép cuộn nặng 15–30 tấn/cuộn bằng cẩu bờ Liebherr, xe nâng 30T cành kẹp cuộn và bãi chịu tải 4–6 tấn/m².",
+      "summary_en": "Handling and staging hundreds of thousands of tons of 15–30 MT steel coils using Liebherr cranes, 30T coil-ram forklifts and 4–6 MT/m² open yards.",
+      "description_vi": "Nằm ngay trung tâm cụm công nghiệp thép Phú Mỹ, PTSC Phú Mỹ là đối tác cảng tin cậy của các nhà sản xuất thép hàng đầu như CSVC (China Steel & Nippon Steel Vietnam), CSGT và Tập đoàn Tôn Hoa Sen. Quy trình bốc xếp sử dụng cáp cẩu C-hook chuyên dụng, gỗ kê chèn lót chuẩn hóa và phủ bạt chống ẩm đối với thép cán nguội (CRC).\n\nHệ thống quản lý tồn kho theo từng mã cuộn (Coil ID) giúp khách hàng tra cứu vị trí bãi và điều phối xe đầu kéo lấy hàng trực tiếp về nhà máy cán mạ chỉ cách cảng vài phút di chuyển.",
+      "description_en": "Situated inside the Phu My steel manufacturing corridor, PTSC Phu My handles continuous import and export flows of HRC and CRC coils for CSVC, CSGT and Hoa Sen Group. Stevedoring operations employ dedicated C-hooks, standardized timber chocking and weatherproof tarpaulin protection for cold-rolled coils.\n\nIndividual Coil-ID yard tracking allows mills just minutes away in Phu My IPs to schedule just-in-time deliveries straight to their rolling lines.",
+      "client": "CSVC, CSGT & Tập đoàn Tôn Hoa Sen",
+      "vessel_name": "Chuỗi tàu thép Handysize / Supramax",
+      "tonnage": "380,000+ MT / năm",
+      "duration": "Hợp đồng thường niên 2024 – 2026",
+      "year": 2026,
+      "berth": "Berth 1, Berth 2 & Open Yards (>126,000 m²)",
+      "workscope_vi": "Xếp dỡ thép cuộn 15–30 tấn bằng cẩu bờ Liebherr 40T và C-hook, đảo chuyển bằng xe nâng 30T, lưu bãi ngoại quan/nội địa và giao hàng đường bộ/sà lan.",
+      "workscope_en": "40T Liebherr C-hook coil handling, 30T forklift yard marshaling, bonded/domestic storage and truck/barge plant deliveries.",
+      "highlights_vi": [
+        "Cẩu bờ Liebherr 40T nâng an toàn cuộn thép nặng tới 30 tấn không làm móp mép cuộn",
+        "Quỹ bãi rộng >126.000 m² (4–6 tấn/m²) phân lô rõ ràng theo nhà máy và mác thép",
+        "Kết nối giao hàng đường bộ trực tiếp KCN Phú Mỹ I, II và sà lan về các kho miền Tây"
+      ],
+      "highlights_en": [
+        "Edge-safe C-hook discharge of 30 MT coils via 40T Liebherr shore cranes",
+        "Over 126,000 m² (4–6 MT/m²) yards zoned cleanly by mill and steel grade",
+        "Minutes-away road access to Phu My IPs plus barge links to southern depots"
+      ],
+      "cover_image": "/images/generated/service-steel-cargo.jpg",
+      "gallery_images": [
+        "/images/generated/service-steel-cargo.jpg",
+        "/images/real/ops-berth1-liebherr-cranes.jpg",
+        "/images/real/ops-berths-dual-aerial.jpg"
+      ],
+      "is_featured": true
+    },
+    {
+      "slug": "xuat-nhap-coc-ong-thep-nippon-pile-cong-trinh-bien",
+      "sector": "steel-general",
+      "title_vi": "Tiếp nhận & cung ứng cọc ống thép siêu dài Nippon Pile cho dự án hạ tầng biển",
+      "title_en": "Handling Long-Span Nippon Pile Steel Pipe Piles for Marine Infrastructure",
+      "summary_vi": "Bốc xếp an toàn các lô cọc ống thép dài 18–24 m, đường kính lớn phục vụ thi công cầu cảng và công trình năng lượng tại khu vực Đông Nam Bộ.",
+      "summary_en": "Safe tandem discharge, yard stacking and barge delivery of 18–24 m large-diameter Nippon Steel pipe piles for regional marine works.",
+      "description_vi": "Cọc ống thép (Steel Pipe Piles) do Nippon Pile cung cấp có chiều dài lớn, đòi hỏi kỹ thuật móc cáp bảo vệ mép vát hàn (bevel protectors) và diện tích quay trở xe rơ-moóc kéo dài. PTSC Phú Mỹ triển khai khung nâng ống chuyên dụng trên cẩu Liebherr, xếp tầng đúng tiêu chuẩn chịu lực tại khu bãi thép và chuyển tiếp ra sà lan thi công đóng cọc ngoài luồng.\n\nTất cả các lô cọc đều được kiểm đếm từng cây theo số nhiệt luyện (heat number) trước khi giao nhận.",
+      "description_en": "Large-diameter steel pipe piles supplied by Nippon Pile require careful end-hook handling to protect welded bevels and wide haul corridors for extendable trailers. PTSC Phu My utilized dedicated pipe-lifting beams on Liebherr cranes, engineered dunnage pyramids in the open yard and direct barge loading to offshore piling spreads.\n\nEvery pipe was tallied individually by heat number prior to site release.",
+      "client": "Nippon Pile & Các nhà thầu hạ tầng cảng biển",
+      "vessel_name": "Tàu chuyên chở ống thép Handysize",
+      "tonnage": "42,000 MT",
+      "duration": "Triển khai theo đợt 2024 – 2025",
+      "year": 2025,
+      "berth": "Berth 1 & Berth 4",
+      "workscope_vi": "Tiếp nhận tàu chở ống thép, nâng hạ bảo vệ đầu vát hàn, lưu bãi kiểm soát heat number và cấp sà lan ra công trường đóng cọc.",
+      "workscope_en": "Pipe-vessel discharge with bevel-safe hooks, heat-number inventory tracking and barge load-out to marine piling sites.",
+      "highlights_vi": [
+        "Dụng cụ móc đầu ống chuyên dụng bảo vệ 100% lớp phủ chống ăn mòn và mép hàn",
+        "Huy động linh hoạt cẩu bánh lốp 100–160T đảo chuyển và xuất sà lan tại Cầu số 4",
+        "Kiểm đếm từng ống thép đối chiếu vận đơn điện tử trên E-Port"
+      ],
+      "highlights_en": [
+        "Dedicated pipe hooks protecting anti-corrosion coatings and weld bevels",
+        "100–160T mobile cranes supporting rapid yard-to-barge transfer at Berth 4",
+        "Individual piece-level tally reconciled digitally on E-Port"
+      ],
+      "cover_image": "/images/real/equip-tandem-liebherr-lift.jpg",
+      "gallery_images": [
+        "/images/real/equip-tandem-liebherr-lift.jpg",
+        "/images/generated/service-steel-cargo.jpg",
+        "/images/real/ops-berth1-panamax-aerial.jpg"
+      ],
+      "is_featured": false
+    },
+    {
+      "slug": "chuyen-tai-thep-tam-va-vat-tu-cong-nghiep-tuyen-bac-nam",
+      "sector": "steel-general",
+      "title_vi": "Khai thác luồng thép tấm & hàng tổng hợp Cầu số 4 kết nối ĐBSCL và miền Bắc",
+      "title_en": "Berth 4 Coastal & Mekong Feeder Corridor for Steel Plates & General Cargo",
+      "summary_vi": "Vận hành ổn định tuyến tàu ven biển và sà lan 1.500–2.500 DWT kết nối trực tiếp kho ngoại quan Phú Mỹ với Hải Phòng, Nghi Sơn và Đồng bằng sông Cửu Long.",
+      "summary_en": "Steady 1,500–2,500 DWT coaster and barge feeder operations connecting Phu My bonded yards to Hai Phong, Nghi Son and Mekong Delta hubs.",
+      "description_vi": "Nhằm giảm tải chi phí vận tải đường bộ Bắc – Nam và đường sông miền Tây, PTSC Phú Mỹ tối ưu hóa khai thác Cầu cảng số 4 (dài 60 m) cùng Cầu số 2 và Cầu số 3 cho các tàu hàng tổng hợp và sà lan 1.500–4.000 DWT. Hàng thép tấm đóng tàu, thiết bị vật tư dầu khí và hàng bao công nghiệp được sang mạn nhanh ngay sau khi tàu mẹ hoàn tất thủ tục tại Cầu số 1.\n\nLịch tàu ven biển được công khai trên Cổng E-Port giúp chủ hàng chủ động ghép chuyến và tối ưu chi phí logistics.",
+      "description_en": "To lower overland trucking costs along the North–South and Mekong corridors, PTSC Phu My operates Berth 4 (60 m) alongside Berths 2 and 3 for 1,500–4,000 DWT coastal vessels and barges. Shipbuilding steel plates, oilfield supplies and bagged industrial cargo transfer smoothly right after mother-vessel clearance at Berth 1.\n\nPublic feeder schedules on E-Port enable shippers to consolidate coastal sailings efficiently.",
+      "client": "Các doanh nghiệp cơ khí đóng tàu & phân phối thép toàn quốc",
+      "vessel_name": "Đội tàu ven biển & Sà lan 1.500–4.000 DWT",
+      "tonnage": "145,000 MT / năm",
+      "duration": "Khai thác liên tục 2025 – 2026",
+      "year": 2026,
+      "berth": "Berth 2, Berth 3 & Berth 4",
+      "workscope_vi": "Xếp dỡ thép tấm, vật tư dầu khí, hàng tổng hợp tuyến nội địa, lưu kho tạm và phối hợp thủ tục cảng vụ đường thủy nội địa.",
+      "workscope_en": "Coastal stevedoring for steel plates, oilfield materials and general cargo, short-term yard storage and inland waterway dispatch.",
+      "highlights_vi": [
+        "Kết nối song song tàu mẹ Cầu số 1 và 03 cầu nội địa không xung đột luồng phương tiện",
+        "Giảm 25–35% chi phí logistics đường dài so với vận tải bộ thuần túy",
+        "Thời gian quay vòng tàu ven biển 2.500 DWT trung bình dưới 18 giờ"
+      ],
+      "highlights_en": [
+        "Conflict-free parallel handling across ocean Berth 1 and domestic Berths 2–4",
+        "25–35% lower long-haul transport cost compared to pure road haulage",
+        "Average turnaround under 18 hours for 2,500 DWT coastal feeders"
+      ],
+      "cover_image": "/images/generated/service-berth-ops.jpg",
+      "gallery_images": [
+        "/images/generated/service-berth-ops.jpg",
+        "/images/real/ops-berth-barge-conveyor.jpg",
+        "/images/real/ops-warehouses-b1-b2.jpg"
+      ],
+      "is_featured": false
+    },
+    {
+      "slug": "che-tao-va-ha-thuy-ket-cau-gian-khoan-bien-dong-1-5000t",
+      "sector": "mechanical-offshore",
+      "title_vi": "Chế tạo & hạ thủy kết cấu giàn khoan ngoài khơi Biển Đông 1 (5.000 tấn)",
+      "title_en": "Offshore Fabrication & Load-Out of Bien Dong 1 Structures (5,000 MT)",
+      "summary_vi": "Khai thác 15.000 m² bãi chế tạo gia cố chịu tải 30–80 tấn/m² sát mép cầu cảng để lắp dựng và hạ thủy thành công 5.000 tấn kết cấu giàn dầu khí Biển Đông 1.",
+      "summary_en": "Leveraging our 15,000 m² heavy fabrication pad (30–80 MT/m²) adjacent to Berth 1 to assemble and load out 5,000 MT of Bien Dong 1 offshore oil & gas structures.",
+      "description_vi": "Biển Đông 1 là một trong những dự án dầu khí trọng điểm ngoài khơi Việt Nam với yêu cầu khắt khe về dung sai hàn, kiểm tra không phá hủy (NDT) và an toàn hạ thủy tải trọng cực lớn. Bãi chế tạo cơ khí rộng 15.000 m² của PTSC Phú Mỹ được thiết kế nền chịu lực 30–80 tấn/m² ngay phía sau tuyến mép bến Cầu số 1, đáp ứng hoàn hảo quá trình tổ hợp các khối kết cấu nặng hàng nghìn tấn.\n\nHạ tầng điện công nghiệp 5.600 KVA, hệ thống cấp nước và an ninh ISPS khép kín giúp nhà thầu dầu khí duy trì tiến độ thi công liên tục và hạ thủy trực tiếp xuống sà lan vận tải ngoài khơi an toàn tuyệt đối.",
+      "description_en": "Bien Dong 1 stands among Vietnam's landmark offshore gas developments, requiring strict welding tolerances, NDT inspection compliance and extreme bearing loads during assembly and load-out. PTSC Phu My's 15,000 m² reinforced fabrication yard (30–80 MT/m²) sits directly behind the Berth 1 quay wall, supporting multi-thousand-ton structural erection.\n\nIndustrial 5,600 KVA power tie-ins, dedicated site utilities and ISPS perimeter security allowed continuous fabrication and direct barge load-out with zero lost-time incidents.",
+      "client": "Tổ hợp Dự án Dầu khí Biển Đông POC / PTSC",
+      "vessel_name": "Sà lan hạ thủy hạng nặng (Heavy Transport Barge)",
+      "tonnage": "5,000 MT",
+      "duration": "Dự án chế tạo ngoài khơi trọng điểm",
+      "year": 2022,
+      "berth": "Fabrication Yard (15,000 m²) & Berth 1",
+      "workscope_vi": "Cung cấp bãi chế tạo gia cố 30–80 tấn/m², điện công nghiệp 3 pha, dịch vụ cẩu bánh xích 135–250T, xưởng cơ khí hỗ trợ và cầu bến hạ thủy.",
+      "workscope_en": "30–80 MT/m² heavy fabrication pad leasing, 3-phase industrial utilities, 135–250T crawler support, mechanical workshop and quay load-out.",
+      "highlights_vi": [
+        "Nền bãi chịu tải đặc biệt 30–80 tấn/m² không lún võng khi tổ hợp kết cấu 5.000 tấn",
+        "Hạ thủy trực tiếp từ bãi chế tạo ra sà lan tại Cầu số 1 không qua đường bộ công cộng",
+        "Tuân thủ 100% quy chuẩn an toàn dầu khí ngoài khơi và ISO 45001:2018"
+      ],
+      "highlights_en": [
+        "Zero differential settlement under 5,000 MT assembly loads on 30–80 MT/m² pads",
+        "Direct yard-to-barge load-out at Berth 1 bypassing public roads entirely",
+        "Full compliance with offshore oil & gas HSE and ISO 45001:2018 standards"
+      ],
+      "cover_image": "/images/generated/service-mechanical-yard.jpg",
+      "gallery_images": [
+        "/images/generated/service-mechanical-yard.jpg",
+        "/images/real/ops-berths-dual-aerial.jpg",
+        "/images/generated/infra-aerial-overview.jpg"
+      ],
+      "is_featured": true
+    },
+    {
+      "slug": "che-tao-ket-cau-gian-chim-sao-2000t-va-module-evapco-5400t",
+      "sector": "mechanical-offshore",
+      "title_vi": "Chế tạo kết cấu giàn Chim Sáo (2.000T) & tổ hợp thiết bị EVAPCO (5.400T)",
+      "title_en": "Chim Sao Offshore Structures (2,000 MT) & EVAPCO Industrial Modules (5,400 MT)",
+      "summary_vi": "Khẳng định năng lực bãi chế tạo và dịch vụ hậu cần cơ khí dầu khí qua hai chương trình chế tạo – xuất xưởng quy mô lớn cho Chim Sáo và EVAPCO.",
+      "summary_en": "Demonstrated quay-side mechanical fabrication and heavy load-out reliability across Chim Sao offshore steelwork (2,000 MT) and EVAPCO modules (5,400 MT).",
+      "description_vi": "Hai dự án Chim Sáo (2.000 tấn kết cấu giàn khoan ngoài khơi) và EVAPCO (5.400 tấn cụm thiết bị trao đổi nhiệt và module công nghiệp xuất khẩu) là dấu mốc khẳng định sức chứa tải trọng và năng lực phối hợp hậu cần của PTSC Phú Mỹ.\n\nSong song với mặt bằng bãi chế tạo, tòa nhà văn phòng 4 tầng >3.030 m² ngay trong cảng đã phục vụ làm văn phòng ban điều hành dự án cho các kỹ sư giám sát quốc tế, rút ngắn thời gian nghiệm thu và điều phối thiết bị cẩu nâng.",
+      "description_en": "Executing both the 2,000 MT Chim Sao offshore jacket/structural package and 5,400 MT of export-grade EVAPCO industrial heat-exchange modules validated the dual offshore and modular-industrial versatility of PTSC Phu My.\n\nAlongside the heavy fabrication pad, Floors 3 and 4 of our >3,030 m² on-port office building housed international client supervision teams just steps from the assembly lines.",
+      "client": "Dự án Dầu khí Chim Sáo & Tập đoàn EVAPCO",
+      "vessel_name": "Sà lan ngoài khơi & Tàu hàng dự án",
+      "tonnage": "7,400 MT tổng hợp (2,000T + 5,400T)",
+      "duration": "Nhiều giai đoạn chế tạo & xuất xưởng",
+      "year": 2023,
+      "berth": "Fabrication Yard, Office Floors 3–4 & Berth 1",
+      "workscope_vi": "Cho thuê bãi chế tạo cơ khí, văn phòng dự án tại tòa nhà điều hành cảng, dịch vụ xếp dỡ thép nguyên liệu, cẩu hạng nặng và xuất xưởng qua Cầu số 1.",
+      "workscope_en": "Fabrication yard lease, on-port project office suites, raw steel handling, heavy crane support and Berth 1 export load-out.",
+      "highlights_vi": [
+        "Kết hợp trọn gói bãi chế tạo 15.000 m², văn phòng dự án tại chỗ và cầu cảng nước sâu",
+        "Tiếp nhận vật tư thép đầu vào trực tiếp bằng tàu biển và xuất sản phẩm hoàn thiện tại cùng một cảng",
+        "Xưởng Cơ khí Bảo dưỡng nội bộ hỗ trợ 24/7 công tác bảo trì thiết bị nâng hạ"
+      ],
+      "highlights_en": [
+        "Turnkey bundle of 15,000 m² heavy yard, on-port project offices and deep-water berth",
+        "Inbound raw steel and outbound finished modules handled within one fenced ISPS terminal",
+        "24/7 crane and utility uptime supported by our on-site Mechanical Workshop"
+      ],
+      "cover_image": "/images/real/project-dos-bocas-spmt-module.jpg",
+      "gallery_images": [
+        "/images/real/project-dos-bocas-spmt-module.jpg",
+        "/images/generated/service-mechanical-yard.jpg",
+        "/images/real/ops-terminal-office-aerial.jpg"
+      ],
+      "is_featured": false
+    },
+    {
+      "slug": "trung-tam-tap-ket-chan-de-dien-gio-ngoai-khoi-2025-2026",
+      "sector": "mechanical-offshore",
+      "title_vi": "Chuỗi chế tạo phụ trợ & tập kết kết cấu điện gió ngoài khơi 2025 – 2026",
+      "title_en": "2025–2026 Offshore Wind Secondary Steel & Marshaling Operations",
+      "summary_vi": "Mở rộng hệ sinh thái hậu cần năng lượng tái tạo PTSC tại cụm Cái Mép – Thị Vải: gia công kết cấu phụ trợ, tiếp nhận thép tấm đóng chân đế và hạ thủy ra tàu chuyên dụng.",
+      "summary_en": "Supporting PTSC's offshore wind export supply chain in Cai Mep – Thi Vai through secondary steel staging, heavy plate intake and deep-water load-out.",
+      "description_vi": "Trong chiến lược dịch chuyển năng lượng của Tổng Công ty PTSC và Petrovietnam giai đoạn 2025–2026, PTSC Phú Mỹ đảm nhận vai trò mắt xích hậu cần và bãi chế tạo phụ trợ trọng yếu cho các hợp đồng xuất khẩu chân đế điện gió ngoài khơi (Offshore Wind Foundations).\n\nCảng tiếp nhận các lô thép tấm chịu lực đặc biệt từ Hàn Quốc, Nhật Bản bằng tàu biển tại Cầu số 1, tổ chức kiểm tra vật tư, phân bổ vào bãi gia cố 15.000 m² và phối hợp vận chuyển kết cấu hoàn thiện bằng sà lan chuyên dụng sang khu vực hạ thủy chính của hệ thống PTSC.",
+      "description_en": "As part of PTSC and Petrovietnam's 2025–2026 offshore renewable energy roadmap, PTSC Phu My acts as a key logistics and secondary fabrication base supporting export offshore wind foundation contracts.\n\nHigh-tensile structural steel plates arriving from South Korea and Japan discharge at Berth 1 into our 15,000 m² reinforced yard for sub-assembly staging before coastal barge transfer and direct ocean vessel load-out.",
+      "client": "Hệ sinh thái Điện gió Ngoài khơi PTSC & Đối tác Quốc tế",
+      "vessel_name": "Tàu thép tấm & Sà lan vận tải ngoài khơi",
+      "tonnage": "12,500 MT (giai đoạn 2025 – 2026)",
+      "duration": "Đang triển khai 2025 – 2026",
+      "year": 2026,
+      "berth": "Fabrication Yard & Berth 1",
+      "workscope_vi": "Tiếp nhận thép tấm đóng chân đế điện gió, lưu bãi ngoại quan & bãi chế tạo 30–80T/m², gia công cơ khí phụ trợ và hạ thủy kết cấu.",
+      "workscope_en": "Offshore-grade steel plate discharge, bonded & 30–80 MT/m² yard staging, secondary steel support and marine load-out.",
+      "highlights_vi": [
+        "Gắn kết trực tiếp chuỗi cung ứng điện gió ngoài khơi của PTSC tại Bà Rịa – Vũng Tàu / TP. Hồ Chí Minh",
+        "Đáp ứng tiêu chuẩn truy xuất nguồn gốc vật liệu và an toàn HSE quốc tế của chủ đầu tư Châu Âu – Châu Á",
+        "Sẵn sàng kết nối liên cảng cùng Cảng Tổng hợp Thị Vải (36% cổ phần)"
+      ],
+      "highlights_en": [
+        "Integrated into PTSC's offshore wind manufacturing corridor in Cai Mep – Thi Vai",
+        "Full material traceability and European/Asian offshore wind HSE audit readiness",
+        "Coordinated berth capacity alongside associate Thi Vai General Port (36% equity)"
+      ],
+      "cover_image": "/images/generated/service-heavylift-wind.jpg",
+      "gallery_images": [
+        "/images/generated/service-heavylift-wind.jpg",
+        "/images/real/project-cswind-towers-yard.jpg",
+        "/images/generated/service-mechanical-yard.jpg"
+      ],
+      "is_featured": true
+    }
+  ],
+  "tenders": [
+    {
+      "code": "TBMT-PM-2026-01",
+      "title_vi": "Bảo dưỡng đại tu hệ thống thủy lực, cáp tải và tủ điều khiển 02 cẩu bờ Liebherr 40T",
+      "title_en": "Major Hydraulic, Wire Rope & Control System Overhaul for 2× Liebherr 40T Shore Cranes",
+      "category_vi": "Thiết bị & Bảo dưỡng",
+      "category_en": "Equipment & Maintenance",
+      "method_vi": "Đấu thầu rộng rãi trong nước",
+      "method_en": "Open Domestic Competitive Bidding",
+      "budget_info": "14,8 tỷ VNĐ (Nguồn vốn SXKD PTSC Phú Mỹ)",
+      "publish_date": "2026-05-02",
+      "deadline": "2026-06-25 14:00",
+      "status": "open",
+      "description_vi": "Cung cấp phụ tùng chính hãng Liebherr (bơm thủy lực, van tỷ lệ, cáp thép chịu lực, cảm biến tải trọng) và nhân lực kỹ sư thực hiện đại tu theo kế hoạch dừng máy luân phiên từng cẩu để không ảnh hưởng lịch tàu Cầu số 1.",
+      "description_en": "Supply OEM Liebherr spare parts (hydraulic pumps, proportional valves, heavy wire ropes, load-cell sensors) and field engineering overhaul executed sequentially per crane to preserve Berth 1 berth availability.",
+      "requirements_vi": "- Nhà thầu có tối thiểu 05 năm kinh nghiệm bảo dưỡng cẩu bờ Liebherr hoặc cẩu cảng sức nâng >= 40 tấn.\n- Cam kết cung cấp chứng chỉ xuất xứ (CO/CQ) phụ tùng chính hãng.\n- Kỹ sư trưởng có chứng chỉ an toàn làm việc trên cao và kinh nghiệm thực tế tại cảng biển Việt Nam.",
+      "requirements_en": "- Minimum 5 years of proven maintenance experience on Liebherr or >=40T port shore cranes.\n- Mandatory OEM Certificate of Origin and Quality (CO/CQ) for all supplied parts.\n- Lead engineers certified for work at height with Vietnamese seaport field track record.",
+      "contact_person": "Ông Trần Minh Đức – Phòng Kinh tế Kế hoạch",
+      "contact_email": "commercial@ptscphumy.com.vn",
+      "document_url": "/docs/PTSC-Phu-My-Tender-Package-2026.pdf"
+    },
+    {
+      "code": "TBMT-PM-2026-02",
+      "title_vi": "Cung cấp và lắp đặt 02 phễu xả hàng rời chống bụi công suất 500 tấn/giờ",
+      "title_en": "Supply & Commissioning of 2× 500 MT/hr Dust-Controlled Bulk Discharge Hoppers",
+      "category_vi": "Thiết bị xếp dỡ & Cảng xanh",
+      "category_en": "Bulk Handling & Green Port",
+      "method_vi": "Đấu thầu rộng rãi trong nước",
+      "method_en": "Open Domestic Competitive Bidding",
+      "budget_info": "19,2 tỷ VNĐ (Nguồn vốn đầu tư phát triển 2026)",
+      "publish_date": "2026-05-06",
+      "deadline": "2026-07-10 14:00",
+      "status": "open",
+      "description_vi": "Thiết kế, chế tạo, vận chuyển và lắp đặt hoàn chỉnh 02 phễu xả di động bánh lốp tích hợp bộ lọc bụi/phun sương khô và cửa xả tự động phục vụ tàu nông sản Panamax cập Cầu số 1.",
+      "description_en": "Design, fabricate, deliver and commission two mobile tire-mounted discharge hoppers equipped with dry-fog dust suppression and automated discharge gates for Panamax grain calls at Berth 1.",
+      "requirements_vi": "- Công suất thiết kế mỗi phễu đạt tối thiểu 500 tấn/giờ, tương thích gầu ngoạm 16–20 tấn.\n- Có hồ sơ thực hiện ít nhất 02 hợp đồng tương tự cung cấp phễu cảng biển trong 05 năm gần nhất.\n- Thời gian giao hàng và chạy thử không quá 150 ngày kể từ ngày ký hợp đồng.",
+      "requirements_en": "- Rated capacity >=500 MT/hr per hopper, compatible with 16–20T hydraulic clamshell grabs.\n- At least 2 comparable seaport hopper contracts completed within the last 5 years.\n- Delivery and commissioning within 150 calendar days from contract award.",
+      "contact_person": "Ông Trần Minh Đức – Phòng Kinh tế Kế hoạch",
+      "contact_email": "commercial@ptscphumy.com.vn",
+      "document_url": "/docs/PTSC-Phu-My-Tender-Package-2026.pdf"
+    },
+    {
+      "code": "TBMT-PM-2026-03",
+      "title_vi": "Nâng cấp hạ tầng lưu trữ dự phòng Data Center Tier-3 và mở rộng Smart-TOS (2026–2027)",
+      "title_en": "Tier-3 Data Center Redundancy Upgrade & Smart-TOS Expansion (2026–2027)",
+      "category_vi": "CNTT & Chuyển đổi số",
+      "category_en": "IT & Digital Transformation",
+      "method_vi": "Chào hàng cạnh tranh rộng rãi",
+      "method_en": "Competitive Quotation",
+      "budget_info": "5,4 tỷ VNĐ (Nguồn vốn SXKD 2026–2027)",
+      "publish_date": "2026-05-10",
+      "deadline": "2026-07-30 16:00",
+      "status": "open",
+      "description_vi": "Bổ sung cụm máy chủ dự phòng nóng, tường lửa thế hệ mới chuẩn an toàn thông tin cấp độ 3 và tích hợp nhận dạng biển số tự động (ANPR) tại 02 làn trạm cân điện tử 120T kết nối trực tiếp E-Port.",
+      "description_en": "Deploy hot-standby server cluster, Level-3 next-gen security firewall and Automated Number Plate Recognition (ANPR) across both 120 MT weighbridge lanes synced to E-Port.",
+      "requirements_vi": "- Nhà thầu có chứng nhận đối tác chính hãng hạ tầng máy chủ, lưu trữ và bảo mật.\n- Đã triển khai hệ thống ANPR hoặc tích hợp trạm cân cảng biển/ICD.\n- Cam kết hỗ trợ kỹ thuật SLA 24/7 trong 36 tháng sau nghiệm thu.",
+      "requirements_en": "- Authorized partner status for enterprise server, storage and security hardware.\n- Proven ANPR or weighbridge integration references in seaports or ICDs.\n- 36-month 24/7 SLA support commitment post-commissioning.",
+      "contact_person": "Bà Lê Thị Thảo – Tổ CNTT & Phòng Kinh tế Kế hoạch",
+      "contact_email": "commercial@ptscphumy.com.vn",
+      "document_url": "/docs/PTSC-Phu-My-Tender-Package-2026.pdf"
+    },
+    {
+      "code": "TBMT-PM-2026-04",
+      "title_vi": "Gia cố nền bãi khu B3 (12.000 m²) và thay thế đèn LED cao áp toàn khu cảng",
+      "title_en": "Yard Block B3 Pavement Reinforcement (12,000 m²) & Terminal-Wide LED Retrofit",
+      "category_vi": "Hạ tầng xây dựng cảng",
+      "category_en": "Port Civil Works & Utilities",
+      "method_vi": "Đấu thầu rộng rãi trong nước",
+      "method_en": "Open Domestic Competitive Bidding",
+      "budget_info": "22,6 tỷ VNĐ (Kế hoạch đầu tư 2026–2027)",
+      "publish_date": "2026-05-12",
+      "deadline": "2027-01-15 14:00",
+      "status": "open",
+      "description_vi": "Thi công gia cố lớp bê tông xi măng chịu tải cao cho khu bãi B3 phục vụ thép cuộn và thiết bị dự án siêu trọng; nâng cấp đồng bộ hệ thống trụ đèn cao áp LED tiết kiệm điện theo lộ trình Cảng xanh.",
+      "description_en": "Heavy-duty concrete reinforcement of Yard Block B3 for steel coils and oversized project cargo, paired with terminal-wide high-mast LED lighting upgrades under our Green Port plan.",
+      "requirements_vi": "- Có chứng chỉ năng lực hoạt động xây dựng công trình giao thông/hàng hải từ Hạng II trở lên.\n- Đảm bảo phương án thi công cuốn chiếu không gián đoạn hoạt động khai thác cảng 24/7.\n- Tuân thủ đầy đủ quy định an toàn công trường ISO 45001 và an ninh ISPS.",
+      "requirements_en": "- Class II or higher civil/maritime construction eligibility certification.\n- Phased execution schedule maintaining uninterrupted 24/7 terminal operations.\n- Full compliance with ISO 45001 worksite safety and ISPS access rules.",
+      "contact_person": "Ông Trần Minh Đức – Phòng Kinh tế Kế hoạch",
+      "contact_email": "commercial@ptscphumy.com.vn",
+      "document_url": "/docs/PTSC-Phu-My-Tender-Package-2026.pdf"
+    },
+    {
+      "code": "TBMT-PM-2025-11",
+      "title_vi": "Cung cấp 04 gầu ngoạm thủy lực điều khiển từ xa sức chứa 16–20 tấn cho tàu Panamax",
+      "title_en": "Supply of 4× Remote-Controlled Hydraulic Clamshell Grabs (16–20 MT)",
+      "category_vi": "Thiết bị xếp dỡ",
+      "category_en": "Cargo Handling Gear",
+      "method_vi": "Đấu thầu rộng rãi quốc tế rút gọn",
+      "method_en": "Competitive Bidding",
+      "budget_info": "9,85 tỷ VNĐ (Đã trao thầu)",
+      "publish_date": "2025-09-10",
+      "deadline": "2025-10-28 14:00",
+      "status": "awarded",
+      "description_vi": "Trang bị 04 gầu ngoạm thủy lực thế hệ mới tương thích 04 cẩu bờ Liebherr nhằm nâng tốc độ giải phóng tàu nông sản Panamax lên 20.000 tấn/ngày. Đã hoàn tất nghiệm thu và đưa vào vận hành từ Quý I/2026.",
+      "description_en": "Procured four remote-controlled hydraulic grabs matched to our Liebherr shore cranes to lift Panamax grain discharge rates to 20,000 MT/day. Delivered and commissioned in Q1 2026.",
+      "requirements_vi": "Kết quả lựa chọn nhà thầu: Liên danh Công ty Cổ phần Thiết bị Cảng Biển Đông & Nhà sản xuất đạt điểm kỹ thuật cao nhất, giá trúng thầu 9,62 tỷ VNĐ (đã gồm VAT).",
+      "requirements_en": "Award Result: Awarded to East Sea Port Equipment Consortium at VND 9.62 billion (VAT incl.), achieving top technical compliance.",
+      "contact_person": "Phòng Kinh tế Kế hoạch PTSC Phú Mỹ",
+      "contact_email": "commercial@ptscphumy.com.vn"
+    },
+    {
+      "code": "TBMT-PM-2025-09",
+      "title_vi": "Dịch vụ kiểm định kỹ thuật an toàn định kỳ cẩu bờ, xe nâng và trạm cân điện tử 2025–2026",
+      "title_en": "Statutory Safety Inspection & Calibration of Cranes, Forklifts & Weighbridges (2025–2026)",
+      "category_vi": "Dịch vụ kỹ thuật & HSE",
+      "category_en": "Technical & HSE Services",
+      "method_vi": "Chào hàng cạnh tranh",
+      "method_en": "Competitive Quotation",
+      "budget_info": "1,45 tỷ VNĐ (Đã đóng thầu)",
+      "publish_date": "2025-07-15",
+      "deadline": "2025-08-20 15:00",
+      "status": "closed",
+      "description_vi": "Thực hiện kiểm định an toàn kỹ thuật đối với 04 cẩu bờ Liebherr, đội cẩu bánh xích, cẩu bánh lốp, xe nâng 3,5–30T và hiệu chuẩn đo lường 02 trạm cân điện tử 120 tấn.",
+      "description_en": "Annual statutory safety inspection for 4 Liebherr cranes, crawler/mobile cranes, 3.5–30T forklifts and legal metrology calibration of both 120 MT weighbridges.",
+      "requirements_vi": "Gói thầu đã đóng và hoàn tất ký hợp đồng với Trung tâm Kiểm định Kỹ thuật An toàn Khu vực II.",
+      "requirements_en": "Package closed and contracted with Regional Technical Safety Inspection Center II.",
+      "contact_person": "Ban QHSE & Phòng Kinh tế Kế hoạch",
+      "contact_email": "commercial@ptscphumy.com.vn"
+    }
+  ],
+  "vessels": [
+    {
+      "vessel_name": "MV DORIC KATANA",
+      "imo_number": "9731246",
+      "call_sign": "V7A2184",
+      "flag": "Marshall Islands",
+      "loa": 229,
+      "dwt": 81840,
+      "berth": "Berth 1",
+      "cargo_vi": "Ngô hạt nhập khẩu hàng rời (Yellow Corn Bulk)",
+      "cargo_en": "Imported Yellow Corn in Bulk",
+      "operation_type": "discharge",
+      "tonnage_plan": 71500,
+      "tonnage_done": 54200,
+      "progress_pct": 76,
+      "eta": "2026-05-11 05:30",
+      "etb": "2026-05-11 08:00",
+      "etd": "2026-05-15 14:00",
+      "status": "working",
+      "agent": "VOSA Vung Tau Agency",
+      "shift_note_vi": "Đang chạy 04 máng cẩu Liebherr + băng tải 1.000T/giờ vào Kho B1 & xe bộ. Thời tiết khô ráo.",
+      "shift_note_en": "4 Liebherr gangs + 1,000 MT/hr conveyor active into Warehouse B1 & direct trucks. Dry weather."
+    },
+    {
+      "vessel_name": "MV PHU MY STAR",
+      "imo_number": "9548120",
+      "call_sign": "3WPK9",
+      "flag": "Vietnam",
+      "loa": 89.5,
+      "dwt": 3850,
+      "berth": "Berth 2",
+      "cargo_vi": "Đạm Phú Mỹ đóng bao 50 kg & bao Jumbo (PVFCCo)",
+      "cargo_en": "Phu My Urea 50 kg & Jumbo Bags (PVFCCo)",
+      "operation_type": "loading",
+      "tonnage_plan": 3600,
+      "tonnage_done": 2520,
+      "progress_pct": 70,
+      "eta": "2026-05-13 06:00",
+      "etb": "2026-05-13 07:30",
+      "etd": "2026-05-14 21:00",
+      "status": "working",
+      "agent": "PVFCCo Logistics Desk",
+      "shift_note_vi": "Xếp hàng hầm 1 & 2 bằng cẩu bánh lốp 80T và băng tải đóng bao. Dự kiến hoàn tất Ca 2.",
+      "shift_note_en": "Loading Holds 1 & 2 via 80T mobile crane and bag conveyor. Completion projected in Shift 2."
+    },
+    {
+      "vessel_name": "SG BARGE THI VAI 09",
+      "imo_number": "VN-72491",
+      "call_sign": "XV9412",
+      "flag": "Vietnam",
+      "loa": 68,
+      "dwt": 2200,
+      "berth": "Berth 3",
+      "cargo_vi": "Ngô rời chuyển tải tuyến Đồng bằng sông Cửu Long",
+      "cargo_en": "Bulk Corn Transshipment to Mekong Delta",
+      "operation_type": "loading",
+      "tonnage_plan": 1950,
+      "tonnage_done": 1170,
+      "progress_pct": 60,
+      "eta": "2026-05-14 04:00",
+      "etb": "2026-05-14 05:15",
+      "etd": "2026-05-14 19:00",
+      "status": "working",
+      "agent": "VinaLogistics Inland Waterways",
+      "shift_note_vi": "Nhận hàng trung chuyển từ tàu MV DORIC KATANA qua băng tải nhánh Cầu số 3.",
+      "shift_note_en": "Receiving transshipment corn from MV DORIC KATANA via Berth 3 branch conveyor."
+    },
+    {
+      "vessel_name": "MV HAI ANH 28",
+      "imo_number": "9612405",
+      "call_sign": "3WLA4",
+      "flag": "Vietnam",
+      "loa": 79.2,
+      "dwt": 2480,
+      "berth": "Berth 4",
+      "cargo_vi": "Ống thép dầu khí & hàng tổng hợp tuyến Hải Phòng",
+      "cargo_en": "Oilfield Steel Pipes & General Cargo to Hai Phong",
+      "operation_type": "loading",
+      "tonnage_plan": 2100,
+      "tonnage_done": 0,
+      "progress_pct": 0,
+      "eta": "2026-05-14 11:00",
+      "etb": "2026-05-14 12:30",
+      "etd": "2026-05-15 16:00",
+      "status": "berthing",
+      "agent": "PTSC Marine Agency",
+      "shift_note_vi": "Đội Điều độ tàu đang phối hợp buộc dây tại Cầu số 4; hàng đã tập kết đủ tại bãi B3.",
+      "shift_note_en": "Vessel Dispatch coordinating mooring at Berth 4; all pipes staged ready at Yard B3."
+    },
+    {
+      "vessel_name": "MV JUMBO KINETIC",
+      "imo_number": "9634165",
+      "call_sign": "PCUZ",
+      "flag": "Netherlands",
+      "loa": 152.6,
+      "dwt": 14000,
+      "berth": "Berth 1",
+      "cargo_vi": "Module công nghệ lọc dầu & kết cấu ngoài khơi siêu trọng",
+      "cargo_en": "Heavy-Lift Refinery & Offshore Process Modules",
+      "operation_type": "loading",
+      "tonnage_plan": 2150,
+      "tonnage_done": 0,
+      "progress_pct": 0,
+      "eta": "2026-05-16 06:00",
+      "etb": "2026-05-16 09:00",
+      "etd": "2026-05-20 18:00",
+      "status": "expected",
+      "agent": "VOSA Vung Tau Agency",
+      "shift_note_vi": "Đã duyệt Lifting Plan cùng MWS; dự kiến cập Cầu số 1 ngay sau khi MV DORIC KATANA rời cầu.",
+      "shift_note_en": "Lifting Plan approved with MWS; slated for Berth 1 right after MV DORIC KATANA sails."
+    },
+    {
+      "vessel_name": "MV NORDIC HARMONY",
+      "imo_number": "9814502",
+      "call_sign": "3FQM8",
+      "flag": "Panama",
+      "loa": 199.9,
+      "dwt": 63400,
+      "berth": "Berth 1",
+      "cargo_vi": "Thép cuộn cán nóng HRC (CSVC & Tôn Hoa Sen)",
+      "cargo_en": "Hot-Rolled Steel Coils – HRC (CSVC & Hoa Sen)",
+      "operation_type": "discharge",
+      "tonnage_plan": 28500,
+      "tonnage_done": 0,
+      "progress_pct": 0,
+      "eta": "2026-05-21 04:00",
+      "etb": "2026-05-21 07:00",
+      "etd": "2026-05-24 20:00",
+      "status": "expected",
+      "agent": "Ben Line Agencies Vietnam",
+      "shift_note_vi": "Bố trí sẵn bãi thép B2 (>25.000 m²), 02 cẩu bờ Liebherr 40T lắp C-hook và 04 xe nâng 30T.",
+      "shift_note_en": "Steel Yard B2 cleared; 2× 40T Liebherr cranes with C-hooks and 4× 30T forklifts assigned."
+    },
+    {
+      "vessel_name": "MV BIEN DONG 16",
+      "imo_number": "9589033",
+      "call_sign": "3WBD6",
+      "flag": "Vietnam",
+      "loa": 92.4,
+      "dwt": 3900,
+      "berth": "Berth 2",
+      "cargo_vi": "Phân bón Đạm Phú Mỹ & NPK tuyến miền Trung",
+      "cargo_en": "Phu My Urea & NPK Coastal Distribution",
+      "operation_type": "loading",
+      "tonnage_plan": 3500,
+      "tonnage_done": 0,
+      "progress_pct": 0,
+      "eta": "2026-05-15 07:00",
+      "etb": "2026-05-15 09:00",
+      "etd": "2026-05-16 22:00",
+      "status": "expected",
+      "agent": "PVFCCo Logistics Desk",
+      "shift_note_vi": "Hàng đã kiểm đếm và xếp pallet sẵn tại Kho B2 chờ tàu cập Cầu số 2.",
+      "shift_note_en": "Bagged cargo tallied and palletized inside Warehouse B2 awaiting Berth 2 arrival."
+    },
+    {
+      "vessel_name": "MV REGINE",
+      "imo_number": "9449817",
+      "call_sign": "V2EX4",
+      "flag": "Antigua & Barbuda",
+      "loa": 161.3,
+      "dwt": 17500,
+      "berth": "Berth 1",
+      "cargo_vi": "32 đốt tháp điện gió xuất khẩu CS Wind (~150T/đốt)",
+      "cargo_en": "32 CS Wind Export Turbine Tower Sections (~150 MT ea.)",
+      "operation_type": "loading",
+      "tonnage_plan": 4800,
+      "tonnage_done": 4800,
+      "progress_pct": 100,
+      "eta": "2026-05-04 06:00",
+      "etb": "2026-05-04 08:30",
+      "etd": "2026-05-08 16:45",
+      "status": "departed",
+      "agent": "GAC Vietnam Maritime",
+      "shift_note_vi": "Đã hoàn tất xếp 32/32 đốt tháp, nghiệm thu chằng buộc MWS và rời cầu an toàn ngày 08/05.",
+      "shift_note_en": "Completed 32/32 tower sections with MWS lashing sign-off; departed safely May 8."
+    }
+  ]
+}

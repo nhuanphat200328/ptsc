@@ -1,0 +1,1556 @@
+{
+  "nodes": [
+    {
+      "id": "src_catalog",
+      "label": "catalog.mjs",
+      "file_type": "code",
+      "source_file": "src/catalog.mjs",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_catalog_read",
+      "label": "read()",
+      "file_type": "code",
+      "source_file": "src/catalog.mjs",
+      "source_location": "L3",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_catalog_dictionaries",
+      "label": "dictionaries",
+      "file_type": "code",
+      "source_file": "src/catalog.mjs",
+      "source_location": "L4",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_catalog_records",
+      "label": "records",
+      "file_type": "code",
+      "source_file": "src/catalog.mjs",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_catalog_sections",
+      "label": "sections",
+      "file_type": "code",
+      "source_file": "src/catalog.mjs",
+      "source_location": "L8",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_catalog_localized",
+      "label": "localized()",
+      "file_type": "code",
+      "source_file": "src/catalog.mjs",
+      "source_location": "L24",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_catalog_pages",
+      "label": "pages()",
+      "file_type": "code",
+      "source_file": "src/catalog.mjs",
+      "source_location": "L33",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_render",
+      "label": "render.mjs",
+      "file_type": "code",
+      "source_file": "src/render.mjs",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_render_escape",
+      "label": "escape()",
+      "file_type": "code",
+      "source_file": "src/render.mjs",
+      "source_location": "L3",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_render_image",
+      "label": "image()",
+      "file_type": "code",
+      "source_file": "src/render.mjs",
+      "source_location": "L7",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_render_link",
+      "label": "link()",
+      "file_type": "code",
+      "source_file": "src/render.mjs",
+      "source_location": "L10",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_render_headings",
+      "label": "headings",
+      "file_type": "code",
+      "source_file": "src/render.mjs",
+      "source_location": "L15",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_render_values",
+      "label": "values()",
+      "file_type": "code",
+      "source_file": "src/render.mjs",
+      "source_location": "L20",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_render_grid",
+      "label": "grid()",
+      "file_type": "code",
+      "source_file": "src/render.mjs",
+      "source_location": "L39",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_render_homepage",
+      "label": "homepage()",
+      "file_type": "code",
+      "source_file": "src/render.mjs",
+      "source_location": "L44",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_render_contentpage",
+      "label": "contentPage()",
+      "file_type": "code",
+      "source_file": "src/render.mjs",
+      "source_location": "L67",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_render_navigation",
+      "label": "navigation()",
+      "file_type": "code",
+      "source_file": "src/render.mjs",
+      "source_location": "L81",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_render_render",
+      "label": "render()",
+      "file_type": "code",
+      "source_file": "src/render.mjs",
+      "source_location": "L89",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_audit_source",
+      "label": "audit-source.mjs",
+      "file_type": "code",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_audit_source_source",
+      "label": "source",
+      "file_type": "code",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_audit_source_docs",
+      "label": "docs",
+      "file_type": "code",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L6",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_audit_source_relativefiles",
+      "label": "relativeFiles()",
+      "file_type": "code",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L7",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_audit_source_src",
+      "label": "src",
+      "file_type": "code",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L12",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_audit_source_publicroot",
+      "label": "publicRoot",
+      "file_type": "code",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L13",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_audit_source_publicfiles",
+      "label": "publicFiles",
+      "file_type": "code",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L14",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_audit_source_routes",
+      "label": "routes",
+      "file_type": "code",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L15",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_audit_source_routeof",
+      "label": "routeOf()",
+      "file_type": "code",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L16",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_audit_source_graph",
+      "label": "graph()",
+      "file_type": "code",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L17",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_audit_source_save",
+      "label": "save()",
+      "file_type": "code",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L19",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_build",
+      "label": "build.mjs",
+      "file_type": "code",
+      "source_file": "scripts/build.mjs",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_build_dist",
+      "label": "dist",
+      "file_type": "code",
+      "source_file": "scripts/build.mjs",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_import_content",
+      "label": "import-content.mjs",
+      "file_type": "code",
+      "source_file": "scripts/import-content.mjs",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_import_content_publicrecords",
+      "label": "publicRecords",
+      "file_type": "code",
+      "source_file": "scripts/import-content.mjs",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_serve",
+      "label": "serve.mjs",
+      "file_type": "code",
+      "source_file": "scripts/serve.mjs",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_serve_root",
+      "label": "root",
+      "file_type": "code",
+      "source_file": "scripts/serve.mjs",
+      "source_location": "L6",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_serve_types",
+      "label": "types",
+      "file_type": "code",
+      "source_file": "scripts/serve.mjs",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_serve_server",
+      "label": "server",
+      "file_type": "code",
+      "source_file": "scripts/serve.mjs",
+      "source_location": "L10",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_serve_port",
+      "label": "port",
+      "file_type": "code",
+      "source_file": "scripts/serve.mjs",
+      "source_location": "L25",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_source_graphs",
+      "label": "source-graphs.py",
+      "file_type": "code",
+      "source_file": "scripts/source-graphs.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_verify",
+      "label": "verify.mjs",
+      "file_type": "code",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_verify_root",
+      "label": "root",
+      "file_type": "code",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_verify_original",
+      "label": "original",
+      "file_type": "code",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L6",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_verify_paths",
+      "label": "paths",
+      "file_type": "code",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_verify_pages",
+      "label": "pages",
+      "file_type": "code",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L8",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_verify_broken",
+      "label": "broken",
+      "file_type": "code",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L9",
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_verify_hash",
+      "label": "hash()",
+      "file_type": "code",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L21",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "scripts_verify_assets",
+      "label": "assets",
+      "file_type": "code",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L22",
+      "_origin": "ast"
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_catalog",
+      "target": "ref_node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/catalog.mjs",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_catalog",
+      "target": "src_catalog_read",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/catalog.mjs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_catalog",
+      "target": "src_catalog_dictionaries",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/catalog.mjs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_catalog",
+      "target": "src_catalog_records",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/catalog.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_catalog",
+      "target": "src_catalog_sections",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/catalog.mjs",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_catalog",
+      "target": "src_catalog_localized",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/catalog.mjs",
+      "source_location": "L24",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_catalog",
+      "target": "src_catalog_pages",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/catalog.mjs",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_catalog_localized",
+      "target": "src_catalog_localized",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/catalog.mjs",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_catalog_pages",
+      "target": "src_catalog_localized",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/catalog.mjs",
+      "source_location": "L39",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render",
+      "target": "src_catalog",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render",
+      "target": "src_catalog_dictionaries",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render",
+      "target": "src_catalog_localized",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render",
+      "target": "src_catalog_records",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render",
+      "target": "src_catalog_sections",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render",
+      "target": "src_render_escape",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render",
+      "target": "src_render_image",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render",
+      "target": "src_render_link",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render",
+      "target": "src_render_headings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render",
+      "target": "src_render_values",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render",
+      "target": "src_render_grid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L39",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render",
+      "target": "src_render_homepage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render",
+      "target": "src_render_contentpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L67",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render",
+      "target": "src_render_navigation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L81",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render",
+      "target": "src_render_render",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L89",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_image",
+      "target": "src_render_escape",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_link",
+      "target": "src_render_escape",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_values",
+      "target": "src_render_values",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_values",
+      "target": "src_render_escape",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_values",
+      "target": "src_render_image",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L32",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_values",
+      "target": "src_render_link",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_grid",
+      "target": "src_render_image",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L40",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_grid",
+      "target": "src_render_link",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_grid",
+      "target": "src_render_escape",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L42",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_homepage",
+      "target": "src_render_image",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L47",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_homepage",
+      "target": "src_render_escape",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L48",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_homepage",
+      "target": "src_render_link",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L49",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_homepage",
+      "target": "src_render_grid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L58",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_contentpage",
+      "target": "src_render_image",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L72",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_contentpage",
+      "target": "src_render_escape",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L73",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_contentpage",
+      "target": "src_render_link",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L74",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_contentpage",
+      "target": "src_render_grid",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L75",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_contentpage",
+      "target": "src_render_values",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L77",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_navigation",
+      "target": "src_render_escape",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L83",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_render",
+      "target": "src_render_escape",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L96",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_render",
+      "target": "src_render_link",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L102",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_render",
+      "target": "src_render_navigation",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L105",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_render",
+      "target": "src_render_homepage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L106",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_render",
+      "target": "src_render_contentpage",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L106",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_audit_source",
+      "target": "ref_node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_audit_source",
+      "target": "ref_node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_audit_source",
+      "target": "ref_node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_audit_source",
+      "target": "scripts_audit_source_source",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_audit_source",
+      "target": "scripts_audit_source_docs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_audit_source",
+      "target": "scripts_audit_source_relativefiles",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_audit_source",
+      "target": "scripts_audit_source_src",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_audit_source",
+      "target": "scripts_audit_source_publicroot",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_audit_source",
+      "target": "scripts_audit_source_publicfiles",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_audit_source",
+      "target": "scripts_audit_source_routes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_audit_source",
+      "target": "scripts_audit_source_routeof",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_audit_source",
+      "target": "scripts_audit_source_graph",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_audit_source",
+      "target": "scripts_audit_source_save",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/audit-source.mjs",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_build",
+      "target": "ref_node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/build.mjs",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_build",
+      "target": "ref_node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/build.mjs",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_build",
+      "target": "ref_node_url",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/build.mjs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_build",
+      "target": "src_catalog",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/build.mjs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_build",
+      "target": "src_catalog_pages",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/build.mjs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_build",
+      "target": "src_render",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/build.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_build",
+      "target": "src_render_escape",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/build.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_build",
+      "target": "src_render_render",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/build.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_build",
+      "target": "scripts_build_dist",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/build.mjs",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_import_content",
+      "target": "ref_node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/import-content.mjs",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_import_content",
+      "target": "ext_pullcode_src_data_i18n_vi_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/import-content.mjs",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_import_content",
+      "target": "d_philao_code_project_ptsc_pullcode_src_data_i18n_vi_vi",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/import-content.mjs",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_import_content",
+      "target": "ext_pullcode_src_data_i18n_en_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/import-content.mjs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_import_content",
+      "target": "d_philao_code_project_ptsc_pullcode_src_data_i18n_en_en",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/import-content.mjs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_import_content",
+      "target": "ext_pullcode_src_data_domain_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/import-content.mjs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_import_content",
+      "target": "ext_pullcode_src_data_seed_records_ts",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/import-content.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_import_content",
+      "target": "d_philao_code_project_ptsc_pullcode_src_data_seed_records_seed_articles",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/import-content.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_import_content",
+      "target": "d_philao_code_project_ptsc_pullcode_src_data_seed_records_seed_jobs",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/import-content.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_import_content",
+      "target": "d_philao_code_project_ptsc_pullcode_src_data_seed_records_seed_projects",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/import-content.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_import_content",
+      "target": "d_philao_code_project_ptsc_pullcode_src_data_seed_records_seed_tenders",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/import-content.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_import_content",
+      "target": "d_philao_code_project_ptsc_pullcode_src_data_seed_records_seed_vessels",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/import-content.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_import_content",
+      "target": "scripts_import_content_publicrecords",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/import-content.mjs",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_serve",
+      "target": "ref_node_http",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/serve.mjs",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_serve",
+      "target": "ref_node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/serve.mjs",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_serve",
+      "target": "ref_node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/serve.mjs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_serve",
+      "target": "ref_node_url",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/serve.mjs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_serve",
+      "target": "scripts_serve_root",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/serve.mjs",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_serve",
+      "target": "scripts_serve_types",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/serve.mjs",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_serve",
+      "target": "scripts_serve_server",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/serve.mjs",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_serve",
+      "target": "scripts_serve_port",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/serve.mjs",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_source_graphs",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/source-graphs.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_source_graphs",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/source-graphs.py",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_source_graphs",
+      "target": "graphify_extract",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/source-graphs.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_verify",
+      "target": "ref_node_fs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_verify",
+      "target": "ref_node_crypto",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_verify",
+      "target": "ref_node_path",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_verify",
+      "target": "scripts_verify_root",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_verify",
+      "target": "scripts_verify_original",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_verify",
+      "target": "scripts_verify_paths",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_verify",
+      "target": "scripts_verify_pages",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_verify",
+      "target": "scripts_verify_broken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_verify",
+      "target": "scripts_verify_hash",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "scripts_verify",
+      "target": "scripts_verify_assets",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/verify.mjs",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_render_homepage",
+      "target": "src_catalog_localized",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/render.mjs",
+      "source_location": "L46",
+      "weight": 1.0,
+      "also_seen": [
+        {
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "source_file": "src/render.mjs",
+          "source_location": "L46"
+        },
+        {
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "source_file": "src/render.mjs",
+          "source_location": "L56"
+        },
+        {
+          "confidence": "EXTRACTED",
+          "confidence_score": 1.0,
+          "source_file": "src/render.mjs",
+          "source_location": "L62"
+        }
+      ],
+      "_origin": "ast"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "failed_sources": [],
+  "skipped_sources": [
+    "D:\\Philao\\code project\\ptsc\\srccodeindustry\\src\\content\\en.json",
+    "D:\\Philao\\code project\\ptsc\\srccodeindustry\\src\\content\\records.json",
+    "D:\\Philao\\code project\\ptsc\\srccodeindustry\\src\\content\\vi.json"
+  ],
+  "extracted_sources": [
+    "D:\\Philao\\code project\\ptsc\\srccodeindustry\\src\\catalog.mjs",
+    "D:\\Philao\\code project\\ptsc\\srccodeindustry\\src\\content\\en.json",
+    "D:\\Philao\\code project\\ptsc\\srccodeindustry\\src\\content\\records.json",
+    "D:\\Philao\\code project\\ptsc\\srccodeindustry\\src\\content\\vi.json",
+    "D:\\Philao\\code project\\ptsc\\srccodeindustry\\src\\render.mjs",
+    "D:\\Philao\\code project\\ptsc\\srccodeindustry\\scripts\\audit-source.mjs",
+    "D:\\Philao\\code project\\ptsc\\srccodeindustry\\scripts\\build.mjs",
+    "D:\\Philao\\code project\\ptsc\\srccodeindustry\\scripts\\import-content.mjs",
+    "D:\\Philao\\code project\\ptsc\\srccodeindustry\\scripts\\serve.mjs",
+    "D:\\Philao\\code project\\ptsc\\srccodeindustry\\scripts\\source-graphs.py",
+    "D:\\Philao\\code project\\ptsc\\srccodeindustry\\scripts\\verify.mjs"
+  ]
+}

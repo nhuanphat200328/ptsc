@@ -1,0 +1,990 @@
+{
+  "meta": {
+    "siteName": "PTSC Phú Mỹ",
+    "siteTagline": "Cảng nước sâu tổng hợp & Dịch vụ Dầu khí – Cụm cảng Cái Mép – Thị Vải",
+    "defaultTitle": "PTSC Phú Mỹ | Công ty Cổ phần Cảng Dịch vụ Dầu khí Tổng hợp Phú Mỹ",
+    "defaultDescription": "Bến cảng nước sâu tiếp nhận tàu trên 80.000 DWT tại cụm cảng Cái Mép – Thị Vải. Chuyên khai thác cầu bến, nông sản, Đạm Phú Mỹ, sắt thép, hàng siêu trường siêu trọng và bãi chế tạo ngoài khơi."
+  },
+  "company": {
+    "fullName": "Công ty Cổ phần Cảng Dịch vụ Dầu khí Tổng hợp Phú Mỹ",
+    "shortName": "PTSC Phú Mỹ",
+    "parentLabel": "Đơn vị thành viên Tổng Công ty Cổ phần Dịch vụ Kỹ thuật Dầu khí Việt Nam (PTSC) – Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam (Petrovietnam)",
+    "address": "Đường số 3, KCN Phú Mỹ I, Phường Phú Mỹ, TP. Hồ Chí Minh (Cụm cảng Cái Mép – Thị Vải)",
+    "taxCodeLabel": "Mã số doanh nghiệp: 3501811766",
+    "hotlineLabel": "Trực ban khai thác 24/7: 0254.3921.658 / 0915 111 177",
+    "emailLabel": "info@ptscphumy.com.vn",
+    "operatingHoursLabel": "Khai thác cầu bến 24/7 (3 ca) | Hành chính 08:00 – 17:00"
+  },
+  "nav": {
+    "items": [
+      {
+        "key": "about",
+        "label": "Giới thiệu",
+        "href": "/gioi-thieu",
+        "children": [
+          {
+            "label": "Tổng quan & Lịch sử hình thành",
+            "href": "/gioi-thieu",
+            "description": "Hồ sơ pháp lý, chặng đường từ 2008 và sở hữu 36% Cảng Thị Vải"
+          },
+          {
+            "label": "Cơ cấu tổ chức",
+            "href": "/gioi-thieu#co-cau-to-chuc",
+            "description": "Hội đồng Quản trị, Ban Giám đốc, 4 phòng chuyên môn và 6 đội/xưởng"
+          },
+          {
+            "label": "An toàn – Chất lượng – Môi trường (QHSE)",
+            "href": "/gioi-thieu#qhse",
+            "description": "Chứng chỉ BSI ISO 9001, 14001, 45001 và an ninh cảng ISPS"
+          },
+          {
+            "label": "Năng lực hạ tầng & Thiết bị",
+            "href": "/nang-luc",
+            "description": "Thông số 4 cầu cảng, 19.000 m² kho kín, >126.000 m² bãi và cẩu Liebherr"
+          }
+        ]
+      },
+      {
+        "key": "capacity",
+        "label": "Năng lực",
+        "href": "/nang-luc"
+      },
+      {
+        "key": "services",
+        "label": "Dịch vụ",
+        "href": "/dich-vu",
+        "children": [
+          {
+            "label": "Khai thác cảng & cầu bến nước sâu",
+            "href": "/dich-vu/khai-thac-cang-va-cau-ben",
+            "description": "Đón tàu >80.000 DWT tại Cầu số 1 (-14,5 m) và 3 cầu sà lan"
+          },
+          {
+            "label": "Bốc xếp hàng rời, nông sản & phân bón",
+            "href": "/dich-vu/boc-xep-hang-roi-va-nong-san",
+            "description": "Băng tải 1.000 tấn/giờ, giải phóng nông sản 10.000–20.000 tấn/ngày"
+          },
+          {
+            "label": "Hàng siêu trường, siêu trọng & dự án",
+            "href": "/dich-vu/hang-sieu-truong-sieu-trong-va-du-an",
+            "description": "Module lọc dầu, tháp điện gió 150T, cẩu bánh xích 250T & SPMT"
+          },
+          {
+            "label": "Kho bãi, ngoại quan & logistics tích hợp",
+            "href": "/dich-vu/kho-bai-va-logistics-tich-hop",
+            "description": "19.000 m² kho kín, >126.000 m² bãi thép và vận tải đa phương thức"
+          },
+          {
+            "label": "Bãi chế tạo cơ khí & văn phòng cho thuê",
+            "href": "/dich-vu/co-khi-che-tao-va-van-phong-cho-thue",
+            "description": "15.000 m² bãi gia cố 30–80 tấn/m² và tòa nhà văn phòng >3.030 m²"
+          },
+          {
+            "label": "Biểu cước dịch vụ cảng",
+            "href": "/bieu-cuoc",
+            "description": "Đơn giá cầu bến, xếp dỡ, lưu kho bãi và cân điện tử tham chiếu"
+          }
+        ]
+      },
+      {
+        "key": "projects",
+        "label": "Dự án tiêu biểu",
+        "href": "/du-an"
+      },
+      {
+        "key": "news",
+        "label": "Tin tức & Cổ đông",
+        "href": "/tin-tuc",
+        "children": [
+          {
+            "label": "Tin tức & Hoạt động cảng",
+            "href": "/tin-tuc",
+            "description": "Cập nhật tàu cập cầu, sản lượng khai thác và tin tức PTSC"
+          },
+          {
+            "label": "Quan hệ cổ đông",
+            "href": "/quan-he-co-dong",
+            "description": "Nghị quyết ĐHĐCĐ, báo cáo tài chính kiểm toán và thông báo cổ tức"
+          },
+          {
+            "label": "Đấu thầu & Mua sắm",
+            "href": "/dau-thau",
+            "description": "Thông báo mời thầu thiết bị, hạ tầng và kết quả lựa chọn nhà thầu"
+          },
+          {
+            "label": "Tuyển dụng",
+            "href": "/tuyen-dung",
+            "description": "Vị trí kỹ sư điều độ, vận hành cẩu Liebherr, HSE và logistics"
+          }
+        ]
+      },
+      {
+        "key": "contact",
+        "label": "Liên hệ",
+        "href": "/lien-he"
+      }
+    ],
+    "eportCta": "Cổng E-Port",
+    "adminLink": "Quản trị CMS",
+    "searchPlaceholder": "Tìm tàu, dịch vụ, dự án, tin tức, gói thầu...",
+    "searchButton": "Tìm kiếm",
+    "languageSwitchLabel": "Chuyển sang tiếng Anh",
+    "menuOpen": "Mở danh mục",
+    "menuClose": "Đóng danh mục",
+    "topBarNotice": "Cảng nước sâu Cái Mép – Thị Vải | Khai thác 24/7 | Hotline: 0254.3921.658"
+  },
+  "common": {
+    "readMore": "Xem thêm",
+    "viewAll": "Xem tất cả",
+    "viewDetails": "Xem chi tiết",
+    "download": "Tải xuống",
+    "downloadPdf": "Tải tài liệu PDF",
+    "submit": "Gửi thông tin",
+    "submitting": "Đang gửi...",
+    "reset": "Nhập lại",
+    "cancel": "Hủy bỏ",
+    "save": "Lưu thay đổi",
+    "saving": "Đang lưu...",
+    "delete": "Xóa",
+    "edit": "Chỉnh sửa",
+    "create": "Thêm mới",
+    "close": "Đóng",
+    "back": "Quay lại",
+    "next": "Tiếp theo",
+    "previous": "Trước đó",
+    "filterAll": "Tất cả",
+    "searchLabel": "Tìm kiếm",
+    "noResults": "Không tìm thấy dữ liệu phù hợp.",
+    "loading": "Đang tải dữ liệu...",
+    "required": "Bắt buộc",
+    "optional": "Không bắt buộc",
+    "contactUs": "Liên hệ phòng Kinh doanh",
+    "requestQuote": "Yêu cầu báo giá",
+    "print": "In chứng từ",
+    "share": "Chia sẻ",
+    "copied": "Đã sao chép đường dẫn",
+    "referenceCode": "Mã hồ sơ",
+    "status": "Trạng thái",
+    "updatedAt": "Cập nhật",
+    "berthLabels": {
+      "Berth 1": "Cầu số 1 (-14,5 m)",
+      "Berth 2": "Cầu số 2 (Sà lan)",
+      "Berth 3": "Cầu số 3 (Sà lan)",
+      "Berth 4": "Cầu số 4 (Tổng hợp)"
+    },
+    "vesselStatuses": {
+      "berthing": "Đang cập cầu",
+      "working": "Đang làm hàng",
+      "expected": "Dự kiến đến",
+      "departed": "Đã rời cầu"
+    },
+    "operationTypes": {
+      "discharge": "Dỡ hàng (Nhập)",
+      "loading": "Xếp hàng (Xuất)",
+      "both": "Xếp & Dỡ"
+    },
+    "projectSectors": {
+      "bulk-agri": "Nông sản & Hàng rời",
+      "steel-general": "Sắt thép & Hàng tổng hợp",
+      "heavylift-project": "Siêu trường siêu trọng",
+      "mechanical-offshore": "Cơ khí & Ngoài khơi"
+    },
+    "articleCategories": {
+      "thong-bao": "Thông báo",
+      "hoat-dong": "Hoạt động cảng",
+      "co-dong": "Quan hệ cổ đông",
+      "tin-ptsc": "Tin PTSC",
+      "chinh-sach": "Chính sách & Pháp lý"
+    },
+    "tenderStatuses": {
+      "open": "Đang mời thầu",
+      "closed": "Đã đóng thầu",
+      "awarded": "Đã công bố kết quả"
+    },
+    "jobStatuses": {
+      "open": "Đang tuyển",
+      "closed": "Đã hết hạn"
+    },
+    "employmentTypes": {
+      "full-time": "Toàn thời gian",
+      "contract": "Hợp đồng dự án"
+    },
+    "eportTypes": {
+      "bl": "Vận đơn (B/L)",
+      "weighbridge": "Phiếu cân điện tử",
+      "tally": "Biên bản kiểm đếm (Tally)"
+    },
+    "eportStatuses": {
+      "cleared": "Đã thông quan",
+      "in_progress": "Đang làm hàng",
+      "completed": "Đã hoàn tất",
+      "pending_customs": "Chờ thông quan"
+    },
+    "submissionTypes": {
+      "gate-pass": "Đăng ký ra/vào cổng",
+      "cargo-request": "Yêu cầu dịch vụ hàng hóa",
+      "vessel-notice": "Thông báo tàu đến (ETA)",
+      "contact": "Liên hệ khách hàng",
+      "bid-inquiry": "Hỏi đáp hồ sơ mời thầu",
+      "application": "Hồ sơ ứng tuyển",
+      "newsletter": "Đăng ký bản tin"
+    },
+    "submissionStatuses": {
+      "pending": "Chờ duyệt",
+      "approved": "Đã duyệt",
+      "rejected": "Từ chối"
+    }
+  },
+  "search": {
+    "modalTitle": "Tra cứu nhanh toàn hệ thống PTSC Phú Mỹ",
+    "placeholder": "Nhập tên tàu, mã B/L, dịch vụ, dự án, gói thầu hoặc tin tức...",
+    "hint": "Nhấn ESC để đóng hoặc chọn kết quả bên dưới",
+    "emptyPrompt": "Gợi ý tìm kiếm: Liebherr, Dos Bocas, Doric Katana, Đạm Phú Mỹ, Cầu số 1, cổ tức",
+    "noMatches": "Không có kết quả khớp với từ khóa vừa nhập.",
+    "quickLinksTitle": "Truy cập nhanh",
+    "groups": {
+      "service": "Dịch vụ cảng",
+      "project": "Dự án & Chuyến tàu tiêu biểu",
+      "article": "Tin tức & Tài liệu cổ đông",
+      "vessel": "Lịch tàu cầu bến",
+      "tender": "Gói thầu mua sắm",
+      "job": "Vị trí tuyển dụng"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Bến cảng Đạm và Dịch vụ Dầu khí Tổng hợp Phú Mỹ • Cụm cảng Cái Mép – Thị Vải",
+      "title": "Cảng nước sâu tiếp nhận tàu trên 80.000 DWT và hàng siêu trọng",
+      "subtitle": "Vận hành 4 cầu bến dài hơn 704 m, 04 cẩu bờ Liebherr, băng tải 1.000 tấn/giờ và 15.000 m² bãi chế tạo gia cố sát mép nước — kết nối trực tiếp tuyến tàu viễn dương, KCN Phú Mỹ và hệ thống sà lan nội địa.",
+      "primaryCta": "Mở Cổng E-Port & Lịch tàu",
+      "secondaryCta": "Khám phá năng lực cảng",
+      "liveBerthLabel": "Điều độ cầu bến trực tiếp (24/7)",
+      "coordsLabel": "Luồng Vũng Tàu – Thị Vải • 10.57447°N, 107.03323°E"
+    },
+    "kpis": [
+      {
+        "value": ">80.000",
+        "unit": "DWT",
+        "label": "Cỡ tàu tiếp nhận Cầu số 1",
+        "detail": "Chiều dài 384,3 m (>400 m khai thác), độ sâu trước bến -14,5 m"
+      },
+      {
+        "value": "704,3",
+        "unit": "m",
+        "label": "Tổng chiều dài 4 cầu bến",
+        "detail": "Làm hàng đồng thời tàu viễn dương Panamax và 3 cầu sà lan nội địa"
+      },
+      {
+        "value": "145.000+",
+        "unit": "m²",
+        "label": "Tổng diện tích kho kín & bãi",
+        "detail": "19.000 m² kho kín, >126.000 m² bãi và 15.000 m² bãi chế tạo 30–80T/m²"
+      },
+      {
+        "value": "20.000",
+        "unit": "tấn/ngày",
+        "label": "Năng suất giải phóng nông sản",
+        "detail": "Băng tải khép kín 1.000 tấn/giờ; xuất Đạm Phú Mỹ 8.000–12.000 tấn/ngày"
+      }
+    ],
+    "liveVessels": {
+      "eyebrow": "Điều độ khai thác cầu bến",
+      "title": "Tình hình tàu làm hàng & dự kiến cập cầu",
+      "subtitle": "Dữ liệu cập nhật từ Phòng Điều độ Khai thác Cảng và hệ thống Smart-TOS cho cả 4 cầu cảng.",
+      "viewFullSchedule": "Xem toàn bộ lịch tàu & tra cứu E-Port",
+      "colVessel": "Tên tàu / IMO",
+      "colBerth": "Cầu bến",
+      "colCargo": "Mặt hàng",
+      "colTonnage": "Sản lượng (MT)",
+      "colProgress": "Tiến độ",
+      "colEtd": "ETA / ETD",
+      "colStatus": "Trạng thái"
+    },
+    "services": {
+      "eyebrow": "Năm trụ cột khai thác",
+      "title": "Dịch vụ cảng biển, kho bãi và hậu cần dầu khí",
+      "subtitle": "Quy trình vận hành theo chuẩn BSI ISO 9001, 14001, 45001 và ISPS Code, phục vụ từ hàng rời quy mô lớn đến thiết bị năng lượng siêu trường siêu trọng.",
+      "exploreService": "Chi tiết dịch vụ",
+      "viewAllServices": "Xem toàn bộ 5 lĩnh vực dịch vụ"
+    },
+    "infrastructure": {
+      "eyebrow": "Hạ tầng kỹ thuật",
+      "title": "Đồng bộ từ cầu tàu nước sâu đến bãi chế tạo và trung tâm dữ liệu",
+      "subtitle": "Thiết kế mặt bằng liền mạch giữa Cầu số 1, kho kín 19.000 m², bãi ngoại quan và bãi chế tạo gia cố giúp rút ngắn tối đa thời gian quay vòng tàu.",
+      "cta": "Xem thông số chi tiết hạ tầng & thiết bị",
+      "berthMapTitle": "Sơ đồ thông số 4 cầu cảng PTSC Phú Mỹ",
+      "highlights": [
+        {
+          "metric": "04 Cẩu Liebherr",
+          "label": "Sức nâng 30T – 40T (đến 60T)",
+          "detail": "Tầm với 28–32 m, phối hợp cẩu bánh xích 135–250T và cẩu bánh lốp 30–160T"
+        },
+        {
+          "metric": "5.600 KVA",
+          "label": "03 trạm biến áp & máy phát dự phòng",
+          "detail": "Kèm bồn nước ngọt 600 m³ và Trung tâm dữ liệu Data Center Tier-3"
+        },
+        {
+          "metric": "36% Cổ phần",
+          "label": "Cổ đông lớn nhất tại Cảng Tổng hợp Thị Vải",
+          "detail": "Mở rộng năng lực liên kết cầu bến và điều phối tàu trong cụm Cái Mép – Thị Vải"
+        }
+      ]
+    },
+    "projects": {
+      "eyebrow": "Năng lực thực chiến",
+      "title": "Các chuyến tàu & dự án tiêu biểu đã thực hiện",
+      "subtitle": "Từ những lô module lọc dầu nặng hàng nghìn tấn xuất đi Mexico, tháp điện gió 150 tấn/đốt đến tàu Panamax chở 71.500 tấn ngô.",
+      "viewAllProjects": "Xem 12 dự án tiêu biểu"
+    },
+    "eportBanner": {
+      "eyebrow": "Cảng số Smart-TOS & E-Port",
+      "title": "Tra cứu vận đơn, phiếu cân và đăng ký dịch vụ trực tuyến 24/7",
+      "subtitle": "Chủ tàu, đại lý và nhà xe truy cập trực tiếp Cổng E-Port không cần đăng nhập để tra cứu dữ liệu thời gian thực và gửi yêu cầu làm hàng.",
+      "features": [
+        {
+          "title": "Tra cứu B/L, Phiếu cân & Tally",
+          "desc": "Kiểm tra trọng lượng thực tế, báo cáo ca và biên bản kết toán tàu theo mã chứng từ.",
+          "href": "/eport?tab=lookup"
+        },
+        {
+          "title": "Đăng ký xe ra/vào cổng (Gate Pass)",
+          "desc": "Khai báo biển số đầu kéo, rơ-moóc và ca nhận hàng để rút ngắn thời gian qua cổng ISPS.",
+          "href": "/eport?tab=gate-pass"
+        },
+        {
+          "title": "Thông báo tàu đến & Yêu cầu dịch vụ",
+          "desc": "Gửi thông số tàu (ETA Notice) hoặc đặt kế hoạch lưu kho, xếp dỡ thẳng tới Phòng Điều độ.",
+          "href": "/eport?tab=vessel-notice"
+        }
+      ],
+      "cta": "Truy cập Cổng E-Port ngay"
+    },
+    "news": {
+      "eyebrow": "Thông tin chính thức",
+      "title": "Tin tức hoạt động & Quan hệ cổ đông",
+      "subtitle": "Cập nhật kết quả khai thác, công bố thông tin cổ đông, báo cáo tài chính kiểm toán và tin tức từ Tổng Công ty PTSC.",
+      "viewAllNews": "Tất cả tin tức",
+      "shareholderTabTitle": "Tài liệu Quan hệ cổ đông mới nhất",
+      "viewAllShareholders": "Trang Quan hệ cổ đông"
+    },
+    "qhse": {
+      "eyebrow": "An toàn – Chất lượng – Môi trường",
+      "title": "Kỷ luật vận hành theo chuẩn dầu khí và hàng hải quốc tế",
+      "subtitle": "Mọi thao tác nâng hạ hạng nặng, xuất nhập phân bón và lưu trữ nông sản đều tuân thủ nghiêm ngặt hệ thống quản trị tích hợp BSI và ISPS Code.",
+      "cta": "Xem chứng chỉ QHSE & năng lực pháp lý",
+      "pillars": [
+        {
+          "code": "ISO 9001:2015",
+          "title": "Kiểm soát chất lượng dịch vụ cảng",
+          "desc": "Chuẩn hóa từ lập kế hoạch cầu bến, kiểm đếm điện tử đến biên bản kết toán giao chủ hàng."
+        },
+        {
+          "code": "ISO 14001:2015",
+          "title": "Khai thác cảng xanh & kiểm soát bụi",
+          "desc": "Băng tải kín, phễu phun sương dập bụi, thu gom nước thải và trực ứng phó tràn dầu."
+        },
+        {
+          "code": "ISO 45001:2018",
+          "title": "An toàn nâng hạ & không tai nạn LTI",
+          "desc": "Lập Lifting Plan bắt buộc cho kiện >20 tấn, kiểm định cáp/cẩu định kỳ và Toolbox Talk đầu ca."
+        },
+        {
+          "code": "ISPS/SoCPF/121/VN",
+          "title": "An ninh bến cảng quốc tế 24/7",
+          "desc": "Kiểm soát thẻ từ, camera toàn chu vi và trực ban an ninh cầu tàu theo Cục Hàng hải VN."
+        }
+      ]
+    },
+    "partners": {
+      "eyebrow": "Khách hàng & Đối tác chiến lược",
+      "title": "Đồng hành cùng các tập đoàn năng lượng, thép và EPC lớn",
+      "subtitle": "Các nhà sản xuất, tổng thầu và hãng tàu tin cậy khai thác cầu bến, kho bãi và bãi chế tạo tại PTSC Phú Mỹ."
+    },
+    "ctaBand": {
+      "eyebrow": "Hỗ trợ khai thác & Báo giá",
+      "title": "Cần lịch cầu bến cho tàu sắp đến hoặc phương án xếp dỡ hàng dự án?",
+      "subtitle": "Đội ngũ Điều độ và Kinh tế Kế hoạch trực 24/7 sẵn sàng kiểm tra cửa sổ cầu bến, tính toán tải trọng bãi và gửi báo giá chi tiết trong 4 giờ làm việc.",
+      "primaryBtn": "Gửi yêu cầu dịch vụ qua E-Port",
+      "secondaryBtn": "Liên hệ trực tiếp Phòng Kinh doanh"
+    }
+  },
+  "about": {
+    "heroEyebrow": "Giới thiệu doanh nghiệp",
+    "heroTitle": "Công ty Cổ phần Cảng Dịch vụ Dầu khí Tổng hợp Phú Mỹ",
+    "heroSubtitle": "Đơn vị thành viên của Tổng Công ty PTSC (Petrovietnam), trực tiếp đầu tư và khai thác Bến cảng Đạm và Dịch vụ Dầu khí Tổng hợp Phú Mỹ tại cụm cảng nước sâu Cái Mép – Thị Vải.",
+    "overviewTitle": "Vị thế tại cụm cảng nước sâu Cái Mép – Thị Vải",
+    "overviewParagraphs": [
+      "Khởi nguồn từ Chi nhánh PTSC thành lập cuối năm 2008 và chính thức chuyển đổi sang mô hình Công ty Cổ phần ngày 04/04/2011 (Mã số doanh nghiệp 3501811766), PTSC Phú Mỹ vận hành bến cảng tổng hợp chuyên sâu ngay tại Đường số 3, KCN Phú Mỹ I, Phường Phú Mỹ, TP. Hồ Chí Minh.",
+      "Nằm bên bờ phải luồng hàng hải Vũng Tàu – Thị Vải, cảng sở hữu Cầu số 1 dài 384,3 m (>400 m khai thác) với độ sâu trước bến -14,5 m, tiếp nhận trực tiếp tàu hàng rời và tàu hàng dự án trọng tải trên 80.000 DWT. Ba cầu bến nội địa số 2, 3 và 4 tạo nên đầu mối chuyển tải đường thủy kết nối thông suốt với TP. Hồ Chí Minh, Đồng bằng sông Cửu Long và các cảng phía Bắc.",
+      "Bên cạnh hạ tầng 19.000 m² kho kín, hơn 126.000 m² bãi chứa hàng và 15.000 m² bãi chế tạo cơ khí chịu tải 30–80 tấn/m², PTSC Phú Mỹ là cổ đông lớn nhất nắm giữ 36% vốn điều lệ tại Công ty Cổ phần Cảng Tổng hợp Thị Vải — củng cố sức mạnh điều phối tàu và quỹ cầu bến tại toàn khu vực."
+    ],
+    "equityCalloutTitle": "Liên kết chiến lược tại cụm cảng Thị Vải",
+    "equityCalloutBody": "PTSC Phú Mỹ nắm giữ 36% vốn điều lệ (cổ đông lớn nhất) tại Công ty Cổ phần Cảng Tổng hợp Thị Vải, giúp linh hoạt điều tiết lịch tàu, chia sẻ năng lực kho bãi và hỗ trợ giải phóng tàu cao điểm cho khách hàng khu công nghiệp Phú Mỹ.",
+    "legalFactsTitle": "Thông tin pháp lý & Đăng ký kinh doanh",
+    "visionTitle": "Tầm nhìn",
+    "visionText": "Trở thành cảng tổng hợp và trung tâm dịch vụ hậu cần công nghiệp – năng lượng tin cậy hàng đầu tại cụm cảng nước sâu Cái Mép – Thị Vải, dẫn đầu về an toàn hàng hải, năng suất giải phóng tàu và chuyển đổi số cảng xanh.",
+    "missionTitle": "Sứ mệnh",
+    "missionText": "Cung ứng dịch vụ khai thác cầu bến, xếp dỡ hàng rời, hàng siêu trường siêu trọng, kho bãi và chế tạo cơ khí với chi phí minh bạch, tiến độ đúng cam kết và chuẩn an toàn dầu khí quốc tế cho chủ tàu, nhà sản xuất và nhà thầu EPC.",
+    "valuesTitle": "Giá trị cốt lõi trong vận hành",
+    "coreValues": [
+      {
+        "code": "01",
+        "title": "An toàn là nguyên tắc tiên quyết",
+        "desc": "Không đánh đổi an toàn con người, tàu biển và hàng hóa lấy tiến độ. Mọi ca làm hàng đều bắt đầu bằng đánh giá rủi ro và kiểm tra thiết bị."
+      },
+      {
+        "code": "02",
+        "title": "Chuẩn xác trong từng số liệu",
+        "desc": "Minh bạch sản lượng qua cân điện tử 120T, kiểm đếm điện tử và báo cáo ca theo thời gian thực trên Smart-TOS và E-Port."
+      },
+      {
+        "code": "03",
+        "title": "Trách nhiệm với tiến độ tàu",
+        "desc": "Tổ chức 3 ca liên tục 24/7, chủ động phối hợp hoa tiêu, hải quan và nhà xe để rút ngắn thời gian tàu chờ cầu và giải phóng hàng nhanh."
+      },
+      {
+        "code": "04",
+        "title": "Gắn kết cộng đồng & Cảng xanh",
+        "desc": "Đầu tư băng tải kín giảm bụi, quản lý môi trường ISO 14001:2015 và tạo việc làm kỹ thuật ổn định cho nhân lực địa phương."
+      }
+    ],
+    "historyTitle": "Chặng đường hình thành & phát triển",
+    "historySubtitle": "Từ bến cảng chuyên dụng Đạm Phú Mỹ năm 2008 đến trung tâm cảng nước sâu tổng hợp và hậu cần điện gió ngoài khơi.",
+    "orgTitle": "Cơ cấu tổ chức quản trị & điều hành",
+    "orgSubtitle": "Mô hình Công ty Cổ phần minh bạch gồm 4 phòng chức năng và 6 đội/xưởng trực tiếp sản xuất 24/7.",
+    "orgGroups": {
+      "governance": "Quản trị & Kiểm soát",
+      "executive": "Ban Điều hành",
+      "department": "04 Phòng chuyên môn nghiệp vụ",
+      "operation": "06 Đội khai thác & Xưởng bảo dưỡng"
+    },
+    "qhseTitle": "Hệ thống Quản trị Chất lượng – An toàn – Môi trường (QHSE)",
+    "qhseSubtitle": "Được đánh giá định kỳ bởi Tổ chức chứng nhận BSI (Vương quốc Anh) và Cục Hàng hải Việt Nam.",
+    "qhseCommitments": [
+      "Duy trì 0 sự cố tai nạn lao động mất ngày công (Zero LTI) trong khai thác cẩu bờ và hàng siêu trọng.",
+      "100% thiết bị nâng hạ, cáp cẩu, gầu ngoạm và trạm cân được kiểm định định kỳ đúng hạn pháp quy.",
+      "Kiểm soát bụi phát tán hàng rời bằng phễu phun sương, băng tải kín và vệ sinh mặt cầu bến sau mỗi ca.",
+      "Tổ chức diễn tập PCCC, ứng phó sự cố tràn dầu và diễn tập an ninh cảng ISPS định kỳ hàng năm."
+    ],
+    "qhseSafetyMetrics": [
+      {
+        "value": "100%",
+        "label": "Nhân sự vận hành có chứng chỉ nghề & HSE"
+      },
+      {
+        "value": "24/7",
+        "label": "Trực ban an ninh ISPS & giám sát camera"
+      },
+      {
+        "value": "03",
+        "label": "Chứng chỉ ISO tích hợp do BSI UK cấp"
+      },
+      {
+        "value": "600 m³",
+        "label": "Dự trữ nước PCCC & cấp nước tàu biển"
+      }
+    ],
+    "certificationsTitle": "Giấy phép & Chứng nhận tiêu chuẩn quốc tế"
+  },
+  "capacity": {
+    "heroEyebrow": "Năng lực hạ tầng & Trang thiết bị",
+    "heroTitle": "Thông số kỹ thuật cầu bến, kho bãi và cơ giới hóa",
+    "heroSubtitle": "Toàn bộ thông số khai thác thực tế của Bến cảng Đạm và Dịch vụ Dầu khí Tổng hợp Phú Mỹ theo Giấy chứng nhận 124/2020/GCN-CHHVN.",
+    "berthsSectionTitle": "Hệ thống 04 cầu cảng (tổng dài 704,3 m)",
+    "berthsSectionSubtitle": "Phân luồng rõ ràng giữa tàu viễn dương nước sâu trên 80.000 DWT và tuyến sà lan nội địa đi ĐBSCL, TP. Hồ Chí Minh và miền Bắc.",
+    "berthCols": {
+      "berth": "Cầu cảng",
+      "length": "Chiều dài",
+      "depth": "Độ sâu trước bến",
+      "maxDwt": "Cỡ tàu tiếp nhận",
+      "cargo": "Mặt hàng chủ lực",
+      "cranes": "Thiết bị chính"
+    },
+    "facilitiesSectionTitle": "Kho kín, bãi chứa hàng, bãi chế tạo & văn phòng",
+    "facilitiesSectionSubtitle": "Tổng mặt bằng khoảng 15 ha nằm trong KCN Phú Mỹ I, kết nối trực tiếp Quốc lộ 51 và cao tốc Biên Hòa – Vũng Tàu.",
+    "equipmentSectionTitle": "Danh mục phương tiện & thiết bị xếp dỡ",
+    "equipmentSectionSubtitle": "Đội cẩu bờ Liebherr, cẩu bánh xích, băng tải 1.000 tấn/giờ và đội xe nâng – SPMT được bảo dưỡng thường xuyên tại Xưởng Cơ khí nội cảng.",
+    "equipmentCols": {
+      "equipment": "Thiết bị / Hệ thống",
+      "quantity": "Số lượng",
+      "capacity": "Sức nâng / Công suất",
+      "specs": "Thông số kỹ thuật",
+      "application": "Phạm vi ứng dụng"
+    },
+    "utilitiesTitle": "Hạ tầng năng lượng, nước ngọt & chuyển đổi số",
+    "utilitiesSubtitle": "Bảo đảm hoạt động liên tục 3 ca cho toàn bộ dây chuyền cơ giới và hệ thống E-Port.",
+    "profileCard": {
+      "eyebrow": "Hồ sơ năng lực doanh nghiệp",
+      "title": "Tải Hồ sơ năng lực PTSC Phú Mỹ (Company Profile 2026)",
+      "subtitle": "Bản đầy đủ thông số cầu bến, sơ đồ mặt bằng kho bãi, chứng chỉ ISO/ISPS và danh mục dự án tiêu biểu phục vụ đánh giá nhà thầu và chủ tàu.",
+      "downloadVi": "Tải Hồ sơ năng lực (Tiếng Việt - PDF)",
+      "downloadEn": "Download Company Profile (English - PDF)",
+      "tariffLink": "Xem Biểu cước dịch vụ cảng",
+      "specsSummary": [
+        {
+          "label": "Chiều dài cầu bến",
+          "value": "704,3 m (04 cầu)"
+        },
+        {
+          "label": "Độ sâu Cầu số 1",
+          "value": "-14,5 m (>80.000 DWT)"
+        },
+        {
+          "label": "Kho kín / Bãi hàng",
+          "value": "19.000 m² / >126.000 m²"
+        },
+        {
+          "label": "Bãi chế tạo gia cố",
+          "value": "15.000 m² (30–80 T/m²)"
+        }
+      ]
+    }
+  },
+  "services": {
+    "heroEyebrow": "Lĩnh vực hoạt động cốt lõi",
+    "heroTitle": "Dịch vụ cảng biển, hàng rời, siêu trọng & bãi chế tạo",
+    "heroSubtitle": "Năm mảng dịch vụ chuyên sâu phối hợp khép kín từ tiếp nhận tàu viễn dương đến kho ngoại quan, vận tải đa phương thức và hạ thủy kết cấu ngoài khơi.",
+    "keyMetricsTitle": "Chỉ số năng lực khai thác",
+    "capabilitiesTitle": "Phạm vi dịch vụ & năng lực triển khai",
+    "cargoesTitle": "Nhóm hàng hóa phục vụ chính",
+    "processTitle": "Quy trình thực hiện tiêu chuẩn",
+    "equipmentTitle": "Thiết bị & hạ tầng áp dụng",
+    "relatedProjectsTitle": "Dự án tiêu biểu thuộc lĩnh vực này",
+    "otherServicesTitle": "Các lĩnh vực dịch vụ khác tại PTSC Phú Mỹ",
+    "inquiryCtaTitle": "Cần phương án làm hàng và báo giá cho lô hàng này?",
+    "inquiryCtaSubtitle": "Gửi thông tin sản lượng, quy cách hàng và thời gian dự kiến — Phòng Kinh tế Kế hoạch sẽ phản hồi phương án cầu bến và biểu giá phù hợp.",
+    "inquiryCtaButton": "Đăng ký yêu cầu dịch vụ trên E-Port"
+  },
+  "projects": {
+    "heroEyebrow": "Hồ sơ thực hiện dự án",
+    "heroTitle": "Dự án & Chuyến tàu tiêu biểu tại PTSC Phú Mỹ",
+    "heroSubtitle": "Ghi nhận thực tế năng lực khai thác qua các chiến dịch xuất nhập khẩu nông sản, Đạm Phú Mỹ, sắt thép, thiết bị lọc hóa dầu và điện gió ngoài khơi.",
+    "allSectors": "Tất cả lĩnh vực",
+    "specLabels": {
+      "client": "Khách hàng / Chủ đầu tư",
+      "vessel": "Tàu / Phương tiện vận tải",
+      "tonnage": "Khối lượng thực hiện",
+      "duration": "Thời gian / Năng suất",
+      "year": "Năm thực hiện",
+      "berth": "Khu vực cầu bến",
+      "sector": "Nhóm lĩnh vực"
+    },
+    "workscopeTitle": "Phạm vi công việc của PTSC Phú Mỹ",
+    "highlightsTitle": "Điểm nổi bật về kỹ thuật & an toàn",
+    "galleryTitle": "Hình ảnh thực tế tại cầu bến và công trường",
+    "relatedTitle": "Dự án cùng lĩnh vực",
+    "backToList": "Quay lại danh sách dự án"
+  },
+  "news": {
+    "heroEyebrow": "Truyền thông & Công bố thông tin",
+    "heroTitle": "Tin tức hoạt động, Thông báo & Tin PTSC",
+    "heroSubtitle": "Thông tin chính thức về khai thác cầu bến, các chuyến tàu lớn cập cảng, hoạt động cộng đồng và thông báo tới khách hàng, cổ đông.",
+    "allCategories": "Tất cả chuyên mục",
+    "featuredLabel": "Tin nổi bật",
+    "publishedLabel": "Ngày đăng",
+    "authorLabel": "Đơn vị biên tập",
+    "viewsLabel": "Lượt xem",
+    "attachmentLabel": "Tài liệu đính kèm",
+    "relatedTitle": "Bài viết liên quan",
+    "backToList": "Quay lại trang Tin tức"
+  },
+  "shareholders": {
+    "heroEyebrow": "Công bố thông tin doanh nghiệp đại chúng",
+    "heroTitle": "Quan hệ cổ đông & Quản trị công ty",
+    "heroSubtitle": "Cung cấp đầy đủ, kịp thời Nghị quyết Đại hội đồng Cổ đông, Báo cáo tài chính kiểm toán, Báo cáo thường niên và thông báo chi trả cổ tức của PTSC Phú Mỹ.",
+    "filterYearLabel": "Lọc theo năm tài chính",
+    "allYears": "Tất cả các năm",
+    "docCodeCol": "Số hiệu tài liệu",
+    "docTitleCol": "Nội dung công bố thông tin",
+    "docTypeCol": "Phân loại",
+    "docDateCol": "Ngày công bố",
+    "docActionCol": "Tài liệu",
+    "governanceNoteTitle": "Cam kết minh bạch quản trị",
+    "governanceNoteBody": "PTSC Phú Mỹ thực hiện công bố thông tin định kỳ và bất thường đúng quy định của Luật Doanh nghiệp và quy chế quản trị của Tổng Công ty PTSC, bảo đảm quyền tiếp cận bình đẳng cho mọi cổ đông.",
+    "irContactTitle": "Đầu mối Quan hệ cổ đông",
+    "irContactBody": "Thư ký Công ty & Phòng Tài chính Kế toán — Điện thoại: (+84) 254 3921 658 | Email: info@ptscphumy.com.vn"
+  },
+  "eport": {
+    "heroEyebrow": "Hệ thống Cảng điện tử PTSC Phú Mỹ",
+    "heroTitle": "Cổng E-Port: Lịch tàu trực tuyến, Tra cứu chứng từ & Đăng ký dịch vụ",
+    "heroSubtitle": "Kết nối trực tiếp với hệ thống Smart-TOS và Trạm cân điện tử 120T. Truy cập công khai 24/7 cho hãng tàu, đại lý, chủ hàng và đơn vị vận tải.",
+    "openAccessBadge": "Truy cập công khai — Không cần đăng nhập",
+    "tabs": {
+      "schedule": "Lịch tàu cầu bến",
+      "lookup": "Tra cứu B/L • Phiếu cân • Tally",
+      "reports": "Báo cáo ca & Kết toán tàu",
+      "gatePass": "Đăng ký xe ra/vào cổng",
+      "cargoRequest": "Đăng ký dịch vụ hàng hóa",
+      "vesselNotice": "Thông báo tàu đến (ETA)"
+    },
+    "schedule": {
+      "title": "Bảng điều độ tàu tại 04 cầu cảng",
+      "subtitle": "Hiển thị tình trạng cập cầu, sản lượng thực hiện và thời gian rời cầu dự kiến.",
+      "filterBerth": "Lọc cầu cảng",
+      "filterStatus": "Lọc trạng thái",
+      "allBerths": "Cả 4 cầu bến",
+      "allStatuses": "Mọi trạng thái",
+      "summaryActive": "Tàu đang tại cầu",
+      "summaryExpected": "Tàu dự kiến đến",
+      "summaryTotalPlan": "Tổng kế hoạch (MT)",
+      "summaryTotalDone": "Đã xếp dỡ (MT)",
+      "cols": {
+        "vessel": "Tàu biển",
+        "imoCallSign": "IMO / Hô hiệu / Quốc tịch",
+        "specs": "LOA / DWT",
+        "berth": "Cầu bến",
+        "cargo": "Hàng hóa & Phương án",
+        "tonnage": "Sản lượng & Tiến độ",
+        "etaEtd": "ETA / ETB / ETD",
+        "agent": "Đại lý tàu",
+        "status": "Trạng thái"
+      },
+      "shiftNoteLabel": "Ghi chú trực ban ca"
+    },
+    "lookup": {
+      "title": "Tra cứu vận đơn (B/L), phiếu cân điện tử & biên bản kiểm đếm",
+      "subtitle": "Chọn loại chứng từ và nhập mã để kiểm tra trọng lượng cân thực tế, báo cáo sản lượng theo ca và biên bản kết toán tàu.",
+      "typeLabel": "Loại chứng từ",
+      "codeLabel": "Mã chứng từ",
+      "codePlaceholder": "Ví dụ: PTSC-BL-2601, WB-261201 hoặc TL-261201",
+      "searchBtn": "Tra cứu ngay",
+      "sampleCodesLabel": "Mã mẫu đang có dữ liệu thực:",
+      "notFound": "Không tìm thấy chứng từ khớp với mã này. Vui lòng kiểm tra lại hoặc chọn một mã mẫu bên trên.",
+      "resultSummaryTitle": "Thông tin chứng từ & Lô hàng",
+      "weighbridgeTitle": "Chi tiết Trạm cân điện tử 120T",
+      "shiftReportTitle": "Báo cáo sản lượng ca (Shift Report)",
+      "finalReportTitle": "Biên bản kết toán tàu (Final Vessel Report)",
+      "fields": {
+        "code": "Mã chứng từ",
+        "blNumber": "Số vận đơn (B/L)",
+        "vessel": "Tên tàu",
+        "voyage": "Số chuyến",
+        "berth": "Cầu làm hàng",
+        "customer": "Chủ hàng / Khách hàng",
+        "cargo": "Tên hàng hóa",
+        "quantityPlan": "Khối lượng khai báo",
+        "quantityActual": "Khối lượng thực tế",
+        "recordedAt": "Thời điểm ghi nhận",
+        "truckPlate": "Biển số xe / Rơ-moóc",
+        "grossWeight": "Tổng trọng lượng (Gross)",
+        "tareWeight": "Trọng lượng bì (Tare)",
+        "netWeight": "Trọng lượng hàng (Net)",
+        "shiftName": "Ca sản xuất",
+        "shiftDate": "Ngày làm hàng",
+        "gangCount": "Số máng / tổ công nhân",
+        "cranesUsed": "Thiết bị huy động",
+        "handledMt": "Sản lượng trong ca (MT)",
+        "remainingMt": "Còn lại trên tàu (MT)",
+        "supervisor": "Đốc công phụ trách",
+        "remarks": "Ghi chú hiện trường",
+        "reportNo": "Số biên bản kết toán",
+        "completedAt": "Hoàn tất làm hàng",
+        "declaredMt": "Tổng khai báo B/L (MT)",
+        "actualMt": "Tổng thực tế qua cân/mớn nước (MT)",
+        "varianceMt": "Chênh lệch (MT)",
+        "certifiedBy": "Xác nhận bởi"
+      }
+    },
+    "forms": {
+      "successTitle": "Đã tiếp nhận hồ sơ thành công",
+      "successBody": "Hồ sơ của Quý khách đã được chuyển ngay tới Phòng Điều độ Khai thác Cảng để xem xét và phản hồi qua email/điện thoại.",
+      "errorGeneric": "Có lỗi khi gửi hồ sơ. Vui lòng kiểm tra các trường bắt buộc và thử lại.",
+      "gatePass": {
+        "title": "Đăng ký phương tiện & nhân sự ra/vào cổng cảng (ISPS Gate Pass)",
+        "subtitle": "Khai báo trước giúp Đội Bảo vệ và Trạm cân duyệt lệnh nhanh, giảm thời gian chờ cổng.",
+        "fullName": "Họ tên lái xe / Người đại diện",
+        "company": "Đơn vị vận tải / Chủ hàng",
+        "email": "Email nhận mã lệnh",
+        "phone": "Số điện thoại liên hệ",
+        "idNumber": "Số CCCD / Giấy phép lái xe",
+        "vehiclePlate": "Biển số xe đầu kéo / xe tải",
+        "trailerPlate": "Biển số sơ-mi rơ-moóc (nếu có)",
+        "blNumber": "Số vận đơn (B/L) hoặc Lệnh giao hàng",
+        "purpose": "Mục đích vào cảng",
+        "visitDate": "Ngày dự kiến vào cổng",
+        "shiftSlot": "Khung ca làm hàng",
+        "berthArea": "Khu vực kho / bãi / cầu tàu",
+        "notes": "Ghi chú bổ sung (tải trọng, yêu cầu chằng buộc...)",
+        "submitBtn": "Gửi đăng ký ra/vào cổng"
+      },
+      "cargoRequest": {
+        "title": "Đăng ký dịch vụ xếp dỡ, lưu kho bãi & vận chuyển",
+        "subtitle": "Gửi trực tiếp kế hoạch hàng hóa tới Phòng Kinh tế Kế hoạch và Phòng Điều độ.",
+        "fullName": "Người liên hệ",
+        "company": "Tên doanh nghiệp",
+        "email": "Email làm việc",
+        "phone": "Số điện thoại",
+        "serviceType": "Nhóm dịch vụ yêu cầu",
+        "cargoName": "Tên mặt hàng & quy cách đóng gói",
+        "tonnageEst": "Sản lượng dự kiến (Tấn / Kiện)",
+        "packaging": "Hình thức đóng gói (Rời / Bao / Cuộn / Siêu trọng)",
+        "vesselOrMode": "Phương tiện đến/đi (Tàu biển / Sà lan / Xe bộ)",
+        "expectedDate": "Thời gian dự kiến triển khai",
+        "storageDays": "Nhu cầu lưu kho / bãi dự kiến (ngày)",
+        "specialHandling": "Yêu cầu kỹ thuật đặc biệt (Lifting Plan, kho ngoại quan, băng tải...)",
+        "submitBtn": "Gửi yêu cầu dịch vụ"
+      },
+      "vesselNotice": {
+        "title": "Thông báo tàu đến & Đăng ký cầu bến (Vessel ETA Notice)",
+        "subtitle": "Dành cho Đại lý hàng hải và Chủ tàu đăng ký lịch cập Cầu cảng số 1 – 4.",
+        "fullName": "Đại diện Đại lý tàu biển",
+        "company": "Công ty Đại lý / Chủ tàu",
+        "email": "Email đại lý",
+        "phone": "Điện thoại trực 24/7",
+        "vesselName": "Tên tàu (M/V)",
+        "imoNumber": "Số IMO",
+        "callSign": "Hô hiệu (Call Sign)",
+        "flag": "Quốc tịch tàu (Flag)",
+        "loa": "Chiều dài toàn bộ LOA (m)",
+        "dwt": "Trọng tải toàn phần DWT",
+        "arrivalDraft": "Mớn nước dự kiến cập cầu (m)",
+        "cargoDescription": "Tên hàng hóa",
+        "tonnage": "Khối lượng xếp/dỡ (MT)",
+        "operationType": "Phương án làm hàng",
+        "requestedBerth": "Cầu cảng đề nghị",
+        "eta": "Thời gian dự kiến đến phao số 0 (ETA)",
+        "notes": "Yêu cầu cấp nước ngọt, cẩu bờ, sơ đồ hầm hàng",
+        "submitBtn": "Gửi thông báo tàu đến"
+      }
+    }
+  },
+  "tenders": {
+    "heroEyebrow": "Mua sắm công khai & Minh bạch",
+    "heroTitle": "Thông báo mời thầu & Kết quả lựa chọn nhà thầu",
+    "heroSubtitle": "Cập nhật các gói thầu đầu tư thiết bị xếp dỡ, nâng cấp hạ tầng cầu bến, công nghệ thông tin và vật tư kỹ thuật tại PTSC Phú Mỹ.",
+    "filterAll": "Tất cả gói thầu",
+    "codeLabel": "Mã gói thầu",
+    "categoryLabel": "Lĩnh vực",
+    "methodLabel": "Hình thức lựa chọn",
+    "budgetLabel": "Giá gói thầu / Nguồn vốn",
+    "publishDateLabel": "Ngày phát hành",
+    "deadlineLabel": "Thời điểm đóng thầu",
+    "contactLabel": "Đầu mối phát hành HSMT",
+    "requirementsLabel": "Yêu cầu năng lực & kỹ thuật cơ bản",
+    "downloadRfp": "Tải tóm tắt HSMT (PDF)",
+    "inquiryTitle": "Đăng ký nhận HSMT / Hỏi đáp làm rõ gói thầu",
+    "inquirySubtitle": "Nhà thầu quan tâm gửi thông tin doanh nghiệp để Tổ Chuyên gia đấu thầu cung cấp hồ sơ mời thầu và giải đáp kỹ thuật.",
+    "inquiryFields": {
+      "tenderCode": "Mã gói thầu quan tâm",
+      "fullName": "Người đại diện nhà thầu",
+      "company": "Tên đơn vị dự thầu",
+      "taxCode": "Mã số thuế",
+      "email": "Email nhận hồ sơ",
+      "phone": "Số điện thoại",
+      "message": "Nội dung đề nghị làm rõ / đăng ký nhận HSMT",
+      "submitBtn": "Gửi đăng ký dự thầu"
+    },
+    "inquirySuccess": "Đã ghi nhận yêu cầu làm rõ / nhận HSMT. Phòng Kinh tế Kế hoạch sẽ phản hồi qua email trong giờ hành chính."
+  },
+  "careers": {
+    "heroEyebrow": "Phát triển nguồn nhân lực cảng biển",
+    "heroTitle": "Tuyển dụng tại PTSC Phú Mỹ",
+    "heroSubtitle": "Môi trường kỹ thuật chuyên nghiệp tại cụm cảng nước sâu Cái Mép – Thị Vải với chế độ phúc lợi theo hệ thống PTSC – Petrovietnam.",
+    "whyWorkTitle": "Môi trường làm việc & Phúc lợi nhân sự",
+    "whyWorkPoints": [
+      {
+        "title": "Làm việc với thiết bị cảng hiện đại",
+        "desc": "Trực tiếp vận hành và làm chủ hệ thống cẩu bờ Liebherr, băng tải 1.000T/giờ, SPMT và phần mềm Smart-TOS."
+      },
+      {
+        "title": "Đào tạo nghề & Chứng chỉ quốc tế",
+        "desc": "Được cử đào tạo định kỳ về an toàn HSE, vận hành thiết bị hạng nặng, nghiệp vụ hàng hải và quản trị cảng."
+      },
+      {
+        "title": "Thu nhập & Phúc lợi ổn định",
+        "desc": "Lương cạnh tranh theo vị trí công việc, thưởng theo hiệu quả sản lượng, bảo hiểm sức khỏe và khám định kỳ hàng năm."
+      }
+    ],
+    "openingsTitle": "Các vị trí đang tuyển dụng",
+    "departmentLabel": "Phòng / Đội",
+    "locationLabel": "Nơi làm việc",
+    "experienceLabel": "Kinh nghiệm",
+    "salaryLabel": "Mức thu nhập",
+    "vacanciesLabel": "Số lượng",
+    "deadlineLabel": "Hạn nộp hồ sơ",
+    "applyNow": "Ứng tuyển vị trí này",
+    "requirementsTitle": "Yêu cầu tuyển dụng",
+    "benefitsTitle": "Quyền lợi & Chế độ",
+    "formTitle": "Nộp hồ sơ ứng tuyển trực tuyến",
+    "formSubtitle": "Điền đầy đủ thông tin ứng viên theo mẫu chuẩn PTSC Phú Mỹ và đính kèm CV định dạng PDF/DOC/DOCX (tối đa 5 MB).",
+    "formSections": {
+      "personal": "1. Thông tin cá nhân",
+      "education": "2. Trình độ học vấn & Chứng chỉ",
+      "experience": "3. Kinh nghiệm công tác & Nguyện vọng",
+      "attachment": "4. Hồ sơ đính kèm (CV / Bằng cấp)"
+    },
+    "formFields": {
+      "jobCode": "Vị trí ứng tuyển",
+      "fullName": "Họ và tên đầy đủ",
+      "dateOfBirth": "Ngày sinh",
+      "gender": "Giới tính",
+      "idCardNumber": "Số CCCD / CMND",
+      "phone": "Số điện thoại di động",
+      "email": "Địa chỉ Email",
+      "permanentAddress": "Hộ khẩu thường trú",
+      "currentAddress": "Địa chỉ chỗ ở hiện tại",
+      "maritalStatus": "Tình trạng hôn nhân",
+      "educationLevel": "Trình độ cao nhất",
+      "university": "Trường đào tạo",
+      "major": "Chuyên ngành đào tạo",
+      "graduationYear": "Năm tốt nghiệp",
+      "englishLevel": "Trình độ ngoại ngữ (TOEIC / IELTS / Giao tiếp)",
+      "computerSkills": "Kỹ năng tin học & phần mềm chuyên môn",
+      "certificates": "Chứng chỉ hành nghề / Vận hành / HSE (nếu có)",
+      "yearsOfExperience": "Số năm kinh nghiệm liên quan",
+      "currentCompany": "Đơn vị công tác gần nhất",
+      "currentPosition": "Chức danh hiện tại / gần nhất",
+      "expectedSalary": "Mức lương đề xuất (VNĐ/tháng)",
+      "availableDate": "Thời gian có thể nhận việc",
+      "careerSummary": "Tóm tắt quá trình công tác & thế mạnh nổi bật",
+      "cvFile": "Tệp hồ sơ CV đính kèm",
+      "cvHint": "Chấp nhận PDF, DOC, DOCX, JPG, PNG (tối đa 5 MB).",
+      "consentText": "Tôi cam đoan thông tin khai báo là trung thực và đồng ý cho PTSC Phú Mỹ xử lý hồ sơ phục vụ tuyển dụng.",
+      "submitBtn": "Nộp hồ sơ ứng tuyển"
+    },
+    "genderOptions": [
+      "Nam",
+      "Nữ",
+      "Khác"
+    ],
+    "maritalOptions": [
+      "Độc thân",
+      "Đã kết hôn"
+    ],
+    "educationOptions": [
+      "Trung cấp / Sơ cấp nghề",
+      "Cao đẳng",
+      "Đại học",
+      "Sau Đại học (Thạc sĩ/Tiến sĩ)"
+    ],
+    "applySuccess": "Hồ sơ ứng tuyển và CV của bạn đã được lưu vào hệ thống tuyển dụng Phòng Hành chính Nhân sự."
+  },
+  "tariffs": {
+    "heroEyebrow": "Biểu giá tham chiếu dịch vụ cảng biển",
+    "heroTitle": "Biểu cước dịch vụ cảng PTSC Phú Mỹ",
+    "heroSubtitle": "Khung giá tham khảo áp dụng cho cầu bến, xếp dỡ hàng rời, sắt thép, hàng siêu trọng, lưu kho bãi và thuê thiết bị tại Bến cảng PTSC Phú Mỹ.",
+    "effectiveNote": "Áp dụng tham chiếu từ 01/01/2026 theo khung giá dịch vụ cảng biển của Cục Hàng hải Việt Nam.",
+    "currencyNote": "Đơn giá chưa bao gồm thuế giá trị gia tăng (VAT) theo quy định hiện hành.",
+    "cols": {
+      "code": "Mã dịch vụ",
+      "item": "Nội dung dịch vụ",
+      "unit": "Đơn vị tính",
+      "rateVnd": "Mức giá (VNĐ)",
+      "rateUsd": "Mức giá (USD)",
+      "note": "Điều kiện áp dụng"
+    },
+    "disclaimerTitle": "Lưu ý về hợp đồng sản lượng & hàng dự án",
+    "disclaimerBody": "Đối với khách hàng ký hợp đồng dài hạn theo sản lượng năm, tàu nông sản Panamax trên 50.000 tấn hoặc hàng siêu trường siêu trọng yêu cầu Lifting Plan riêng, PTSC Phú Mỹ áp dụng chính sách chiết khấu và ngày miễn lưu bãi theo thỏa thuận cụ thể.",
+    "quoteCta": "Nhận báo giá chính thức theo lô hàng"
+  },
+  "contact": {
+    "heroEyebrow": "Kết nối với PTSC Phú Mỹ",
+    "heroTitle": "Liên hệ Điều độ Khai thác & Kinh doanh Cảng",
+    "heroSubtitle": "Đội ngũ trực ban cầu bến hoạt động 24/7. Phòng Kinh tế Kế hoạch tiếp nhận báo giá và hợp đồng trong giờ hành chính hoặc qua Cổng E-Port.",
+    "headquartersTitle": "Trụ sở chính & Khu vực Bến cảng",
+    "operationsHotlineTitle": "Đường dây nóng Trực ban Khai thác 24/7",
+    "shiftsTitle": "Lịch trực 03 ca khai thác cầu bến",
+    "departmentsTitle": "Đầu mối liên hệ các phòng ban",
+    "departments": [
+      {
+        "name": "Phòng Điều độ Khai thác Cảng",
+        "role": "Lịch cầu bến, thông báo tàu đến (ETA), điều phối kho bãi & E-Port",
+        "phone": "0254.3921.658 (Nhánh 101) / 0915 111 177",
+        "email": "ops@ptscphumy.com.vn"
+      },
+      {
+        "name": "Phòng Kinh tế Kế hoạch",
+        "role": "Báo giá xếp dỡ, hợp đồng kho bãi, thuê bãi chế tạo & đấu thầu",
+        "phone": "(+84) 254 3921 658 / 659",
+        "email": "commercial@ptscphumy.com.vn"
+      },
+      {
+        "name": "Phòng Tài chính Kế toán",
+        "role": "Hóa đơn dịch vụ cảng, công nợ và thông tin Quan hệ cổ đông",
+        "phone": "(+84) 254 3921 658 (Nhánh 202)",
+        "email": "finance@ptscphumy.com.vn"
+      },
+      {
+        "name": "Phòng Hành chính Nhân sự",
+        "role": "Tuyển dụng, văn phòng cho thuê tầng 3–4 và công tác hành chính",
+        "phone": "(+84) 254 3921 659",
+        "email": "info@ptscphumy.com.vn"
+      }
+    ],
+    "mapTitle": "Vị trí Bến cảng PTSC Phú Mỹ (10.57447, 107.03323)",
+    "mapOpenExternal": "Mở chỉ đường trên Google Maps",
+    "formTitle": "Gửi thư liên hệ trực tuyến",
+    "formSubtitle": "Điền nội dung cần trao đổi — bộ phận phụ trách sẽ phản hồi sớm nhất.",
+    "formFields": {
+      "fullName": "Họ và tên",
+      "company": "Công ty / Tổ chức",
+      "email": "Email liên hệ",
+      "phone": "Số điện thoại",
+      "topic": "Chủ đề cần hỗ trợ",
+      "message": "Nội dung chi tiết",
+      "submitBtn": "Gửi liên hệ"
+    },
+    "topicOptions": [
+      "Yêu cầu báo giá xếp dỡ & lưu kho bãi",
+      "Đăng ký cầu bến / Lịch tàu dự kiến",
+      "Thuê bãi chế tạo cơ khí / Văn phòng tầng 3–4",
+      "Hỏi đáp thông tin đấu thầu / Quan hệ cổ đông",
+      "Tuyển dụng & Hợp tác khác"
+    ],
+    "formSuccess": "Cảm ơn Quý khách. Thông tin liên hệ đã được tiếp nhận và chuyển tới bộ phận chuyên môn."
+  },
+  "privacy": {
+    "heroEyebrow": "Pháp lý & Bảo mật thông tin",
+    "heroTitle": "Chính sách bảo mật dữ liệu & Quyền riêng tư",
+    "heroSubtitle": "Áp dụng cho khách hàng, đối tác, đại lý tàu biển và ứng viên sử dụng Cổng thông tin điện tử và hệ thống E-Port của PTSC Phú Mỹ.",
+    "effectiveDate": "Hiệu lực từ ngày 01/01/2026",
+    "sections": [
+      {
+        "heading": "1. Phạm vi và mục đích thu thập thông tin",
+        "paragraphs": [
+          "Công ty Cổ phần Cảng Dịch vụ Dầu khí Tổng hợp Phú Mỹ (MSDN: 3501811766) thu thập thông tin cần thiết khi tổ chức, cá nhân gửi yêu cầu dịch vụ cảng, đăng ký xe ra/vào cổng theo quy định an ninh ISPS, thông báo tàu đến (ETA), đăng ký nhận hồ sơ mời thầu hoặc nộp hồ sơ ứng tuyển trực tuyến.",
+          "Dữ liệu thu thập chỉ được sử dụng cho mục đích điều độ khai thác cảng, đối soát chứng từ cân điện tử – kiểm đếm, tuân thủ yêu cầu kiểm tra của Cảng vụ Hàng hải, Hải quan và liên hệ giải quyết công việc với chính chủ thể cung cấp thông tin."
+        ]
+      },
+      {
+        "heading": "2. Bảo mật dữ liệu vận hành và hồ sơ đính kèm",
+        "paragraphs": [
+          "Hệ thống dữ liệu Smart-TOS, E-Port và hồ sơ ứng viên tải lên được lưu trữ trên hạ tầng máy chủ kiểm soát truy cập của Công ty (Data Center Tier-3). Tài liệu CV và tệp đính kèm chỉ cho phép tài khoản quản trị được ủy quyền truy xuất sau khi xác thực phiên đăng nhập.",
+          "Chúng tôi không mua bán, chia sẻ hoặc tiết lộ thông tin khách hàng, sản lượng vận đơn hay hồ sơ cá nhân cho bên thứ ba ngoài phạm vi thực hiện hợp đồng dịch vụ cảng hoặc yêu cầu bắt buộc từ cơ quan quản lý nhà nước có thẩm quyền."
+        ]
+      },
+      {
+        "heading": "3. Thời gian lưu trữ và quyền của chủ thể dữ liệu",
+        "paragraphs": [
+          "Chứng từ khai thác cầu bến, phiếu cân điện tử và hồ sơ giao nhận được lưu trữ theo thời hạn quy định của pháp luật kế toán và hàng hải Việt Nam. Hồ sơ ứng tuyển được bảo mật và lưu trữ tối đa 12 tháng phục vụ đối chiếu vị trí phù hợp, trừ khi ứng viên yêu cầu xóa sớm hơn.",
+          "Quý khách hàng và ứng viên có quyền yêu cầu kiểm tra, cập nhật hoặc đề nghị xóa thông tin cá nhân bằng cách gửi văn bản hoặc email tới info@ptscphumy.com.vn hoặc gọi trực tiếp (+84) 254 3921 658."
+        ]
+      },
+      {
+        "heading": "4. Cookie và tùy chọn ngôn ngữ",
+        "paragraphs": [
+          "Website sử dụng cookie kỹ thuật thiết yếu (ptsc_lang) để ghi nhớ ngôn ngữ hiển thị Tiếng Việt / Tiếng Anh và cookie phiên bảo mật (httpOnly) riêng cho khu vực quản trị nội bộ CMS. Hệ thống không cài đặt cookie theo dõi quảng cáo của bên thứ ba."
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "aboutSummary": "Cảng nước sâu tổng hợp trực thuộc PTSC (Petrovietnam) tại cụm cảng Cái Mép – Thị Vải, tiếp nhận tàu >80.000 DWT, vận hành 24/7 theo chuẩn BSI ISO và ISPS Code.",
+    "colServices": "Dịch vụ khai thác",
+    "colPort": "Thông tin & Cổng số",
+    "colContact": "Trụ sở & Điều độ 24/7",
+    "newsletterTitle": "Nhận bản tin lịch tàu & công bố thông tin",
+    "newsletterSubtitle": "Đăng ký email để nhận thông báo lịch tàu, gói thầu mới và tài liệu cổ đông.",
+    "newsletterPlaceholder": "Nhập địa chỉ email công việc...",
+    "newsletterBtn": "Đăng ký",
+    "newsletterSuccess": "Đã đăng ký nhận bản tin thành công.",
+    "certStripLabel": "Hệ thống chứng nhận quốc tế & Giấy phép khai thác cảng",
+    "privacyLink": "Chính sách bảo mật",
+    "tariffLink": "Biểu cước dịch vụ",
+    "eportLink": "Cổng E-Port",
+    "adminLink": "Quản trị nội bộ",
+    "copyright": "© 2026 Công ty Cổ phần Cảng Dịch vụ Dầu khí Tổng hợp Phú Mỹ (PTSC Phú Mỹ).",
+    "parentNote": "Thành viên Tổng Công ty PTSC – Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam (Petrovietnam)."
+  }
+}

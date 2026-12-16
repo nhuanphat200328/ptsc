@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" width="220" height="64" role="img" aria-label="CS Wind Vietnam">
+  <g fill="#0B1F3A">
+    <!-- Minimalist wind turbine rotor mark -->
+    <circle cx="26" cy="30" r="3" fill="#0B1F3A"/>
+    <path d="M26 27L23.5 13H28.5L26 27Z"/>
+    <path d="M28.6 31.5L40.5 36.2L38 40.5L28.6 31.5Z"/>
+    <path d="M23.4 31.5L14 40.5L11.5 36.2L23.4 31.5Z"/>
+    <line x1="26" y1="34" x2="26" y2="51" stroke="#0B1F3A" stroke-width="2.4"/>
+    <text x="52" y="32" font-family="'Space Grotesk', 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="0.06em">CS WIND</text>
+    <text x="52" y="47" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.1em" fill="#4A5E78">OFFSHORE WIND TOWERS</text>
+  </g>
+</svg>

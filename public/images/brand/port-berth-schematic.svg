@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" role="img" aria-label="PTSC Phu My Port Terminal Layout Schematic - Berths 1 to 4, Warehouses, Open Yards and Thi Vai Navigation Channel">
+  <defs>
+    <pattern id="gridMinor" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E2E8F0" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="waterHatch" width="32" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 6 Q8 2 16 6 T32 6" fill="none" stroke="#1E4B78" stroke-width="0.8" opacity="0.55"/>
+    </pattern>
+    <style>
+      .title { font-family: 'Space Grotesk', 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif; font-weight: 700; fill: #0B1F3A; }
+      .label { font-family: 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif; font-weight: 600; fill: #0B1F3A; }
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; font-weight: 600; }
+      .muted { font-family: 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif; font-weight: 500; fill: #475569; }
+    </style>
+  </defs>
+
+  <!-- Architectural blueprint frame -->
+  <rect x="0" y="0" width="1120" height="560" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1088" height="528" fill="url(#gridMinor)" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header strip -->
+  <rect x="16" y="16" width="1088" height="52" fill="#0B1F3A"/>
+  <text x="36" y="40" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" letter-spacing="0.08em">PTSC PHU MY PORT TERMINAL · GENERAL ARRANGEMENT SCHEMATIC</text>
+  <text x="36" y="57" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#7DD3FC" letter-spacing="0.06em">COORDS: 10.57447°N, 107.03323°E  |  RIGHT BANK, VUNG TAU – THI VAI CHANNEL  |  TOTAL AREA: ~26 HA</text>
+  <g transform="translate(996, 26)">
+    <rect x="0" y="0" width="88" height="32" rx="3" fill="#122C4F" stroke="#38BDF8" stroke-width="1"/>
+    <text x="44" y="14" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9" fill="#7DD3FC">SCALE REF</text>
+    <text x="44" y="26" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">ISPS 121/VN</text>
+  </g>
+
+  <!-- Landside Logistics Zone (Top Half) -->
+  <!-- Road No. 3 Phu My I Industrial Park -->
+  <rect x="36" y="84" width="1048" height="26" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+  <line x1="36" y1="97" x2="1084" y2="97" stroke="#94A3B8" stroke-width="1" stroke-dasharray="10 8"/>
+  <rect x="200" y="87" width="720" height="20" fill="#E2E8F0"/>
+  <text x="560" y="101" text-anchor="middle" class="mono" font-size="9.5" fill="#0B1F3A">ROAD NO. 3 · PHU MY I INDUSTRIAL PARK ↔ NATIONAL HIGHWAY 51 / BIEN HOA – VUNG TAU EXPRESSWAY</text>
+
+  <!-- Gate & Weighbridges -->
+  <rect x="48" y="122" width="144" height="54" rx="3" fill="#FFFFFF" stroke="#0E6B8A" stroke-width="1.5"/>
+  <text x="120" y="142" text-anchor="middle" class="label" font-size="11">MAIN GATE &amp; E-PORT</text>
+  <text x="120" y="157" text-anchor="middle" class="mono" font-size="9.5" fill="#0E6B8A">SMART-TOS · WEIGHBRIDGES</text>
+  <text x="120" y="170" text-anchor="middle" class="muted" font-size="9">24/7 ISPS Security Control</text>
+
+  <!-- 4-Story Administration & Rental Office Building -->
+  <rect x="48" y="188" width="144" height="86" rx="3" fill="#0B1F3A"/>
+  <text x="120" y="214" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">ADMIN &amp; OFFICE</text>
+  <text x="120" y="232" text-anchor="middle" class="mono" font-size="11" fill="#38BDF8">3,030 m² · 4 FLOORS</text>
+  <text x="120" y="248" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="9" fill="#CBD5E1">F1–F2 Port Control</text>
+  <text x="120" y="262" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif" font-size="9" fill="#CBD5E1">F3–F4 Client Offices</text>
+
+  <!-- Covered Warehouses B1 & B2 (19,000 m²) -->
+  <rect x="206" y="122" width="264" height="152" rx="3" fill="#E0F2FE" stroke="#0E6B8A" stroke-width="1.8"/>
+  <rect x="220" y="148" width="112" height="84" fill="#0E6B8A" opacity="0.16" stroke="#0E6B8A" stroke-width="1.2"/>
+  <rect x="344" y="148" width="112" height="84" fill="#0E6B8A" opacity="0.16" stroke="#0E6B8A" stroke-width="1.2"/>
+  <text x="276" y="186" text-anchor="middle" class="title" font-size="12.5">WAREHOUSE B1</text>
+  <text x="276" y="203" text-anchor="middle" class="muted" font-size="9.2">Agri / Bulk / Bonded</text>
+  <text x="400" y="186" text-anchor="middle" class="title" font-size="12.5">WAREHOUSE B2</text>
+  <text x="400" y="203" text-anchor="middle" class="muted" font-size="9.2">Bagged / General Cargo</text>
+  <text x="338" y="139" text-anchor="middle" class="label" font-size="9.8" fill="#0B1F3A">WAREHOUSES · 19,000 m² · 100K MT</text>
+  <text x="338" y="256" text-anchor="middle" class="label" font-size="8.8" fill="#0E6B8A">Conveyor 1,000 MT/h · 10K–20K MT/day</text>
+
+  <!-- Reinforced Open Yards (>126,000 m²) -->
+  <rect x="484" y="122" width="336" height="152" rx="3" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="652" y="150" text-anchor="middle" class="title" font-size="13.5">REINFORCED OPEN YARDS</text>
+  <text x="652" y="172" text-anchor="middle" class="mono" font-size="13" fill="#0E6B8A">&gt; 126,000 m² (~15 HA)</text>
+  <text x="652" y="194" text-anchor="middle" class="muted" font-size="10">Bearing Capacity: 4 – 6 MT/m²</text>
+  <g transform="translate(504, 212)">
+    <rect x="0" y="0" width="92" height="44" rx="2" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="46" y="19" text-anchor="middle" class="label" font-size="9.5">STEEL &amp; PIPES</text>
+    <text x="46" y="33" text-anchor="middle" class="muted" font-size="8.5">Coils · Plates</text>
+    <rect x="102" y="0" width="92" height="44" rx="2" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="148" y="19" text-anchor="middle" class="label" font-size="9.5">BONDED YARD</text>
+    <text x="148" y="33" text-anchor="middle" class="muted" font-size="8.5">Customs Cleared</text>
+    <rect x="204" y="0" width="92" height="44" rx="2" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="250" y="19" text-anchor="middle" class="label" font-size="9.5">WIND TOWERS</text>
+    <text x="250" y="33" text-anchor="middle" class="muted" font-size="8.5">Project Staging</text>
+  </g>
+
+  <!-- Heavy Mechanical Fabrication Yard (15,000 m²) -->
+  <rect x="838" y="122" width="234" height="152" rx="3" fill="#FEF2F2" stroke="#C83226" stroke-width="1.8"/>
+  <text x="955" y="150" text-anchor="middle" class="title" font-size="12.5" fill="#991B1B">MECHANICAL FAB YARD</text>
+  <text x="955" y="172" text-anchor="middle" class="mono" font-size="12" fill="#C83226">15,000 m² · 30–80 MT/m²</text>
+  <text x="955" y="196" text-anchor="middle" class="muted" font-size="9.5">Offshore Jackets &amp; Topsides</text>
+  <text x="955" y="212" text-anchor="middle" class="muted" font-size="9.5">SPMT Load-out Direct to Quay</text>
+  <rect x="852" y="226" width="206" height="32" rx="2" fill="#FFFFFF" stroke="#FCA5A5"/>
+  <text x="955" y="246" text-anchor="middle" class="label" font-size="9" fill="#991B1B">3× Substations 5,600 KVA · 600 m³ Water</text>
+
+  <!-- Quay Apron & Crane Rail Corridor -->
+  <rect x="36" y="290" width="1048" height="62" fill="#CBD5E1" stroke="#475569" stroke-width="1.5"/>
+  <line x1="36" y1="306" x2="1084" y2="306" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <line x1="36" y1="336" x2="1084" y2="336" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+  <!-- Berth 1 Main Deep-Water Quay (384.3m) -->
+  <rect x="44" y="296" width="540" height="50" rx="2" fill="#0B1F3A" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="314" y="317" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">BERTH NO. 1 (MAIN DEEP-WATER QUAY) — 384.3 m (&gt;400 m LOA)</text>
+  <text x="314" y="335" text-anchor="middle" class="mono" font-size="10.5" fill="#7DD3FC">DEPTH -14.5 m  ·  &gt;80,000 DWT (PANAMAX / HANDYMAX)  ·  4× LIEBHERR CRANES (30T–60T)</text>
+
+  <!-- Berth 2 (130m) -->
+  <rect x="594" y="296" width="174" height="50" rx="2" fill="#0E6B8A"/>
+  <text x="681" y="317" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">BERTH NO. 2 · 130 m</text>
+  <text x="681" y="334" text-anchor="middle" class="mono" font-size="9.5" fill="#E0F2FE">2,500–4,000 DWT</text>
+
+  <!-- Berth 3 (130m) -->
+  <rect x="778" y="296" width="174" height="50" rx="2" fill="#0E6B8A"/>
+  <text x="865" y="317" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">BERTH NO. 3 · 130 m</text>
+  <text x="865" y="334" text-anchor="middle" class="mono" font-size="9.5" fill="#E0F2FE">1,500–2,500 DWT</text>
+
+  <!-- Berth 4 (60m) -->
+  <rect x="962" y="296" width="114" height="50" rx="2" fill="#1E4E68"/>
+  <text x="1019" y="317" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">BERTH 4 · 60m</text>
+  <text x="1019" y="334" text-anchor="middle" class="mono" font-size="9" fill="#E0F2FE">≤ 2,500 DWT</text>
+
+  <!-- Navigation Channel (Water Zone - Bottom Half) -->
+  <rect x="36" y="352" width="1048" height="176" fill="#0F2D4E"/>
+  <rect x="36" y="352" width="1048" height="176" fill="url(#waterHatch)"/>
+
+  <!-- Stylized Panamax Vessel Silhouette at Berth 1 -->
+  <g transform="translate(88, 368)">
+    <path d="M18 0 H400 L446 22 L400 44 H18 C6 44 0 34 0 22 C0 10 6 0 18 0 Z" fill="#1E3A5F" stroke="#7DD3FC" stroke-width="1.5"/>
+    <!-- Cargo holds -->
+    <rect x="86" y="8" width="54" height="28" rx="2" fill="#0B1F3A" stroke="#38BDF8" stroke-width="1"/>
+    <rect x="150" y="8" width="54" height="28" rx="2" fill="#0B1F3A" stroke="#38BDF8" stroke-width="1"/>
+    <rect x="214" y="8" width="54" height="28" rx="2" fill="#0B1F3A" stroke="#38BDF8" stroke-width="1"/>
+    <rect x="278" y="8" width="54" height="28" rx="2" fill="#0B1F3A" stroke="#38BDF8" stroke-width="1"/>
+    <!-- Bridge house -->
+    <rect x="20" y="8" width="44" height="28" rx="2" fill="#FFFFFF" opacity="0.9"/>
+    <text x="224" y="64" text-anchor="middle" class="mono" font-size="10.5" fill="#7DD3FC">PANAMAX / HANDYMAX OCEAN VESSEL · UP TO 80,000+ DWT</text>
+  </g>
+
+  <!-- Stylized Barges at Berths 2-4 -->
+  <g transform="translate(612, 372)">
+    <rect x="0" y="0" width="138" height="32" rx="6" fill="#1E4E68" stroke="#7DD3FC" stroke-width="1.2"/>
+    <text x="69" y="20" text-anchor="middle" class="mono" font-size="9.5" fill="#E0F2FE">COASTAL / BARGE</text>
+  </g>
+  <g transform="translate(796, 372)">
+    <rect x="0" y="0" width="138" height="32" rx="6" fill="#1E4E68" stroke="#7DD3FC" stroke-width="1.2"/>
+    <text x="69" y="20" text-anchor="middle" class="mono" font-size="9.5" fill="#E0F2FE">MEKONG FEEDER</text>
+  </g>
+  <g transform="translate(972, 372)">
+    <rect x="0" y="0" width="94" height="32" rx="6" fill="#1E4E68" stroke="#7DD3FC" stroke-width="1.2"/>
+    <text x="47" y="20" text-anchor="middle" class="mono" font-size="9" fill="#E0F2FE">BARGE 2.5K</text>
+  </g>
+
+  <!-- Channel Centerline & Label -->
+  <line x1="60" y1="472" x2="1060" y2="472" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="14 8" opacity="0.7"/>
+  <polygon points="56,472 70,466 70,478" fill="#38BDF8"/>
+  <polygon points="1064,472 1050,466 1050,478" fill="#38BDF8"/>
+  <text x="560" y="464" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" letter-spacing="0.12em">VUNG TAU – THI VAI DEEP-WATER NAVIGATION CHANNEL</text>
+  <text x="560" y="494" text-anchor="middle" class="mono" font-size="10.5" fill="#94A3B8">← TO MEKONG DELTA &amp; HO CHI MINH CITY INLAND WATERWAYS   |   DIRECT ACCESS TO EAST SEA (BIỂN ĐÔNG) &amp; INTERNATIONAL SHIPPING LANES →</text>
+</svg>

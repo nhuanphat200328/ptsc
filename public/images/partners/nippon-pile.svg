@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" width="220" height="64" role="img" aria-label="Nippon Pile Vietnam">
+  <g fill="#0B1F3A">
+    <!-- Structural steel piling bars -->
+    <rect x="11" y="16" width="6" height="32" rx="1"/>
+    <rect x="21" y="21" width="6" height="27" rx="1"/>
+    <rect x="31" y="16" width="6" height="32" rx="1"/>
+    <line x1="9" y1="48" x2="39" y2="48" stroke="#0B1F3A" stroke-width="2"/>
+    <text x="50" y="32" font-family="'Space Grotesk', 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="0.06em">NIPPON PILE</text>
+    <text x="50" y="47" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.09em" fill="#4A5E78">STEEL FOUNDATION SYSTEMS</text>
+  </g>
+</svg>

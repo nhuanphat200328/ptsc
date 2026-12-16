@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" width="220" height="64" role="img" aria-label="VinaLogistics">
+  <g fill="#0B1F3A">
+    <!-- Intermodal chevron mark -->
+    <path d="M10 20L24 44L38 20H32L24 34L16 20H10Z"/>
+    <rect x="10" y="46" width="28" height="2.5"/>
+    <text x="48" y="32" font-family="'Space Grotesk', 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0.05em">VINALOGISTICS</text>
+    <text x="48" y="47" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.09em" fill="#4A5E78">MARITIME &amp; INLAND LOGISTICS</text>
+  </g>
+</svg>

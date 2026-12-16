@@ -1,0 +1,100 @@
+:root {
+  color-scheme: light;
+  --ink: #04091e;
+  --muted: #505665;
+  --paper: #fff;
+  --surface: #f5f6fa;
+  --line: #dce0e9;
+  --accent: #fab700;
+  --wrap: 1290px;
+  font-family: system-ui, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+*, *::before, *::after { box-sizing: border-box }
+body { margin: 0; line-height: 1.6; overflow-wrap: anywhere }
+img { display: block; max-width: 100%; height: auto }
+a { color: inherit; text-underline-offset: .22em }
+button, input { font: inherit }
+button { cursor: pointer }
+:focus-visible { outline: 3px solid #1673c0; outline-offset: 4px }
+h1, h2, h3 { line-height: 1.13; margin: 0 0 .55em; text-wrap: balance }
+h1 { font-size: clamp(2.2rem, 4.8vw, 5rem); max-width: 19ch }
+h2 { font-size: clamp(1.6rem, 3vw, 2.8rem) }
+p { margin: 0 0 1em }
+.wrap { width: min(var(--wrap), 100% - 48px); margin-inline: auto }
+.skip { position: absolute; inset: 8px auto auto 8px; z-index: 5; background: white; padding: 12px; transform: translateY(-160%) }
+.skip:focus { transform: none }
+.utility { background: var(--ink); color: white; font-size: .82rem }
+.utility .wrap, .utility .wrap > div, .nav-bar, nav, .actions { display: flex; align-items: center; gap: 20px }
+.utility .wrap { justify-content: space-between; min-height: 40px }
+.utility a { display: inline-flex; align-items: center; min-height: 44px }
+.language { color: var(--accent); font-weight: 700 }
+.nav-bar { min-height: 82px; justify-content: space-between }
+.logo { flex: 0 0 142px }
+nav { flex-wrap: wrap; gap: 4px 20px }
+nav a { display: inline-flex; min-height: 44px; align-items: center; text-decoration: none; font-weight: 600 }
+nav a:hover, nav a[aria-current] { text-decoration: underline; text-decoration-color: #a87800; text-decoration-thickness: 3px }
+.button, .menu { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 20px; border: 1px solid transparent; background: var(--accent); color: var(--ink); text-decoration: none; font-weight: 700 }
+.button:hover, .menu:hover { background: #ffd35d }
+.button.secondary { border-color: white; background: transparent; color: white }
+.menu { display: none }
+.hero { display: grid; align-items: center; position: relative; isolation: isolate; background: var(--ink); color: white }
+.hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2 }
+.hero::before { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(4,9,30,.94), rgba(4,9,30,.58) 65%, rgba(4,9,30,.25)); content: ""; z-index: -1 }
+.home-hero { min-height: clamp(480px, 54vw, 710px) }
+.hero-copy { padding-block: clamp(48px, 9vw, 120px) }
+.hero-copy > p { max-width: 64ch }
+.eyebrow { color: var(--accent); font-weight: 650; max-width: 58ch }
+.actions { flex-wrap: wrap; gap: 12px }
+.kpi-band { color: white; background: var(--ink) }
+.kpis, .grid, .split, .footer-grid { display: grid; gap: 24px }
+.kpis { grid-template-columns: repeat(auto-fit,minmax(min(200px,100%),1fr)); padding-block: 32px }
+.kpis > div { border-top: 2px solid var(--accent); padding-top: 16px }
+.kpis strong { color: var(--accent); font-size: 1.5rem }
+.kpis p { margin: 4px 0 }
+.section { padding-block: clamp(40px, 6vw, 92px) }
+.section > header { max-width: 70ch; margin-bottom: 28px }
+.grid { grid-template-columns: repeat(auto-fit,minmax(min(290px,100%),1fr)); margin-block: 24px }
+.card { border: 1px solid var(--line); background: var(--paper); transition: border-color 180ms ease }
+.card:hover { border-color: #a87800 }
+.card > img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover }
+.card > div { padding: 24px }
+.card h3 a { text-decoration: none }
+.card h3 a:hover { text-decoration: underline }
+.card p { color: var(--muted) }
+.feature { background: var(--surface); padding-block: 48px }
+.split, .footer-grid { grid-template-columns: repeat(auto-fit,minmax(min(300px,100%),1fr)); align-items: center }
+.partners { list-style: none; padding: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit,minmax(min(130px,100%),1fr)) }
+.partners li { display: grid; justify-items: center; text-align: center; border: 1px solid var(--line); padding: 16px; font-size: .85rem }
+.partners img { width: 80px; height: 52px; object-fit: contain }
+.document > dl { max-width: 900px; margin-inline: auto }
+dl > div { border-bottom: 1px solid var(--line); padding-block: 12px }
+dt { font-weight: 700; text-transform: capitalize }
+dd { margin-inline: 0; max-width: 85ch }
+dd img { max-height: 440px; object-fit: contain }
+.values { padding-inline-start: 20px }
+.values p { margin-block: .4em }
+footer { color: white; background: var(--ink); padding: 48px 0 }
+footer h2 { font-size: 1.4rem }
+footer ul { list-style: none; padding: 0; columns: 2; margin: 0 }
+footer li { break-inside: avoid; margin-bottom: 8px }
+#search { display: block; min-height: 44px; width: min(100%, 520px); padding: 8px }
+@media (max-width: 930px) {
+  .nav-bar { flex-wrap: wrap; gap: 12px; padding-block: 12px }
+  .menu:not([hidden]) { display: inline-flex; margin-inline-start: auto }
+  nav { order: 3; width: 100% }
+  nav[data-collapsible]:not([data-open]) { display: none }
+  nav a { padding-inline-end: 12px }
+}
+@media (max-width: 520px) {
+  .wrap { width: calc(100% - 32px) }
+  .utility .wrap { gap: 8px }
+  .utility .wrap > div { gap: 10px }
+  .logo { flex-basis: 105px }
+  .menu, .eport { padding-inline: 8px }
+  footer ul { columns: 1 }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" width="220" height="64" role="img" aria-label="Hoa Sen Group">
+  <g fill="#0B1F3A">
+    <!-- Geometric lotus mark -->
+    <path d="M26 16C29.5 23 30 31 26 42C22 31 22.5 23 26 16Z"/>
+    <path d="M14 27C20 29 23.5 34 25 42C18 39 14.5 34 14 27Z" opacity="0.85"/>
+    <path d="M38 27C32 29 28.5 34 27 42C34 39 37.5 34 38 27Z" opacity="0.85"/>
+    <line x1="12" y1="46" x2="40" y2="46" stroke="#0B1F3A" stroke-width="2"/>
+    <text x="52" y="32" font-family="'Space Grotesk', 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="700" letter-spacing="0.06em">TÔN HOA SEN</text>
+    <text x="52" y="47" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.1em" fill="#4A5E78">HOA SEN GROUP · STEEL</text>
+  </g>
+</svg>

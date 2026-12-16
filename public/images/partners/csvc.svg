@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" width="220" height="64" role="img" aria-label="CSVC Steel Vietnam">
+  <g fill="#0B1F3A">
+    <!-- Steel coil geometric mark -->
+    <circle cx="26" cy="32" r="16" fill="none" stroke="#0B1F3A" stroke-width="2.5"/>
+    <circle cx="26" cy="32" r="10" fill="none" stroke="#0B1F3A" stroke-width="2"/>
+    <circle cx="26" cy="32" r="4" fill="#0B1F3A"/>
+    <line x1="26" y1="16" x2="44" y2="16" stroke="#0B1F3A" stroke-width="2.5"/>
+    <text x="54" y="32" font-family="'Space Grotesk', 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="0.1em">CSVC</text>
+    <text x="54" y="47" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="8.2" font-weight="600" letter-spacing="0.08em" fill="#4A5E78">CHINA STEEL · NIPPON STEEL VN</text>
+  </g>
+</svg>

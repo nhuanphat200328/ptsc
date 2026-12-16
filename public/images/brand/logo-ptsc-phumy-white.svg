@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" width="360" height="64" role="img" aria-label="PTSC Phu My Port (White Theme)">
+  <defs>
+    <linearGradient id="ptscStemWhite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Faithful vector PTSC PHU MY emblem inverted for dark Navy backgrounds -->
+  <g transform="translate(2, 4)">
+    <!-- Ribbon accent -->
+    <polygon points="10,12 24,12 18,18 10,18" fill="#EF4444"/>
+    <polygon points="18,18 24,12 24,25 18,25" fill="url(#ptscStemWhite)"/>
+    <!-- PTSC in crisp white -->
+    <path d="M18 10V2H36C41.5 2 45 5.2 45 10C45 14.8 41.5 18 36 18H26V13.4H35.2C38.1 13.4 39.8 12.1 39.8 10C39.8 7.9 38.1 6.6 35.2 6.6H23.2V10H18Z" fill="#FFFFFF"/>
+    <path d="M48 2H74V6.6H63.6V25H58.4V6.6H48V2Z" fill="#FFFFFF"/>
+    <path d="M99 6.6H84.6C82.4 6.6 81.2 7.5 81.2 9C81.2 10.5 82.4 11.4 84.6 11.4H92.8C98.2 11.4 101.6 14 101.6 18.2C101.6 22.4 98.2 25 92.8 25H76.2V20.4H92.4C94.8 20.4 96.2 19.4 96.2 18C96.2 16.5 94.8 15.6 92.4 15.6H84.2C78.9 15.6 75.8 13.1 75.8 9C75.8 4.8 79 2 84.4 2H99V6.6Z" fill="#FFFFFF"/>
+    <path d="M126 10.4V8.8C126 7.4 124.7 6.6 122.6 6.6H114.6C112.2 6.6 110.8 8 110.8 10.6V16.4C110.8 19 112.2 20.4 114.6 20.4H122.6C124.7 20.4 126 19.6 126 18.2V16.6H131.4V18.8C131.4 22.8 128.4 25 123.2 25H114C108.4 25 105.4 21.8 105.4 16.4V10.6C105.4 5.2 108.4 2 114 2H123.2C128.4 2 131.4 4.2 131.4 8.2V10.4H126Z" fill="#FFFFFF"/>
+
+    <!-- PHU + Y in luminous sky cyan; iconic slanted M in bright signal vermilion -->
+    <path d="M0 29H15.5C21.2 29 24.6 32.3 24.6 37.3C24.6 42.3 21.2 45.6 15.5 45.6H8V54H0V29ZM8 34.4V40.2H14.5C16.4 40.2 17.5 39.1 17.5 37.3C17.5 35.5 16.4 34.4 14.5 34.4H8Z" fill="#56C1F0"/>
+    <path d="M28 29H35.8V38.6H46.2V29H54V54H46.2V44.4H35.8V54H28V29Z" fill="#56C1F0"/>
+    <path d="M58 29H65.8V44.6C65.8 47.2 67.4 48.6 70.4 48.6C73.4 48.6 75 47.2 75 44.6V29H82.8V44.8C82.8 50.8 78.2 54.4 70.4 54.4C62.6 54.4 58 50.8 58 44.8V29Z" fill="#56C1F0"/>
+    <polygon points="89,54 95,38 100.5,54" fill="#EF4444"/>
+    <polygon points="96.5,33.5 99.8,29 109.5,29 118,54 108.5,54 102.5,36.2" fill="#EF4444"/>
+    <polygon points="113,33.5 116.3,29 126,29 134.5,54 125,54 119,36.2" fill="#EF4444"/>
+    <polygon points="129.5,29 138.2,29 143.5,39.4 148.8,29 157.5,29 147.6,45.8 147.6,54 139.4,54 139.4,45.8" fill="#56C1F0"/>
+  </g>
+
+  <!-- Subtle architectural divider -->
+  <line x1="172" y1="10" x2="172" y2="54" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Corporate bilingual title block -->
+  <g transform="translate(184, 0)">
+    <text x="0" y="27" font-family="'Space Grotesk', 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.03em">PTSC PHÚ MỸ</text>
+    <text x="0" y="42" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="9.2" font-weight="600" fill="#7DD3FC" letter-spacing="0.06em">CẢNG DỊCH VỤ DẦU KHÍ TỔNG HỢP</text>
+    <text x="0" y="54" font-family="'JetBrains Mono', 'Segoe UI', monospace" font-size="7.8" font-weight="500" fill="#94A3B8" letter-spacing="0.08em">CAI MEP – THI VAI PORT CLUSTER</text>
+  </g>
+</svg>

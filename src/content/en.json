@@ -1,0 +1,990 @@
+{
+  "meta": {
+    "siteName": "PTSC Phu My",
+    "siteTagline": "Deep-Water General & Oilfield Service Port – Cai Mep – Thi Vai Cluster",
+    "defaultTitle": "PTSC Phu My | PTSC Phu My Port Joint Stock Company",
+    "defaultDescription": "Deep-water port handling vessels over 80,000 DWT in the Cai Mep – Thi Vai cluster. Specialized in berth operations, bulk agri-commodities, Phu My Urea, steel, heavy-lift project cargo and offshore fabrication yards."
+  },
+  "company": {
+    "fullName": "PTSC Phu My Port Joint Stock Company",
+    "shortName": "PTSC Phu My",
+    "parentLabel": "A subsidiary of PetroVietnam Technical Services Corporation (PTSC) – Vietnam National Industry - Energy Group (Petrovietnam)",
+    "address": "Road No. 3, Phu My I Industrial Park, Phu My Ward, Ho Chi Minh City, Vietnam (Cai Mep – Thi Vai Port Cluster)",
+    "taxCodeLabel": "Enterprise / Tax Code: 3501811766",
+    "hotlineLabel": "24/7 Operations Duty Desk: 0254.3921.658 / 0915 111 177",
+    "emailLabel": "info@ptscphumy.com.vn",
+    "operatingHoursLabel": "Terminal Operations 24/7 (3 Shifts) | Office 08:00 – 17:00"
+  },
+  "nav": {
+    "items": [
+      {
+        "key": "about",
+        "label": "About Us",
+        "href": "/gioi-thieu",
+        "children": [
+          {
+            "label": "Company Overview & History",
+            "href": "/gioi-thieu",
+            "description": "Corporate profile since 2008 and 36% stake in Thi Vai General Port"
+          },
+          {
+            "label": "Organization Structure",
+            "href": "/gioi-thieu#co-cau-to-chuc",
+            "description": "Board of Directors, Management, 4 departments and 6 operational teams"
+          },
+          {
+            "label": "QHSE & International Certifications",
+            "href": "/gioi-thieu#qhse",
+            "description": "BSI ISO 9001, 14001, 45001, ISPS Code and VINAMARINE licensing"
+          },
+          {
+            "label": "Infrastructure & Equipment",
+            "href": "/nang-luc",
+            "description": "4 berths, 19,000 m² warehouses, >126,000 m² yards and Liebherr cranes"
+          }
+        ]
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity",
+        "href": "/nang-luc"
+      },
+      {
+        "key": "services",
+        "label": "Services",
+        "href": "/dich-vu",
+        "children": [
+          {
+            "label": "Deep-Water Port & Berth Operations",
+            "href": "/dich-vu/khai-thac-cang-va-cau-ben",
+            "description": "Vessels >80,000 DWT at Berth 1 (-14.5 m) plus 3 inland barge quays"
+          },
+          {
+            "label": "Bulk, Agri-Commodity & Fertilizer Handling",
+            "href": "/dich-vu/boc-xep-hang-roi-va-nong-san",
+            "description": "1,000 MT/hr conveyors, 10,000–20,000 MT/day agri discharge rate"
+          },
+          {
+            "label": "Heavy-Lift, Oversized & Project Cargo",
+            "href": "/dich-vu/hang-sieu-truong-sieu-trong-va-du-an",
+            "description": "Refinery modules, 150 MT wind towers, 250T crawlers & SPMT"
+          },
+          {
+            "label": "Warehousing, Bonded Yard & Logistics",
+            "href": "/dich-vu/kho-bai-va-logistics-tich-hop",
+            "description": "19,000 m² covered stores, >126,000 m² steel yards and multimodal haulage"
+          },
+          {
+            "label": "Offshore Fabrication Yard & Office Leasing",
+            "href": "/dich-vu/co-khi-che-tao-va-van-phong-cho-thue",
+            "description": "15,000 m² 30–80 MT/m² quay yard and >3,030 m² office building"
+          },
+          {
+            "label": "Port Tariff Schedule",
+            "href": "/bieu-cuoc",
+            "description": "Reference rates for berthage, stevedoring, storage and weighing"
+          }
+        ]
+      },
+      {
+        "key": "projects",
+        "label": "Projects",
+        "href": "/du-an"
+      },
+      {
+        "key": "news",
+        "label": "News & Investors",
+        "href": "/tin-tuc",
+        "children": [
+          {
+            "label": "Terminal News & Operations",
+            "href": "/tin-tuc",
+            "description": "Major vessel calls, throughput milestones and PTSC corporate updates"
+          },
+          {
+            "label": "Investor Relations",
+            "href": "/quan-he-co-dong",
+            "description": "AGM resolutions, audited financial statements and dividend notices"
+          },
+          {
+            "label": "Procurement & Tenders",
+            "href": "/dau-thau",
+            "description": "Open equipment, infrastructure and service bidding packages"
+          },
+          {
+            "label": "Careers",
+            "href": "/tuyen-dung",
+            "description": "Openings for port engineers, Liebherr operators, HSE and logistics"
+          }
+        ]
+      },
+      {
+        "key": "contact",
+        "label": "Contact",
+        "href": "/lien-he"
+      }
+    ],
+    "eportCta": "E-Port Portal",
+    "adminLink": "Admin CMS",
+    "searchPlaceholder": "Search vessels, services, projects, news, tenders...",
+    "searchButton": "Search",
+    "languageSwitchLabel": "Switch to Vietnamese",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "topBarNotice": "Cai Mep – Thi Vai Deep-Water Cluster | 24/7 Operations | Hotline: 0254.3921.658"
+  },
+  "common": {
+    "readMore": "Read more",
+    "viewAll": "View all",
+    "viewDetails": "View details",
+    "download": "Download",
+    "downloadPdf": "Download PDF",
+    "submit": "Submit",
+    "submitting": "Submitting...",
+    "reset": "Reset",
+    "cancel": "Cancel",
+    "save": "Save changes",
+    "saving": "Saving...",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create new",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "filterAll": "All",
+    "searchLabel": "Search",
+    "noResults": "No matching records found.",
+    "loading": "Loading data...",
+    "required": "Required",
+    "optional": "Optional",
+    "contactUs": "Contact Commercial Team",
+    "requestQuote": "Request a Quote",
+    "print": "Print Document",
+    "share": "Share",
+    "copied": "Link copied to clipboard",
+    "referenceCode": "Reference No.",
+    "status": "Status",
+    "updatedAt": "Updated",
+    "berthLabels": {
+      "Berth 1": "Berth 1 (-14.5 m)",
+      "Berth 2": "Berth 2 (Barge)",
+      "Berth 3": "Berth 3 (Barge)",
+      "Berth 4": "Berth 4 (General)"
+    },
+    "vesselStatuses": {
+      "berthing": "Berthing",
+      "working": "Working",
+      "expected": "Expected",
+      "departed": "Departed"
+    },
+    "operationTypes": {
+      "discharge": "Discharge (Import)",
+      "loading": "Loading (Export)",
+      "both": "Load & Discharge"
+    },
+    "projectSectors": {
+      "bulk-agri": "Bulk & Agri-Commodities",
+      "steel-general": "Steel & General Cargo",
+      "heavylift-project": "Heavy-Lift & Project Cargo",
+      "mechanical-offshore": "Offshore Fabrication"
+    },
+    "articleCategories": {
+      "thong-bao": "Notices",
+      "hoat-dong": "Port Operations",
+      "co-dong": "Shareholder Relations",
+      "tin-ptsc": "PTSC News",
+      "chinh-sach": "Policy & Legal"
+    },
+    "tenderStatuses": {
+      "open": "Open for Bids",
+      "closed": "Closed",
+      "awarded": "Awarded"
+    },
+    "jobStatuses": {
+      "open": "Open",
+      "closed": "Closed"
+    },
+    "employmentTypes": {
+      "full-time": "Full-Time",
+      "contract": "Project Contract"
+    },
+    "eportTypes": {
+      "bl": "Bill of Lading (B/L)",
+      "weighbridge": "Weighbridge Ticket",
+      "tally": "Tally Sheet"
+    },
+    "eportStatuses": {
+      "cleared": "Customs Cleared",
+      "in_progress": "In Progress",
+      "completed": "Completed",
+      "pending_customs": "Pending Customs"
+    },
+    "submissionTypes": {
+      "gate-pass": "Gate Pass Registration",
+      "cargo-request": "Cargo Service Request",
+      "vessel-notice": "Vessel ETA Notice",
+      "contact": "General Inquiry",
+      "bid-inquiry": "Tender Clarification",
+      "application": "Job Application",
+      "newsletter": "Newsletter Subscription"
+    },
+    "submissionStatuses": {
+      "pending": "Pending Review",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    }
+  },
+  "search": {
+    "modalTitle": "Quick Search Across PTSC Phu My",
+    "placeholder": "Search vessel name, B/L code, service, project, tender or article...",
+    "hint": "Press ESC to close or select a result below",
+    "emptyPrompt": "Try searching: Liebherr, Dos Bocas, Doric Katana, Urea, Berth 1, dividend",
+    "noMatches": "No results matched your search query.",
+    "quickLinksTitle": "Quick Access",
+    "groups": {
+      "service": "Port Services",
+      "project": "Notable Projects & Shipments",
+      "article": "News & Shareholder Docs",
+      "vessel": "Berth Vessel Schedule",
+      "tender": "Procurement Tenders",
+      "job": "Career Openings"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Phu My Fertilizer & General Oilfield Service Port • Cai Mep – Thi Vai Cluster",
+      "title": "Deep-Water Terminal for >80,000 DWT Vessels and Heavy-Lift Cargo",
+      "subtitle": "Four berths totaling over 704 m, four Liebherr shore cranes, 1,000 MT/hr conveyors and a 15,000 m² reinforced fabrication yard directly beside the navigation channel — linking ocean carriers, Phu My industrial zones and inland waterways.",
+      "primaryCta": "Open E-Port & Live Schedule",
+      "secondaryCta": "Explore Terminal Capacity",
+      "liveBerthLabel": "Live Berth Dispatch (24/7)",
+      "coordsLabel": "Vung Tau – Thi Vai Fairway • 10.57447°N, 107.03323°E"
+    },
+    "kpis": [
+      {
+        "value": ">80,000",
+        "unit": "DWT",
+        "label": "Berth No. 1 Vessel Capacity",
+        "detail": "384.3 m quay (>400 m effective working length), -14.5 m alongside depth"
+      },
+      {
+        "value": "704.3",
+        "unit": "m",
+        "label": "Combined Length Across 4 Berths",
+        "detail": "Simultaneous Panamax ocean vessel handling and 3 inland barge quays"
+      },
+      {
+        "value": "145,000+",
+        "unit": "m²",
+        "label": "Warehouses & Open Yards",
+        "detail": "19,000 m² covered storage, >126,000 m² yards, 15,000 m² 30–80 MT/m² pad"
+      },
+      {
+        "value": "20,000",
+        "unit": "MT/day",
+        "label": "Agri-Commodity Discharge Rate",
+        "detail": "1,000 MT/hr enclosed conveyors; 8,000–12,000 MT/day bulk urea export"
+      }
+    ],
+    "liveVessels": {
+      "eyebrow": "Real-Time Berth Dispatch",
+      "title": "Active Vessels Alongside & Expected Arrivals",
+      "subtitle": "Updated directly from Port Operations Planning and Smart-TOS across Berths 1 through 4.",
+      "viewFullSchedule": "View Full Schedule & E-Port Lookup",
+      "colVessel": "Vessel / IMO",
+      "colBerth": "Berth",
+      "colCargo": "Cargo",
+      "colTonnage": "Tonnage (MT)",
+      "colProgress": "Progress",
+      "colEtd": "ETA / ETD",
+      "colStatus": "Status"
+    },
+    "services": {
+      "eyebrow": "Five Operational Pillars",
+      "title": "Seaport, Bulk Logistics, Heavy-Lift & Fabrication Services",
+      "subtitle": "Operated under BSI ISO 9001, 14001, 45001 and ISPS Code standards — handling everything from 70,000 MT grain ships to 150 MT wind tower sections.",
+      "exploreService": "Service specifications",
+      "viewAllServices": "Explore all 5 service pillars"
+    },
+    "infrastructure": {
+      "eyebrow": "Engineering Infrastructure",
+      "title": "Integrated From Deep-Water Quay Wall to Heavy Yard and Tier-3 Data Center",
+      "subtitle": "Direct flow between Berth 1, our 19,000 m² warehouses, bonded steel pads and quay-side fabrication zone minimizes vessel laytime and re-handling costs.",
+      "cta": "Inspect Full Infrastructure & Fleet Specs",
+      "berthMapTitle": "Technical Matrix of Berths 1 – 4",
+      "highlights": [
+        {
+          "metric": "4× Liebherr Cranes",
+          "label": "30T – 40T (up to 60T) Capacity",
+          "detail": "28–32 m outreach supported by 135–250T crawlers and 30–160T mobile cranes"
+        },
+        {
+          "metric": "5,600 KVA",
+          "label": "3 Industrial Substations & Backup Power",
+          "detail": "Plus 600 m³ freshwater reservoir and on-site Tier-3 Data Center"
+        },
+        {
+          "metric": "36% Equity",
+          "label": "Largest Shareholder in Thi Vai General Port",
+          "detail": "Expanding coordinated berth flexibility across the Cai Mep – Thi Vai cluster"
+        }
+      ]
+    },
+    "projects": {
+      "eyebrow": "Proven Execution",
+      "title": "Notable Shipments & Industrial Projects",
+      "subtitle": "Field track record across refinery modules bound for Mexico, export wind towers, 71,500 MT corn Panamax calls and offshore oilfield structures.",
+      "viewAllProjects": "Browse all 12 case studies"
+    },
+    "eportBanner": {
+      "eyebrow": "Smart-TOS & Digital E-Port",
+      "title": "Track Bills of Lading, Weighbridge Tickets & Book Port Services 24/7",
+      "subtitle": "Shipowners, agents, cargo owners and hauliers access E-Port openly without login to verify live cargo records and submit port requests online.",
+      "features": [
+        {
+          "title": "B/L, Weighbridge & Tally Lookup",
+          "desc": "Verify actual truck scale weights, shift tonnage logs and certified final vessel reports.",
+          "href": "/eport?tab=lookup"
+        },
+        {
+          "title": "ISPS Gate Pass Pre-Registration",
+          "desc": "Submit tractor/trailer plates and cargo slot details ahead of arrival to speed up gate clearance.",
+          "href": "/eport?tab=gate-pass"
+        },
+        {
+          "title": "Vessel ETA Notice & Cargo Booking",
+          "desc": "File vessel arrival specs or reserve warehouse/stevedoring capacity straight to Dispatch.",
+          "href": "/eport?tab=vessel-notice"
+        }
+      ],
+      "cta": "Launch E-Port Portal"
+    },
+    "news": {
+      "eyebrow": "Official Updates",
+      "title": "Terminal News & Investor Disclosures",
+      "subtitle": "Operational milestones, statutory shareholder announcements, audited financial reports and PTSC group updates.",
+      "viewAllNews": "All news articles",
+      "shareholderTabTitle": "Latest Shareholder Documents",
+      "viewAllShareholders": "Investor Relations Center"
+    },
+    "qhse": {
+      "eyebrow": "Safety, Quality & Environment",
+      "title": "Oilfield-Grade Discipline Across Every Berth and Lifting Operation",
+      "subtitle": "Heavy lifting, bulk fertilizer export and grain storage follow integrated BSI management standards and international port security protocols.",
+      "cta": "View QHSE Certificates & Licensing",
+      "pillars": [
+        {
+          "code": "ISO 9001:2015",
+          "title": "Verified Cargo & Terminal Quality",
+          "desc": "Standardized berth planning, electronic tallying and transparent final statements of facts."
+        },
+        {
+          "code": "ISO 14001:2015",
+          "title": "Green Port & Bulk Dust Control",
+          "desc": "Enclosed conveyors, misting hoppers, wastewater collection and oil-spill response readiness."
+        },
+        {
+          "code": "ISO 45001:2018",
+          "title": "Zero-LTI Heavy-Lift Safety",
+          "desc": "Mandatory Lifting Plans for lifts over 20 MT, certified rigging checks and shift Toolbox Talks."
+        },
+        {
+          "code": "ISPS/SoCPF/121/VN",
+          "title": "24/7 International Port Security",
+          "desc": "Access badge control, perimeter CCTV and marine security audited by VINAMARINE."
+        }
+      ]
+    },
+    "partners": {
+      "eyebrow": "Clients & Strategic Partners",
+      "title": "Trusted by Energy, Steel and EPC Leaders",
+      "subtitle": "Manufacturers, contractors and ocean carriers relying on PTSC Phu My berths, yards and fabrication pads."
+    },
+    "ctaBand": {
+      "eyebrow": "Berth Window & Commercial Desk",
+      "title": "Planning an upcoming vessel call or oversized project shipment?",
+      "subtitle": "Our 24/7 Dispatch and Commercial teams confirm berth availability, yard load specs and tailored port tariffs within four business hours.",
+      "primaryBtn": "Submit Request on E-Port",
+      "secondaryBtn": "Contact Commercial Department"
+    }
+  },
+  "about": {
+    "heroEyebrow": "Corporate Profile",
+    "heroTitle": "PTSC Phu My Port Joint Stock Company",
+    "heroSubtitle": "A core maritime infrastructure subsidiary of PTSC (Petrovietnam), owning and operating the Phu My Fertilizer and General Oilfield Service Port in Cai Mep – Thi Vai.",
+    "overviewTitle": "Strategic Position in Cai Mep – Thi Vai",
+    "overviewParagraphs": [
+      "Originating as a PTSC branch in late 2008 and incorporated as a Joint Stock Company on April 4, 2011 (Enterprise Code 3501811766), PTSC Phu My operates a dedicated multi-purpose deep-water terminal at Road No. 3, Phu My I Industrial Park, Phu My Ward, Ho Chi Minh City.",
+      "Positioned on the right bank of the Vung Tau – Thi Vai fairway, Berth No. 1 spans 384.3 m (>400 m effective working length) with -14.5 m alongside depth, welcoming Handymax, Panamax and heavy-lift ocean vessels above 80,000 DWT directly. Domestic Berths 2, 3 and 4 provide direct inland waterway connections to Ho Chi Minh City, the Mekong Delta and Northern Vietnamese ports.",
+      "Backed by 19,000 m² of covered warehouses, over 126,000 m² of open yards and a 15,000 m² heavy fabrication pad (30–80 MT/m²), PTSC Phu My is also the largest shareholder with a 36% stake in Thi Vai General Port JSC — extending shared berth agility across the port cluster."
+    ],
+    "equityCalloutTitle": "36% Strategic Stake in Thi Vai General Port",
+    "equityCalloutBody": "As the largest shareholder (36% charter capital) in Thi Vai General Port JSC, PTSC Phu My coordinates peak-season berth scheduling and overflow yard storage across neighboring terminals in the cluster.",
+    "legalFactsTitle": "Corporate Registration & Licensing",
+    "visionTitle": "Vision",
+    "visionText": "To be the premier general cargo and energy-logistics deep-water terminal in Cai Mep – Thi Vai, recognized for vessel turnaround efficiency, heavy-lift precision and green digital port operations.",
+    "missionTitle": "Mission",
+    "missionText": "Deliver reliable berth handling, bulk stevedoring, heavy-lift project logistics, bonded storage and offshore fabrication support under strict international HSE standards and transparent pricing.",
+    "valuesTitle": "Operating Principles",
+    "coreValues": [
+      {
+        "code": "01",
+        "title": "Safety Without Compromise",
+        "desc": "Schedule never overrides human, marine or cargo safety. Every shift begins with hazard checks and certified rigging inspections."
+      },
+      {
+        "code": "02",
+        "title": "Verified Operational Numbers",
+        "desc": "Every metric ton is backed by 120 MT electronic weighbridges, digital tally sheets and real-time Smart-TOS shift logs."
+      },
+      {
+        "code": "03",
+        "title": "Vessel Turnaround Accountability",
+        "desc": "Three continuous 24/7 shifts coordinated tightly with pilots, customs and hauliers to eliminate avoidable demurrage."
+      },
+      {
+        "code": "04",
+        "title": "Green Port Stewardship",
+        "desc": "Enclosed conveyors, dust suppression, ISO 14001 environmental controls and long-term technical careers for local engineers."
+      }
+    ],
+    "historyTitle": "Milestones & Growth Trajectory",
+    "historySubtitle": "From a dedicated fertilizer terminal in 2008 to a multi-purpose deep-water hub serving agriculture, steel, petrochemicals and offshore wind.",
+    "orgTitle": "Governance & Operating Organization",
+    "orgSubtitle": "Transparent joint-stock governance supported by 4 functional departments and 6 frontline 24/7 operational teams.",
+    "orgGroups": {
+      "governance": "Governance & Oversight",
+      "executive": "Executive Management",
+      "department": "4 Functional Departments",
+      "operation": "6 Operational Teams & Workshop"
+    },
+    "qhseTitle": "Quality, Health, Safety & Environment (QHSE)",
+    "qhseSubtitle": "Independently audited by BSI (United Kingdom) and licensed by the Vietnam Maritime Administration (VINAMARINE).",
+    "qhseCommitments": [
+      "Maintain Zero Lost Time Injury (Zero LTI) across all shore crane, heavy-lift and yard activities.",
+      "Keep 100% of cranes, slings, hydraulic grabs and electronic scales within statutory calibration and inspection windows.",
+      "Control bulk cargo dust via enclosed conveyors, misting discharge hoppers and post-shift apron housekeeping.",
+      "Conduct annual full-scale fire response, oil-spill containment and ISPS port security drills."
+    ],
+    "qhseSafetyMetrics": [
+      {
+        "value": "100%",
+        "label": "Certified operators & HSE-trained crew"
+      },
+      {
+        "value": "24/7",
+        "label": "ISPS port security & perimeter CCTV"
+      },
+      {
+        "value": "03",
+        "label": "Integrated BSI UK ISO certifications"
+      },
+      {
+        "value": "600 m³",
+        "label": "Dedicated fire-fighting & vessel water tank"
+      }
+    ],
+    "certificationsTitle": "Licenses & International Certifications"
+  },
+  "capacity": {
+    "heroEyebrow": "Infrastructure & Fleet Specifications",
+    "heroTitle": "Berths, Warehouses, Heavy Yards & Equipment Matrix",
+    "heroSubtitle": "Verified technical specifications of the Phu My Fertilizer and General Oilfield Service Port under Operating License 124/2020/GCN-CHHVN.",
+    "berthsSectionTitle": "Four Port Berths (704.3 m Total Length)",
+    "berthsSectionSubtitle": "Engineered to handle ocean-going vessels above 80,000 DWT alongside domestic feeders serving Ho Chi Minh City, the Mekong Delta and Northern Vietnam.",
+    "berthCols": {
+      "berth": "Berth",
+      "length": "Length",
+      "depth": "Depth Alongside",
+      "maxDwt": "Max Vessel Size",
+      "cargo": "Primary Cargoes",
+      "cranes": "Key Equipment"
+    },
+    "facilitiesSectionTitle": "Covered Warehouses, Open Yards, Fabrication Pad & Offices",
+    "facilitiesSectionSubtitle": "Approximately 15 hectares inside Phu My I Industrial Park with direct road access to National Highway 51 and the Bien Hoa – Vung Tau Expressway.",
+    "equipmentSectionTitle": "Handling Fleet & Bulk Systems",
+    "equipmentSectionSubtitle": "Four Liebherr multi-purpose shore cranes, heavy crawler cranes, 1,000 MT/hr conveyors and SPMT units maintained by our on-site Mechanical Workshop.",
+    "equipmentCols": {
+      "equipment": "Equipment / System",
+      "quantity": "Fleet / Units",
+      "capacity": "Capacity / Rate",
+      "specs": "Technical Details",
+      "application": "Primary Use"
+    },
+    "utilitiesTitle": "Power Grid, Freshwater & Tier-3 Digital Core",
+    "utilitiesSubtitle": "Built for continuous 3-shift industrial loading and real-time Smart-TOS / E-Port availability.",
+    "profileCard": {
+      "eyebrow": "Corporate Capability Dossier",
+      "title": "Download PTSC Phu My Company Profile (2026)",
+      "subtitle": "Complete berth drawings, warehouse layout, ISO/ISPS credentials and heavy-lift project references prepared for vessel owners and EPC pre-qualification.",
+      "downloadVi": "Download Profile (Vietnamese - PDF)",
+      "downloadEn": "Download Company Profile (English - PDF)",
+      "tariffLink": "View Port Tariff Schedule",
+      "specsSummary": [
+        {
+          "label": "Total Quay Length",
+          "value": "704.3 m (4 Berths)"
+        },
+        {
+          "label": "Berth 1 Depth",
+          "value": "-14.5 m (>80,000 DWT)"
+        },
+        {
+          "label": "Warehouse / Yard",
+          "value": "19,000 m² / >126,000 m²"
+        },
+        {
+          "label": "Fabrication Pad",
+          "value": "15,000 m² (30–80 MT/m²)"
+        }
+      ]
+    }
+  },
+  "services": {
+    "heroEyebrow": "Core Business Lines",
+    "heroTitle": "Port Operations, Bulk Handling, Heavy-Lift & Offshore Fabrication",
+    "heroSubtitle": "Five integrated maritime and industrial services covering deep-water berthing, mechanized bulk discharge, project cargo, bonded storage and quay-side fabrication.",
+    "keyMetricsTitle": "Operational Benchmarks",
+    "capabilitiesTitle": "Scope of Services & Technical Capabilities",
+    "cargoesTitle": "Core Cargo Segments",
+    "processTitle": "Standard Operating Workflow",
+    "equipmentTitle": "Assigned Fleet & Facilities",
+    "relatedProjectsTitle": "Relevant Executed Projects",
+    "otherServicesTitle": "Explore Other PTSC Phu My Services",
+    "inquiryCtaTitle": "Need a tailored handling plan or firm tariff quote?",
+    "inquiryCtaSubtitle": "Share your cargo specs, volume and schedule window — our Commercial & Planning team will prepare berth allocation and pricing promptly.",
+    "inquiryCtaButton": "Submit Service Request on E-Port"
+  },
+  "projects": {
+    "heroEyebrow": "Track Record & Case Studies",
+    "heroTitle": "Notable Projects & Vessel Campaigns",
+    "heroSubtitle": "Documented performance across Panamax grain calls, annual Phu My Urea exports, steel coil supply chains, refinery modules and wind-energy shipments.",
+    "allSectors": "All Sectors",
+    "specLabels": {
+      "client": "Client / Owner",
+      "vessel": "Vessel / Carrier",
+      "tonnage": "Handled Volume",
+      "duration": "Duration / Rate",
+      "year": "Year",
+      "berth": "Terminal Area",
+      "sector": "Sector"
+    },
+    "workscopeTitle": "PTSC Phu My Scope of Work",
+    "highlightsTitle": "Engineering & HSE Highlights",
+    "galleryTitle": "Field & Berth Photography",
+    "relatedTitle": "More Projects in This Sector",
+    "backToList": "Back to All Projects"
+  },
+  "news": {
+    "heroEyebrow": "Newsroom & Disclosures",
+    "heroTitle": "Terminal News, Operational Notices & PTSC Updates",
+    "heroSubtitle": "Verified reports on major vessel turnarounds, port upgrades, regulatory notices and PTSC group developments.",
+    "allCategories": "All Categories",
+    "featuredLabel": "Featured",
+    "publishedLabel": "Published",
+    "authorLabel": "Source",
+    "viewsLabel": "Views",
+    "attachmentLabel": "Attached Document",
+    "relatedTitle": "Related Articles",
+    "backToList": "Back to Newsroom"
+  },
+  "shareholders": {
+    "heroEyebrow": "Public Company Disclosures",
+    "heroTitle": "Investor Relations & Corporate Governance",
+    "heroSubtitle": "Official repository for Annual General Meeting resolutions, audited financial statements, annual reports and dividend payment notices.",
+    "filterYearLabel": "Filter by fiscal year",
+    "allYears": "All Years",
+    "docCodeCol": "Document Code",
+    "docTitleCol": "Disclosure Title",
+    "docTypeCol": "Category",
+    "docDateCol": "Release Date",
+    "docActionCol": "Document",
+    "governanceNoteTitle": "Disclosure & Governance Commitment",
+    "governanceNoteBody": "PTSC Phu My publishes periodic and extraordinary disclosures in full compliance with Vietnamese Enterprise Law and PTSC corporate governance regulations, ensuring equal access for every shareholder.",
+    "irContactTitle": "Investor Relations Contact",
+    "irContactBody": "Corporate Secretary & Finance Department — Tel: (+84) 254 3921 658 | Email: info@ptscphumy.com.vn"
+  },
+  "eport": {
+    "heroEyebrow": "PTSC Phu My Digital Terminal",
+    "heroTitle": "E-Port: Live Berth Schedule, Document Lookup & Online Bookings",
+    "heroSubtitle": "Connected directly to Smart-TOS and our 120 MT electronic weighbridges. Open 24/7 access for shipowners, agents, cargo owners and logistics carriers.",
+    "openAccessBadge": "Open Public Portal — No Login Required",
+    "tabs": {
+      "schedule": "Live Vessel Schedule",
+      "lookup": "B/L • Weighbridge • Tally Lookup",
+      "reports": "Shift & Final Reports",
+      "gatePass": "Gate Pass Registration",
+      "cargoRequest": "Cargo Service Request",
+      "vesselNotice": "Vessel ETA Notice"
+    },
+    "schedule": {
+      "title": "Live Berth Allocation Board (Berths 1 – 4)",
+      "subtitle": "Real-time vessel status, handled cargo tonnage and projected departure windows.",
+      "filterBerth": "Filter by berth",
+      "filterStatus": "Filter by status",
+      "allBerths": "All 4 Berths",
+      "allStatuses": "All Statuses",
+      "summaryActive": "Vessels at Berth",
+      "summaryExpected": "Expected Calls",
+      "summaryTotalPlan": "Planned Volume (MT)",
+      "summaryTotalDone": "Handled to Date (MT)",
+      "cols": {
+        "vessel": "Vessel",
+        "imoCallSign": "IMO / Call Sign / Flag",
+        "specs": "LOA / DWT",
+        "berth": "Berth",
+        "cargo": "Cargo & Operation",
+        "tonnage": "Tonnage & Progress",
+        "etaEtd": "ETA / ETB / ETD",
+        "agent": "Shipping Agent",
+        "status": "Status"
+      },
+      "shiftNoteLabel": "Duty Shift Note"
+    },
+    "lookup": {
+      "title": "Bill of Lading (B/L), Weighbridge & Tally Lookup",
+      "subtitle": "Select a record type and enter its code to inspect electronic scale weights, shift tonnage logs and certified final vessel statements.",
+      "typeLabel": "Document Type",
+      "codeLabel": "Reference Code",
+      "codePlaceholder": "e.g., PTSC-BL-2601, WB-261201 or TL-261201",
+      "searchBtn": "Look Up Record",
+      "sampleCodesLabel": "Live seeded reference codes:",
+      "notFound": "No matching record was found for that code. Double-check the code or try one of the sample codes above.",
+      "resultSummaryTitle": "Shipment & Record Summary",
+      "weighbridgeTitle": "120 MT Electronic Weighbridge Details",
+      "shiftReportTitle": "Shift Production Report",
+      "finalReportTitle": "Final Vessel Statement of Facts",
+      "fields": {
+        "code": "Record Code",
+        "blNumber": "Bill of Lading (B/L)",
+        "vessel": "Vessel Name",
+        "voyage": "Voyage No.",
+        "berth": "Working Berth",
+        "customer": "Consignee / Shipper",
+        "cargo": "Cargo Description",
+        "quantityPlan": "Declared Quantity",
+        "quantityActual": "Actual Handled",
+        "recordedAt": "Timestamp",
+        "truckPlate": "Truck / Trailer Plate",
+        "grossWeight": "Gross Weight",
+        "tareWeight": "Tare Weight",
+        "netWeight": "Net Cargo Weight",
+        "shiftName": "Working Shift",
+        "shiftDate": "Shift Date",
+        "gangCount": "Active Gangs",
+        "cranesUsed": "Cranes / Line Used",
+        "handledMt": "Shift Output (MT)",
+        "remainingMt": "Remaining on Board (MT)",
+        "supervisor": "Shift Foreman",
+        "remarks": "Operational Remarks",
+        "reportNo": "Final Report No.",
+        "completedAt": "Completed At",
+        "declaredMt": "B/L Manifest (MT)",
+        "actualMt": "Actual Outturn (MT)",
+        "varianceMt": "Variance (MT)",
+        "certifiedBy": "Certified By"
+      }
+    },
+    "forms": {
+      "successTitle": "Request Submitted Successfully",
+      "successBody": "Your submission has been routed directly to Port Operations Planning. Keep your reference code below for follow-up.",
+      "errorGeneric": "Submission failed. Please verify all required fields and try again.",
+      "gatePass": {
+        "title": "ISPS Vehicle & Personnel Gate Pass Registration",
+        "subtitle": "Pre-registering truck plates and driver ID accelerates security screening and weighbridge check-in.",
+        "fullName": "Driver / Representative Full Name",
+        "company": "Haulage Company / Consignee",
+        "email": "Confirmation Email",
+        "phone": "Mobile Phone",
+        "idNumber": "National ID / Driver License No.",
+        "vehiclePlate": "Tractor / Truck Plate Number",
+        "trailerPlate": "Trailer Plate Number (if any)",
+        "blNumber": "Bill of Lading (B/L) or Delivery Order No.",
+        "purpose": "Purpose of Port Entry",
+        "visitDate": "Scheduled Entry Date",
+        "shiftSlot": "Preferred Shift Window",
+        "berthArea": "Target Berth / Warehouse / Yard",
+        "notes": "Additional Notes (axle load, lashing gear, etc.)",
+        "submitBtn": "Submit Gate Pass Request"
+      },
+      "cargoRequest": {
+        "title": "Stevedoring, Warehousing & Logistics Service Request",
+        "subtitle": "Send cargo specifications directly to Commercial Planning and Berth Dispatch.",
+        "fullName": "Contact Person",
+        "company": "Company Name",
+        "email": "Business Email",
+        "phone": "Phone Number",
+        "serviceType": "Requested Service Pillar",
+        "cargoName": "Cargo Name & Packaging Details",
+        "tonnageEst": "Estimated Quantity (MT / Units)",
+        "packaging": "Cargo Form (Bulk / Bagged / Coils / Heavy-Lift)",
+        "vesselOrMode": "Transport Mode (Ocean Vessel / Barge / Truck)",
+        "expectedDate": "Target Start Date",
+        "storageDays": "Estimated Storage Duration (days)",
+        "specialHandling": "Technical Notes (Lifting Plan, bonded storage, conveyor line...)",
+        "submitBtn": "Submit Service Request"
+      },
+      "vesselNotice": {
+        "title": "Pre-Arrival Vessel ETA Notice & Berth Request",
+        "subtitle": "For shipping agents and owners requesting berth allocation across Berths 1 – 4.",
+        "fullName": "Agent Representative Name",
+        "company": "Shipping Agency / Owner",
+        "email": "Agency Email",
+        "phone": "24/7 Duty Phone",
+        "vesselName": "Vessel Name (M/V)",
+        "imoNumber": "IMO Number",
+        "callSign": "Call Sign",
+        "flag": "Flag State",
+        "loa": "Length Overall – LOA (m)",
+        "dwt": "Deadweight Tonnage (DWT)",
+        "arrivalDraft": "Estimated Arrival Draft (m)",
+        "cargoDescription": "Cargo Description",
+        "tonnage": "Cargo Volume (MT)",
+        "operationType": "Operation Type",
+        "requestedBerth": "Preferred Berth",
+        "eta": "ETA at Vung Tau Pilot Station",
+        "notes": "Freshwater, shore crane or stowage notes",
+        "submitBtn": "Submit Vessel ETA Notice"
+      }
+    }
+  },
+  "tenders": {
+    "heroEyebrow": "Transparent Procurement",
+    "heroTitle": "Procurement Notices & Tender Awards",
+    "heroSubtitle": "Active bidding packages for port equipment, terminal civil works, IT systems and maintenance services at PTSC Phu My.",
+    "filterAll": "All Packages",
+    "codeLabel": "Package Code",
+    "categoryLabel": "Category",
+    "methodLabel": "Procurement Method",
+    "budgetLabel": "Estimated Value / Funding",
+    "publishDateLabel": "Published Date",
+    "deadlineLabel": "Bid Closing Deadline",
+    "contactLabel": "Tender Contact",
+    "requirementsLabel": "Key Qualification Requirements",
+    "downloadRfp": "Download Tender Summary (PDF)",
+    "inquiryTitle": "Request Bidding Documents (RFP) / Clarification",
+    "inquirySubtitle": "Prospective bidders may register below to receive official bidding documents or submit technical questions.",
+    "inquiryFields": {
+      "tenderCode": "Target Package Code",
+      "fullName": "Authorized Representative",
+      "company": "Bidder Legal Name",
+      "taxCode": "Tax / Enterprise Code",
+      "email": "Official Email",
+      "phone": "Phone Number",
+      "message": "Clarification Questions / RFP Request Details",
+      "submitBtn": "Submit Tender Inquiry"
+    },
+    "inquirySuccess": "Your RFP request has been logged. Our Procurement Desk will reply via email during business hours."
+  },
+  "careers": {
+    "heroEyebrow": "Maritime & Industrial Careers",
+    "heroTitle": "Careers at PTSC Phu My",
+    "heroSubtitle": "Build a long-term engineering or operations career at Cai Mep – Thi Vai with PTSC – Petrovietnam standards and benefits.",
+    "whyWorkTitle": "Working Environment & Employee Benefits",
+    "whyWorkPoints": [
+      {
+        "title": "Modern Port Fleet & Systems",
+        "desc": "Hands-on experience with Liebherr shore cranes, 1,000 MT/hr bulk lines, SPMT transport and Smart-TOS."
+      },
+      {
+        "title": "Certified Technical Training",
+        "desc": "Company-sponsored training in international HSE, heavy-lift rigging, marine dispatch and port engineering."
+      },
+      {
+        "title": "Competitive Compensation",
+        "desc": "Structured salary bands, throughput performance bonuses, comprehensive health coverage and annual checkups."
+      }
+    ],
+    "openingsTitle": "Current Job Openings",
+    "departmentLabel": "Department / Team",
+    "locationLabel": "Location",
+    "experienceLabel": "Experience",
+    "salaryLabel": "Compensation",
+    "vacanciesLabel": "Openings",
+    "deadlineLabel": "Closing Date",
+    "applyNow": "Apply for This Role",
+    "requirementsTitle": "Qualifications & Requirements",
+    "benefitsTitle": "Compensation & Benefits",
+    "formTitle": "Online Employment Application",
+    "formSubtitle": "Complete the standardized PTSC Phu My candidate form and attach your resume in PDF, DOC or DOCX format (max 5 MB).",
+    "formSections": {
+      "personal": "1. Personal Information",
+      "education": "2. Education & Certifications",
+      "experience": "3. Career History & Expectations",
+      "attachment": "4. Resume / Supporting Document"
+    },
+    "formFields": {
+      "jobCode": "Target Position",
+      "fullName": "Full Legal Name",
+      "dateOfBirth": "Date of Birth",
+      "gender": "Gender",
+      "idCardNumber": "National ID / Passport No.",
+      "phone": "Mobile Phone",
+      "email": "Email Address",
+      "permanentAddress": "Permanent Address",
+      "currentAddress": "Current Residential Address",
+      "maritalStatus": "Marital Status",
+      "educationLevel": "Highest Education Level",
+      "university": "University / Technical College",
+      "major": "Field of Study / Major",
+      "graduationYear": "Graduation Year",
+      "englishLevel": "English Proficiency (TOEIC / IELTS / Working)",
+      "computerSkills": "IT & Technical Software Skills",
+      "certificates": "Professional / Crane / HSE Certifications",
+      "yearsOfExperience": "Years of Relevant Experience",
+      "currentCompany": "Current or Most Recent Employer",
+      "currentPosition": "Current or Most Recent Title",
+      "expectedSalary": "Expected Monthly Salary (VND)",
+      "availableDate": "Earliest Start Date",
+      "careerSummary": "Brief Summary of Operational Experience",
+      "cvFile": "Attach Resume / CV",
+      "cvHint": "Accepted formats: PDF, DOC, DOCX, JPG, PNG (max 5 MB).",
+      "consentText": "I confirm all provided details are accurate and consent to PTSC Phu My reviewing my application.",
+      "submitBtn": "Submit Job Application"
+    },
+    "genderOptions": [
+      "Male",
+      "Female",
+      "Other"
+    ],
+    "maritalOptions": [
+      "Single",
+      "Married"
+    ],
+    "educationOptions": [
+      "Vocational / Technical",
+      "Associate Degree",
+      "Bachelor's Degree",
+      "Master's / PhD"
+    ],
+    "applySuccess": "Your application and CV have been uploaded directly to PTSC Phu My Administration & HR."
+  },
+  "tariffs": {
+    "heroEyebrow": "Published Reference Rates",
+    "heroTitle": "PTSC Phu My Port Tariff Schedule",
+    "heroSubtitle": "Reference pricing for berthage, bulk and steel stevedoring, heavy-lift cargo, warehousing, fabrication yards and crane hire.",
+    "effectiveNote": "Effective for reference from January 1, 2026 in compliance with Vietnam Maritime Administration tariff brackets.",
+    "currencyNote": "All published rates exclude Value Added Tax (VAT) unless stated otherwise.",
+    "cols": {
+      "code": "Code",
+      "item": "Service Description",
+      "unit": "Unit",
+      "rateVnd": "Rate (VND)",
+      "rateUsd": "Rate (USD)",
+      "note": "Terms & Conditions"
+    },
+    "disclaimerTitle": "Volume Contracts & Project Cargo Quotations",
+    "disclaimerBody": "Annual throughput contracts, Panamax grain shipments above 50,000 MT and engineered heavy-lift campaigns qualify for tailored tariff structures and free-storage windows upon commercial agreement.",
+    "quoteCta": "Request a Tailored Commercial Proposal"
+  },
+  "contact": {
+    "heroEyebrow": "Reach PTSC Phu My",
+    "heroTitle": "Contact Terminal Dispatch & Commercial Desk",
+    "heroSubtitle": "Our Marine & Berth Dispatch Desk operates 24/7. Commercial, Finance and HR respond Monday–Friday (08:00–17:00) and through E-Port.",
+    "headquartersTitle": "Terminal Headquarters & Address",
+    "operationsHotlineTitle": "24/7 Operations Duty Hotline",
+    "shiftsTitle": "Continuous 3-Shift Terminal Schedule",
+    "departmentsTitle": "Direct Department Contacts",
+    "departments": [
+      {
+        "name": "Port Operations & Dispatch Dept.",
+        "role": "Berth allocation, Vessel ETA notices, yard dispatch & E-Port",
+        "phone": "0254.3921.658 (Ext. 101) / 0915 111 177",
+        "email": "ops@ptscphumy.com.vn"
+      },
+      {
+        "name": "Commercial & Planning Dept.",
+        "role": "Port tariffs, stevedoring contracts, fabrication yard leasing & tenders",
+        "phone": "(+84) 254 3921 658 / 659",
+        "email": "commercial@ptscphumy.com.vn"
+      },
+      {
+        "name": "Finance & Accounting Dept.",
+        "role": "Port billing, invoicing and Investor Relations inquiries",
+        "phone": "(+84) 254 3921 658 (Ext. 202)",
+        "email": "finance@ptscphumy.com.vn"
+      },
+      {
+        "name": "Administration & HR Dept.",
+        "role": "Recruitment, Floors 3–4 office leasing and general corporate inquiries",
+        "phone": "(+84) 254 3921 659",
+        "email": "info@ptscphumy.com.vn"
+      }
+    ],
+    "mapTitle": "PTSC Phu My Terminal Location (10.57447, 107.03323)",
+    "mapOpenExternal": "Open Directions in Google Maps",
+    "formTitle": "Send Us a Direct Message",
+    "formSubtitle": "Complete the form below and the assigned department will respond promptly.",
+    "formFields": {
+      "fullName": "Full Name",
+      "company": "Company / Organization",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "topic": "Inquiry Topic",
+      "message": "Message Details",
+      "submitBtn": "Send Inquiry"
+    },
+    "topicOptions": [
+      "Stevedoring & warehousing quotation",
+      "Berth availability & upcoming vessel call",
+      "Fabrication yard or Floors 3–4 office lease",
+      "Procurement tender / Investor relations",
+      "Careers & other partnerships"
+    ],
+    "formSuccess": "Thank you. Your inquiry has been logged and assigned to the relevant department."
+  },
+  "privacy": {
+    "heroEyebrow": "Legal & Data Protection",
+    "heroTitle": "Privacy & Data Security Policy",
+    "heroSubtitle": "Governing personal and operational records submitted by shipowners, agents, customers and job applicants via PTSC Phu My web portals.",
+    "effectiveDate": "Effective January 1, 2026",
+    "sections": [
+      {
+        "heading": "1. Scope & Purpose of Data Collection",
+        "paragraphs": [
+          "PTSC Phu My Port Joint Stock Company (Enterprise Code: 3501811766) collects only the information necessary to process port service bookings, ISPS security gate passes, pre-arrival vessel ETA notices, tender registrations and online job applications.",
+          "Submitted records are used strictly for berth planning, weighbridge and tally reconciliation, mandatory Maritime Administration or Customs reporting and direct communication with the submitting party."
+        ]
+      },
+      {
+        "heading": "2. Operational Data Security & Attachments",
+        "paragraphs": [
+          "Smart-TOS, E-Port logs and uploaded candidate resumes reside on access-controlled company infrastructure backed by our internal Tier-3 Data Center. Uploaded CV files are restricted exclusively to authenticated HR administrators.",
+          "PTSC Phu My does not sell or disclose client manifests, weighbridge tickets or personal records to third parties except where required to fulfill contracted port services or statutory law."
+        ]
+      },
+      {
+        "heading": "3. Retention & Data Subject Rights",
+        "paragraphs": [
+          "Maritime operational documents and weighbridge tickets are retained in accordance with Vietnamese accounting and maritime regulations. Candidate applications are retained confidentially for up to 12 months unless earlier deletion is requested.",
+          "Clients and applicants may request inspection, correction or deletion of personal information by emailing info@ptscphumy.com.vn or calling (+84) 254 3921 658."
+        ]
+      },
+      {
+        "heading": "4. Essential Cookies",
+        "paragraphs": [
+          "This website uses an essential preference cookie (ptsc_lang) to store your Vietnamese/English selection and a signed httpOnly session cookie exclusively for authenticated internal CMS staff. No third-party advertising trackers are deployed."
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "aboutSummary": "Deep-water general and oilfield service port under PTSC (Petrovietnam) in Cai Mep – Thi Vai, receiving >80,000 DWT vessels 24/7 under BSI ISO and ISPS standards.",
+    "colServices": "Port Services",
+    "colPort": "Portal & Disclosures",
+    "colContact": "Headquarters & 24/7 Dispatch",
+    "newsletterTitle": "Berth Schedule & Corporate Updates",
+    "newsletterSubtitle": "Subscribe for major terminal updates, open tenders and shareholder notices.",
+    "newsletterPlaceholder": "Enter your work email...",
+    "newsletterBtn": "Subscribe",
+    "newsletterSuccess": "You have been subscribed to PTSC Phu My updates.",
+    "certStripLabel": "International Certifications & Port Operating License",
+    "privacyLink": "Privacy Policy",
+    "tariffLink": "Port Tariffs",
+    "eportLink": "E-Port Portal",
+    "adminLink": "Staff CMS",
+    "copyright": "© 2026 PTSC Phu My Port Joint Stock Company (PTSC Phu My).",
+    "parentNote": "Subsidiary of PTSC Corporation – Vietnam National Industry - Energy Group (Petrovietnam)."
+  }
+}

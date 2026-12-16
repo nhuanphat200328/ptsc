@@ -1,0 +1,146 @@
+# Cấu trúc nguồn
+
+Pullcode là cây Next.js App Router chưa build. Dữ liệu công khai nằm trong src/data, nhãn trong các từ điển và một phần trong TSX. Dữ liệu cập nhật qua API/CMS bên ngoài snapshot cần đối chiếu riêng.
+
+Graphify AST pullcode: 903 nút, 3104 cạnh. Industry: 811 nút, 1125 cạnh.
+
+## Tệp nguồn
+
+- src/app/admin/articles/page.tsx
+- src/app/admin/jobs/page.tsx
+- src/app/admin/layout.tsx
+- src/app/admin/login/page.tsx
+- src/app/admin/page.tsx
+- src/app/admin/projects/page.tsx
+- src/app/admin/submissions/page.tsx
+- src/app/admin/tenders/page.tsx
+- src/app/admin/vessels/page.tsx
+- src/app/api/admin/login/route.ts
+- src/app/api/admin/logout/route.ts
+- src/app/api/admin/me/route.ts
+- src/app/api/admin/stats/route.ts
+- src/app/api/admin/submissions/[id]/route.ts
+- src/app/api/admin/submissions/route.ts
+- src/app/api/admin/uploads/[filename]/route.ts
+- src/app/api/articles/[id]/route.ts
+- src/app/api/articles/route.ts
+- src/app/api/eport/lookup/route.ts
+- src/app/api/eport/records/[id]/route.ts
+- src/app/api/eport/records/route.ts
+- src/app/api/health/route.ts
+- src/app/api/jobs/[id]/route.ts
+- src/app/api/jobs/route.ts
+- src/app/api/projects/[id]/route.ts
+- src/app/api/projects/route.ts
+- src/app/api/search/route.ts
+- src/app/api/submissions/application/route.ts
+- src/app/api/submissions/bid-inquiry/route.ts
+- src/app/api/submissions/cargo-request/route.ts
+- src/app/api/submissions/contact/route.ts
+- src/app/api/submissions/gate-pass/route.ts
+- src/app/api/submissions/newsletter/route.ts
+- src/app/api/submissions/vessel-notice/route.ts
+- src/app/api/tenders/[id]/route.ts
+- src/app/api/tenders/route.ts
+- src/app/api/vessels/[id]/route.ts
+- src/app/api/vessels/route.ts
+- src/app/bieu-cuoc/page.tsx
+- src/app/chinh-sach-bao-mat/page.tsx
+- src/app/dau-thau/page.tsx
+- src/app/dich-vu/[slug]/page.tsx
+- src/app/dich-vu/page.tsx
+- src/app/du-an/[slug]/page.tsx
+- src/app/du-an/page.tsx
+- src/app/eport/page.tsx
+- src/app/gioi-thieu/page.tsx
+- src/app/globals.css
+- src/app/layout.tsx
+- src/app/lien-he/page.tsx
+- src/app/nang-luc/page.tsx
+- src/app/not-found.tsx
+- src/app/page.tsx
+- src/app/quan-he-co-dong/page.tsx
+- src/app/tim-kiem/page.tsx
+- src/app/tin-tuc/[slug]/page.tsx
+- src/app/tin-tuc/page.tsx
+- src/app/tuyen-dung/[slug]/page.tsx
+- src/app/tuyen-dung/page.tsx
+- src/components/about/AboutClient.tsx
+- src/components/about/OrgChartInteractive.tsx
+- src/components/about/QhseGallerySection.tsx
+- src/components/admin/AdminPrimitives.tsx
+- src/components/admin/AdminShell.tsx
+- src/components/admin/ArticlesClient.tsx
+- src/components/admin/DashboardClient.tsx
+- src/components/admin/JobsClient.tsx
+- src/components/admin/ProjectsClient.tsx
+- src/components/admin/SubmissionsClient.tsx
+- src/components/admin/TendersClient.tsx
+- src/components/admin/VesselsEportClient.tsx
+- src/components/admin/admin-helpers.ts
+- src/components/admin/server-auth.ts
+- src/components/capacity/CapacityClient.tsx
+- src/components/capacity/CompanyProfileCard.tsx
+- src/components/careers/ApplicationModal.tsx
+- src/components/careers/CareersListClient.tsx
+- src/components/careers/JobDetailClient.tsx
+- src/components/contact/ContactPortalClient.tsx
+- src/components/eport/EportCamerasTab.tsx
+- src/components/eport/EportForms.tsx
+- src/components/eport/EportLookupTab.tsx
+- src/components/eport/EportPortalClient.tsx
+- src/components/eport/EportScheduleTab.tsx
+- src/components/home/BerthInteractiveMap.tsx
+- src/components/home/FeaturedProjectsSection.tsx
+- src/components/home/HomeClient.tsx
+- src/components/home/HomeHero.tsx
+- src/components/home/NewsAndIrSection.tsx
+- src/components/home/PartnersStrip.tsx
+- src/components/home/QhseCredentialsBanner.tsx
+- src/components/home/ServicePillarsSection.tsx
+- src/components/home/VerifiedKpiStrip.tsx
+- src/components/layout/Footer.tsx
+- src/components/layout/GlobalSearchModal.tsx
+- src/components/layout/Header.tsx
+- src/components/layout/SiteChrome.tsx
+- src/components/layout/index.ts
+- src/components/news/NewsDetailClient.tsx
+- src/components/news/NewsListClient.tsx
+- src/components/news/ShareholderPortalClient.tsx
+- src/components/projects/ProjectDetailClient.tsx
+- src/components/projects/ProjectsIndexClient.tsx
+- src/components/services/ServiceDetailClient.tsx
+- src/components/services/ServicesIndexClient.tsx
+- src/components/tariffs/TariffPortalClient.tsx
+- src/components/tenders/TendersPortalClient.tsx
+- src/components/ui/Badge.tsx
+- src/components/ui/Button.tsx
+- src/components/ui/DataTable.tsx
+- src/components/ui/EmptyState.tsx
+- src/components/ui/Modal.tsx
+- src/components/ui/PageHero.tsx
+- src/components/ui/Pagination.tsx
+- src/components/ui/SectionHeader.tsx
+- src/components/ui/index.ts
+- src/data/domain.ts
+- src/data/i18n-en.ts
+- src/data/i18n-vi.ts
+- src/data/index.ts
+- src/data/seed-records.ts
+- src/data/types.ts
+- src/lib/auth.ts
+- src/lib/db.ts
+- src/lib/fallback-store.ts
+- src/lib/i18n-server.ts
+- src/lib/i18n.tsx
+- src/lib/schema-types.ts
+- src/lib/seed-bridge.ts
+- src/lib/uploads.ts
+- src/lib/utils.ts
+- src/middleware.ts
+
+## Quan hệ được đối chiếu trong Graphify
+
+- Pullcode: route dịch vụ gọi ServicesIndexClient, component này nhập dữ liệu từ domain.ts. Danh mục và các slug chi tiết vì vậy lấy cùng nguồn SERVICES.
+- Industry: init() gọi sliders() trong interactions.js. Motion được xử lý như tăng cường giao diện, còn bản dựng giữ nội dung trong HTML.
+- Bản dựng mới: build.mjs gọi catalog và renderer theo từng locale, kiểm tra được 51 cặp URL từ cùng danh mục.
